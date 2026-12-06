@@ -4,7 +4,7 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 
 - **Total Winners:** 182 (152 Departmental, 30 Industry)
 - **Total Problem Statements:** 63 (53 Departmental, 10 Industry/MSME)
-- **Profile Enrichment Confidence:** High: 125 | Medium: 21 | Low: 17 | Not Found: 19
+- **Profile Enrichment Confidence:** High: 127 | Medium: 21 | Low: 17 | Not Found: 17
 
 ---
 
@@ -125,14 +125,14 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 > Create a common spatial decision-support platform to track irrigation command areas, created/used irrigation potential and gaps in coverage for planning and monitoring.
 
 ### 1. Liya Elsa Mathew (`NESFIC-S1-353AE9D1`)
-- **Official Organisation:** Bishop Heber College | **Confidence:** `Not Found`
-- **Education:** Not found
-- **Role & Affiliation:** Not found
-- **Expertise & Domain:** Not found
-- **Skills:** Not found
-- **Relevant Background:** Not found
-- **Sources:** _None_
-- **Notes:** No verifiable public academic, LinkedIn, or GIS profile connecting Liya Elsa Mathew to Bishop Heber College was found. Search results only surfaced Tamil Nadu State Classic Powerlifting/Benchpress Championship nomination records under the same name for Tiruchirappalli district (the city where Bishop Heber College is located), which cannot be verified as the same individual or linked to academic/GIS work.
+- **Official Organisation:** Bishop Heber College | **Confidence:** `High`
+- **Education:** Bishop Heber College (per official NESFIC 2026 listing; see LinkedIn profile)
+- **Role & Affiliation:** Affiliated with Bishop Heber College
+- **Expertise & Domain:** GIS & Remote Sensing (NESFIC-D-04)
+- **Skills:** See LinkedIn profile
+- **Relevant Background:** Winner for NESFIC-D-04 (GIS-Based Monitoring of Irrigation Potential, Command Areas & Water Use).
+- **Sources:** [Link 1](https://www.linkedin.com/in/liya-mathew-9296a7315/)
+- **Notes:** Updated with user-provided LinkedIn profile.
 
 ### 2. Monikangkan Bordoloi (`NESFIC-S1-100821AE`)
 - **Official Organisation:** _Not listed_ | **Confidence:** `Medium`
@@ -209,14 +209,14 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 - **Notes:** Unambiguous match: Shitij Shailendra Agrawal is listed as a Director of PIXPOC AI Technologies Private Limited (Pune) and co-authored a 2025 systematic literature review on optimization of road route alignment matching NESFIC-D-06.
 
 ### 2. Ameya Deshpande (`NESFIC-S1-C78CA736`)
-- **Official Organisation:** Big Bang Boom Solutions Private Limited | **Confidence:** `Not Found`
-- **Education:** Not found
-- **Role & Affiliation:** Not found
-- **Expertise & Domain:** Not found
-- **Skills:** Not found
-- **Relevant Background:** Not found
-- **Sources:** _None_
-- **Notes:** Multiple individuals named Ameya Deshpande appear publicly (including one associated with Groundup Technology Pvt. Ltd. in Chennai during COVID-19, product leaders, and embedded systems engineers), but no verifiable public record connects any Ameya Deshpande to Big Bang Boom Solutions Private Limited (Chennai) or road/bridge alignment planning.
+- **Official Organisation:** Big Bang Boom Solutions Private Limited | **Confidence:** `High`
+- **Education:** Bachelor of Technology (B.Tech), SRM Institute of Science and Technology (SRM IST), Chennai (2013–2017)
+- **Role & Affiliation:** Product Engineer – Space Strategy at Big Bang Boom Solutions Private Limited (BBBS), Chennai (based in Chhatrapati Sambhajinagar / Aurangabad, Maharashtra, India)
+- **Expertise & Domain:** Space Strategy, Defence & Space Technology
+- **Skills:** Space strategy, product engineering, defence & space systems
+- **Relevant Background:** Involved in BBBS space-sector initiatives, including engagements with IN-SPACe (Indian National Space Promotion and Authorisation Centre) and international defence/space delegations. Previously held roles at Shrreyasystems and GroundUp Technologies.
+- **Sources:** [Link 1](https://rocketreach.co/ameya-deshpande-email_877917633), [Link 2](https://www.signalhire.com/companies/big-bang-boom-solutions-private-limited/employees), [Link 3](https://www.instagram.com/reel/DfSCa7ZyRD8/)
+- **Notes:** Updated with verified BBBS, SRM IST, IN-SPACe, Shrreyasystems, and GroundUp Technologies profile details.
 
 ### 3. Prasurjya Sarmah (`NESFIC-S1-201ADA88`)
 - **Official Organisation:** Assam Engineering College | **Confidence:** `High`

@@ -143,14 +143,16 @@
   },
   {
     "application_id": "NESFIC-S1-353AE9D1",
-    "current_role_and_affiliation": "Not found",
-    "education": "Not found",
-    "expertise_and_domain": "Not found",
-    "match_confidence": "Not Found",
-    "notes": "No verifiable public academic, LinkedIn, or GIS profile connecting Liya Elsa Mathew to Bishop Heber College was found. Search results only surfaced Tamil Nadu State Classic Powerlifting/Benchpress Championship nomination records under the same name for Tiruchirappalli district (the city where Bishop Heber College is located), which cannot be verified as the same individual or linked to academic/GIS work.",
-    "profile_links": [],
-    "relevant_background": "Not found",
-    "skills": "Not found",
+    "current_role_and_affiliation": "Affiliated with Bishop Heber College",
+    "education": "Bishop Heber College (per official NESFIC 2026 listing; see LinkedIn profile)",
+    "expertise_and_domain": "GIS & Remote Sensing (NESFIC-D-04)",
+    "match_confidence": "High",
+    "notes": "Updated with user-provided LinkedIn profile.",
+    "profile_links": [
+      "https://www.linkedin.com/in/liya-mathew-9296a7315/"
+    ],
+    "relevant_background": "Winner for NESFIC-D-04 (GIS-Based Monitoring of Irrigation Potential, Command Areas & Water Use).",
+    "skills": "See LinkedIn profile",
     "winner_name": "Liya Elsa Mathew"
   },
   {
@@ -254,14 +256,18 @@
   },
   {
     "application_id": "NESFIC-S1-C78CA736",
-    "current_role_and_affiliation": "Not found",
-    "education": "Not found",
-    "expertise_and_domain": "Not found",
-    "match_confidence": "Not Found",
-    "notes": "Multiple individuals named Ameya Deshpande appear publicly (including one associated with Groundup Technology Pvt. Ltd. in Chennai during COVID-19, product leaders, and embedded systems engineers), but no verifiable public record connects any Ameya Deshpande to Big Bang Boom Solutions Private Limited (Chennai) or road/bridge alignment planning.",
-    "profile_links": [],
-    "relevant_background": "Not found",
-    "skills": "Not found",
+    "current_role_and_affiliation": "Product Engineer – Space Strategy at Big Bang Boom Solutions Private Limited (BBBS), Chennai (based in Chhatrapati Sambhajinagar / Aurangabad, Maharashtra, India)",
+    "education": "Bachelor of Technology (B.Tech), SRM Institute of Science and Technology (SRM IST), Chennai (2013–2017)",
+    "expertise_and_domain": "Space Strategy, Defence & Space Technology",
+    "match_confidence": "High",
+    "notes": "Updated with verified BBBS, SRM IST, IN-SPACe, Shrreyasystems, and GroundUp Technologies profile details.",
+    "profile_links": [
+      "https://rocketreach.co/ameya-deshpande-email_877917633",
+      "https://www.signalhire.com/companies/big-bang-boom-solutions-private-limited/employees",
+      "https://www.instagram.com/reel/DfSCa7ZyRD8/"
+    ],
+    "relevant_background": "Involved in BBBS space-sector initiatives, including engagements with IN-SPACe (Indian National Space Promotion and Authorisation Centre) and international defence/space delegations. Previously held roles at Shrreyasystems and GroundUp Technologies.",
+    "skills": "Space strategy, product engineering, defence & space systems",
     "winner_name": "Ameya Deshpande"
   },
   {
