@@ -281,6 +281,13 @@ def main():
     write_csv(merged)
     write_xlsx(merged, problem_statements)
     write_markdown_report(merged, problem_statements)
+
+    public_dir = Path("public")
+    if public_dir.exists():
+        import shutil
+        shutil.copy2("nesfic26_winners_enriched.json", public_dir / "nesfic26_winners_enriched.json")
+        shutil.copy2("nesfic26_problem_statements.json", public_dir / "nesfic26_problem_statements.json")
+
     print("Successfully generated JSON, CSV, XLSX, and Markdown report for 182 winners.")
 
 

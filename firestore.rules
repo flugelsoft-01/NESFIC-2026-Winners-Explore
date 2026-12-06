@@ -1,0 +1,81 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default deny all access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null
+        && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isSignedIn()
+        && request.auth.token.email == 'kalyanjit@gmail.com';
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidUser(data) {
+      return data.keys().hasAll([
+          'email', 'name', 'organisation', 'purpose', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'email', 'name', 'photoURL', 'organisation', 'designation',
+          'purpose', 'status', 'createdAt', 'updatedAt', 'createdAtServer',
+          'reviewedBy', 'reviewedAt'
+        ])
+        && isValidString(data.email, 3, 254)
+        && isValidString(data.name, 1, 120)
+        && isValidString(data.organisation, 1, 180)
+        && (!('designation' in data) || isValidString(data.designation, 0, 120))
+        && (!('photoURL' in data) || isValidString(data.photoURL, 0, 1000))
+        && isValidString(data.purpose, 1, 500)
+        && data.status in ['pending', 'approved', 'rejected']
+        && isValidString(data.createdAt, 10, 64)
+        && isValidString(data.updatedAt, 10, 64);
+    }
+
+    match /users/{userId} {
+      // Owner can read their own profile; admin can read/list all profiles
+      allow get: if isOwner(userId) || isAdmin();
+      allow list: if isAdmin();
+
+      // Users can create their own registration with status == 'pending'
+      // Admin can create their own auto-approved admin record or any user record
+      allow create: if isValidUser(request.resource.data)
+        && (
+          isAdmin()
+          || (
+            isOwner(userId)
+            && request.resource.data.email == request.auth.token.email
+            && request.resource.data.status == 'pending'
+          )
+        );
+
+      // Admin can update any user (including approving/rejecting status)
+      // Non-admin owner can update profile fields only if email and status remain unchanged ('pending')
+      allow update: if isValidUser(request.resource.data)
+        && (
+          isAdmin()
+          || (
+            isOwner(userId)
+            && request.resource.data.email == resource.data.email
+            && request.resource.data.status == resource.data.status
+            && request.resource.data.status == 'pending'
+          )
+        );
+
+      allow delete: if isAdmin();
+    }
+  }
+}

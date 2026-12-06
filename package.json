@@ -1,0 +1,15 @@
+{
+  "name": "nesfic-2026-winners-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive explorer for NESFIC 2026 Stream 1 winners and problem statements",
+  "scripts": {
+    "build": "echo 'Static assets ready in public/'",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
