@@ -88,10 +88,14 @@ const els = {
   dialogSubtitle: document.getElementById("dialogSubtitle"),
   dialogBody: document.getElementById("dialogBody"),
   closeDialogBtn: document.getElementById("closeDialogBtn"),
-  authDialog: document.getElementById("authDialog"),
-  authDialogTitle: document.getElementById("authDialogTitle"),
-  authDialogSubtitle: document.getElementById("authDialogSubtitle"),
-  closeAuthDialogBtn: document.getElementById("closeAuthDialogBtn"),
+  accessPage: document.getElementById("accessPage"),
+  dashboardContent: document.getElementById("dashboardContent"),
+  backToDirectoryBtn: document.getElementById("backToDirectoryBtn"),
+  accessPageTitle: document.getElementById("accessPageTitle"),
+  accessPageSubtitle: document.getElementById("accessPageSubtitle"),
+  stepIndicator1: document.getElementById("stepIndicator1"),
+  stepIndicator2: document.getElementById("stepIndicator2"),
+  stepIndicator3: document.getElementById("stepIndicator3"),
   authStepSignIn: document.getElementById("authStepSignIn"),
   modalGoogleSignInBtn: document.getElementById("modalGoogleSignInBtn"),
   authErrorMsg: document.getElementById("authErrorMsg"),
@@ -107,9 +111,14 @@ const els = {
   authStepPending: document.getElementById("authStepPending"),
   pendingUserSummary: document.getElementById("pendingUserSummary"),
   refreshStatusBtn: document.getElementById("refreshStatusBtn"),
+  pendingBackBtn: document.getElementById("pendingBackBtn"),
   pendingSignOutBtn: document.getElementById("pendingSignOutBtn"),
   authStepRejected: document.getElementById("authStepRejected"),
+  rejectedBackBtn: document.getElementById("rejectedBackBtn"),
   rejectedSignOutBtn: document.getElementById("rejectedSignOutBtn"),
+  authStepApproved: document.getElementById("authStepApproved"),
+  approvedUserSummary: document.getElementById("approvedUserSummary"),
+  continueToDirectoryBtn: document.getElementById("continueToDirectoryBtn"),
 };
 
 function isAdminUser() {
@@ -213,39 +222,76 @@ function renderAuthUI() {
   }
 }
 
-function openAuthModal() {
+function setStepState(stepEl, mode) {
+  stepEl.classList.remove("active", "done");
+  if (mode === "active" || mode === "done") stepEl.classList.add(mode);
+}
+
+function updateAccessPageContent() {
   els.authErrorMsg.hidden = true;
   els.regErrorMsg.hidden = true;
   els.authStepSignIn.hidden = true;
   els.registrationForm.hidden = true;
   els.authStepPending.hidden = true;
   els.authStepRejected.hidden = true;
+  els.authStepApproved.hidden = true;
 
   if (!state.authUser) {
-    els.authDialogTitle.textContent = "Sign In Required";
-    els.authDialogSubtitle.textContent = "Authenticated and admin-approved users can view detailed profiles and external links.";
+    setStepState(els.stepIndicator1, "active");
+    setStepState(els.stepIndicator2, "");
+    setStepState(els.stepIndicator3, "");
+    els.accessPageTitle.textContent = "Sign In & Registration";
+    els.accessPageSubtitle.textContent = "Browse the directory freely. Sign in and get approved to view detailed winner profiles, external links, and CSV exports.";
     els.authStepSignIn.hidden = false;
   } else if (isApprovedUser()) {
-    els.authDialog.close();
-    return;
+    setStepState(els.stepIndicator1, "done");
+    setStepState(els.stepIndicator2, "done");
+    setStepState(els.stepIndicator3, "done");
+    els.accessPageTitle.textContent = "Access Approved";
+    els.accessPageSubtitle.textContent = "Your account is active.";
+    els.approvedUserSummary.textContent = `Signed in as ${state.authUser.email}. You have full access to winner profiles, external links, and CSV exports.`;
+    els.authStepApproved.hidden = false;
   } else if (!state.userProfile) {
-    els.authDialogTitle.textContent = "Complete Registration";
-    els.authDialogSubtitle.textContent = "Submit your details for admin approval.";
+    setStepState(els.stepIndicator1, "done");
+    setStepState(els.stepIndicator2, "active");
+    setStepState(els.stepIndicator3, "");
+    els.accessPageTitle.textContent = "Complete Registration";
+    els.accessPageSubtitle.textContent = "Submit your details for administrator review.";
     els.regEmail.value = state.authUser.email || "";
     els.regName.value = state.authUser.displayName || "";
     els.registrationForm.hidden = false;
   } else if (state.userProfile.status === "pending") {
-    els.authDialogTitle.textContent = "Approval Pending";
-    els.authDialogSubtitle.textContent = "Your registration is awaiting admin review.";
+    setStepState(els.stepIndicator1, "done");
+    setStepState(els.stepIndicator2, "done");
+    setStepState(els.stepIndicator3, "active");
+    els.accessPageTitle.textContent = "Approval Pending";
+    els.accessPageSubtitle.textContent = "Your registration is awaiting review by the site administrator.";
     els.pendingUserSummary.textContent = `Signed in as ${state.userProfile.name} (${state.userProfile.email}) — ${state.userProfile.organisation}.`;
     els.authStepPending.hidden = false;
   } else {
-    els.authDialogTitle.textContent = "Access Not Approved";
-    els.authDialogSubtitle.textContent = "Please contact the site administrator.";
+    setStepState(els.stepIndicator1, "done");
+    setStepState(els.stepIndicator2, "done");
+    setStepState(els.stepIndicator3, "");
+    els.accessPageTitle.textContent = "Access Not Approved";
+    els.accessPageSubtitle.textContent = "Please contact the site administrator.";
     els.authStepRejected.hidden = false;
   }
+}
 
-  if (!els.authDialog.open) els.authDialog.showModal();
+function showAccessPage() {
+  updateAccessPageContent();
+  els.dashboardContent.hidden = true;
+  els.accessPage.hidden = false;
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function hideAccessPage() {
+  els.accessPage.hidden = true;
+  els.dashboardContent.hidden = false;
+}
+
+function openAuthModal() {
+  showAccessPage();
 }
 
 function requireApprovedAccess(onAllowed) {
@@ -311,8 +357,8 @@ async function handleGoogleSignIn() {
 
 async function handleSignOut() {
   await signOut(auth);
-  if (els.authDialog.open) els.authDialog.close();
   if (els.detailDialog.open) els.detailDialog.close();
+  hideAccessPage();
   switchTab("winners");
 }
 
@@ -751,8 +797,12 @@ onAuthStateChanged(auth, async (user) => {
   state.authReady = true;
   await fetchUserProfile(user);
   renderAuthUI();
-  if (els.authDialog.open && user) {
-    openAuthModal();
+  if (!els.accessPage.hidden) {
+    if (isApprovedUser()) {
+      hideAccessPage();
+    } else {
+      updateAccessPageContent();
+    }
   }
 });
 
@@ -806,10 +856,10 @@ els.closeDialogBtn.addEventListener("click", () => els.detailDialog.close());
 els.detailDialog.addEventListener("click", (e) => {
   if (e.target === els.detailDialog) els.detailDialog.close();
 });
-els.closeAuthDialogBtn.addEventListener("click", () => els.authDialog.close());
-els.authDialog.addEventListener("click", (e) => {
-  if (e.target === els.authDialog) els.authDialog.close();
-});
+els.backToDirectoryBtn.addEventListener("click", hideAccessPage);
+els.pendingBackBtn.addEventListener("click", hideAccessPage);
+els.rejectedBackBtn.addEventListener("click", hideAccessPage);
+els.continueToDirectoryBtn.addEventListener("click", hideAccessPage);
 els.modalGoogleSignInBtn.addEventListener("click", handleGoogleSignIn);
 els.registrationForm.addEventListener("submit", handleRegistrationSubmit);
 els.regSignOutBtn.addEventListener("click", handleSignOut);

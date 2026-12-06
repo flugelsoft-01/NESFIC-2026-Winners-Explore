@@ -24,147 +24,268 @@
   </header>
 
   <main class="container">
-    <section id="accessBanner" class="access-banner" aria-live="polite">
-      <span>🔒 <strong>Members-Only Links &amp; Profiles:</strong> Sign in with Google and complete registration (subject to admin approval) to open winner dossiers, external links, and exports.</span>
-      <button id="bannerAuthBtn" class="btn btn-sm btn-primary" type="button">Sign In / Register</button>
+    <!-- Dedicated Login / Registration Page View -->
+    <section id="accessPage" class="access-page" hidden aria-labelledby="accessPageTitle">
+      <div class="access-top-bar">
+        <button id="backToDirectoryBtn" class="btn btn-ghost" type="button">← Back to Winners Directory</button>
+      </div>
+
+      <div class="access-card">
+        <div class="access-card-header">
+          <span class="badge badge-neutral">Member Access</span>
+          <h2 id="accessPageTitle">Sign In &amp; Registration</h2>
+          <p id="accessPageSubtitle" class="dialog-subtitle">
+            Browse the directory freely. Sign in and get approved to view detailed winner profiles, external links, and CSV exports.
+          </p>
+        </div>
+
+        <ol class="stepper" aria-label="Registration steps">
+          <li id="stepIndicator1" class="step-item active">
+            <span class="step-num">1</span>
+            <span class="step-text">Google Sign-In</span>
+          </li>
+          <li id="stepIndicator2" class="step-item">
+            <span class="step-num">2</span>
+            <span class="step-text">Registration Form</span>
+          </li>
+          <li id="stepIndicator3" class="step-item">
+            <span class="step-num">3</span>
+            <span class="step-text">Admin Approval</span>
+          </li>
+        </ol>
+
+        <div class="access-card-body">
+          <!-- Step 1: Google Sign-In -->
+          <div id="authStepSignIn" class="auth-panel">
+            <div class="info-callout">
+              <strong>How access works:</strong>
+              <p>Sign in with your Google account, fill out a short registration form, and once approved by the site administrator, all winner dossiers and links are unlocked.</p>
+            </div>
+            <div class="form-actions">
+              <button id="modalGoogleSignInBtn" class="btn btn-primary btn-lg" type="button">Continue with Google</button>
+            </div>
+            <p id="authErrorMsg" class="error-text" hidden></p>
+          </div>
+
+          <!-- Step 2: Registration Form -->
+          <form id="registrationForm" class="auth-panel" hidden>
+            <div class="info-callout">
+              <strong>Step 2 of 3 — Tell us about yourself</strong>
+              <p>Your Google account is connected. Complete this quick form to submit your access request for review.</p>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="regEmail">Google Email</label>
+                <input id="regEmail" type="email" readonly />
+              </div>
+              <div class="field">
+                <label for="regName">Full Name *</label>
+                <input id="regName" type="text" required maxlength="120" placeholder="Your full name" />
+              </div>
+              <div class="field">
+                <label for="regOrg">Organisation / College / Company *</label>
+                <input id="regOrg" type="text" required maxlength="180" placeholder="e.g. Flugelsoft Labs / Assam Engineering College" />
+              </div>
+              <div class="field">
+                <label for="regDesignation">Designation / Role</label>
+                <input id="regDesignation" type="text" maxlength="120" placeholder="e.g. Founder, Researcher, Student" />
+              </div>
+              <div class="field">
+                <label for="regPurpose">Purpose of Access *</label>
+                <textarea id="regPurpose" rows="3" required maxlength="500" placeholder="Briefly describe how you plan to use this directory..."></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button id="submitRegBtn" class="btn btn-primary" type="submit">Submit Registration</button>
+              <button id="regSignOutBtn" class="btn btn-ghost" type="button">Sign Out</button>
+            </div>
+            <p id="regErrorMsg" class="error-text" hidden></p>
+          </form>
+
+          <!-- Step 3: Pending Approval -->
+          <div id="authStepPending" class="auth-panel" hidden>
+            <div class="status-box status-pending">
+              <strong>Step 3 of 3 — Pending Administrator Approval</strong>
+              <p id="pendingUserSummary"></p>
+              <p>Your registration has been received. Once the site administrator approves your request, you will be able to open all winner profiles, external links, and exports.</p>
+            </div>
+            <div class="form-actions">
+              <button id="refreshStatusBtn" class="btn btn-primary" type="button">Check Approval Status</button>
+              <button id="pendingBackBtn" class="btn btn-ghost" type="button">Browse Directory</button>
+              <button id="pendingSignOutBtn" class="btn btn-ghost" type="button">Sign Out</button>
+            </div>
+          </div>
+
+          <!-- Rejected -->
+          <div id="authStepRejected" class="auth-panel" hidden>
+            <div class="status-box status-rejected">
+              <strong>Access Request Not Approved</strong>
+              <p>Your registration was not approved by the administrator. Please contact the site administrator if you believe this is an error.</p>
+            </div>
+            <div class="form-actions">
+              <button id="rejectedBackBtn" class="btn btn-primary" type="button">Back to Directory</button>
+              <button id="rejectedSignOutBtn" class="btn btn-ghost" type="button">Sign Out</button>
+            </div>
+          </div>
+
+          <!-- Approved -->
+          <div id="authStepApproved" class="auth-panel" hidden>
+            <div class="status-box status-approved">
+              <strong>You're Approved!</strong>
+              <p id="approvedUserSummary">Your account is active and has full access to winner profiles, external links, and CSV exports.</p>
+            </div>
+            <div class="form-actions">
+              <button id="continueToDirectoryBtn" class="btn btn-primary" type="button">Open Winners Directory →</button>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="stats-grid" aria-label="Summary statistics">
-      <div class="stat-card">
-        <span class="stat-label">Total Winners</span>
-        <strong id="statTotal" class="stat-value">—</strong>
-      </div>
-      <div class="stat-card">
-        <span class="stat-label">Problem Statements</span>
-        <strong id="statProblems" class="stat-value">—</strong>
-      </div>
-      <div class="stat-card">
-        <span class="stat-label">Departmental / Industry</span>
-        <strong id="statSplit" class="stat-value">—</strong>
-      </div>
-      <div class="stat-card">
-        <span class="stat-label">High / Med Confidence</span>
-        <strong id="statConfidence" class="stat-value">—</strong>
-      </div>
-    </section>
+    <!-- Main Dashboard View -->
+    <div id="dashboardContent">
+      <section id="accessBanner" class="access-banner" aria-live="polite">
+        <span>🔒 <strong>Members-Only Links &amp; Profiles:</strong> Sign in with Google and complete registration (subject to admin approval) to open winner dossiers, external links, and exports.</span>
+        <button id="bannerAuthBtn" class="btn btn-sm btn-primary" type="button">Sign In / Register</button>
+      </section>
 
-    <nav class="view-tabs" aria-label="View mode">
-      <button id="tabWinners" class="tab-btn active" type="button" aria-selected="true">Winners Directory</button>
-      <button id="tabProblems" class="tab-btn" type="button" aria-selected="false">Problem Statements (63)</button>
-      <button id="tabAdmin" class="tab-btn" type="button" aria-selected="false" hidden>Admin Approvals</button>
-    </nav>
+      <section class="stats-grid" aria-label="Summary statistics">
+        <div class="stat-card">
+          <span class="stat-label">Total Winners</span>
+          <strong id="statTotal" class="stat-value">—</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Problem Statements</span>
+          <strong id="statProblems" class="stat-value">—</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Departmental / Industry</span>
+          <strong id="statSplit" class="stat-value">—</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">High / Med Confidence</span>
+          <strong id="statConfidence" class="stat-value">—</strong>
+        </div>
+      </section>
 
-    <section id="winnersView">
-      <div class="toolbar">
-        <div class="field search-field">
-          <label for="searchInput">Search</label>
-          <input id="searchInput" type="search" placeholder="Search name, college, company, skills, education, problem..." />
-        </div>
-        <div class="field">
-          <label for="typeFilter">Challenge</label>
-          <select id="typeFilter">
-            <option value="ALL">All Challenges</option>
-            <option value="Departmental">Departmental (152)</option>
-            <option value="Industry">Industry (30)</option>
-          </select>
-        </div>
-        <div class="field problem-field">
-          <label for="problemFilter">Problem Statement</label>
-          <select id="problemFilter">
-            <option value="ALL">All 63 Problem Statements</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="confidenceFilter">Confidence</label>
-          <select id="confidenceFilter">
-            <option value="ALL">All Levels</option>
-            <option value="High">High</option>
-            <option value="Medium">Medium</option>
-            <option value="Low">Low</option>
-            <option value="Not Found">Not Found</option>
-          </select>
-        </div>
-        <div class="field page-size-field">
-          <label for="pageSizeSelect">Per Page</label>
-          <select id="pageSizeSelect">
-            <option value="15">15</option>
-            <option value="25" selected>25</option>
-            <option value="50">50</option>
-            <option value="100">100</option>
-          </select>
-        </div>
-        <button id="resetBtn" class="btn btn-ghost" type="button">Reset</button>
-      </div>
+      <nav class="view-tabs" aria-label="View mode">
+        <button id="tabWinners" class="tab-btn active" type="button" aria-selected="true">Winners Directory</button>
+        <button id="tabProblems" class="tab-btn" type="button" aria-selected="false">Problem Statements (63)</button>
+        <button id="tabAdmin" class="tab-btn" type="button" aria-selected="false" hidden>Admin Approvals</button>
+      </nav>
 
-      <div class="results-meta">
-        <span id="resultsCount">Loading…</span>
-      </div>
-
-      <div class="table-wrap">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Problem</th>
-              <th>Winner &amp; App ID</th>
-              <th>Official Organisation</th>
-              <th>Education</th>
-              <th>Expertise &amp; Skills</th>
-              <th>Confidence</th>
-              <th>Details</th>
-            </tr>
-          </thead>
-          <tbody id="winnersBody"></tbody>
-        </table>
-      </div>
-
-      <div id="winnersPagination" class="pagination-bar" aria-label="Winners pagination"></div>
-    </section>
-
-    <section id="problemsView" hidden>
-      <div class="toolbar">
-        <div class="field search-field">
-          <label for="psSearchInput">Search Problem Statements</label>
-          <input id="psSearchInput" type="search" placeholder="Search problem ID, title, department, tags..." />
+      <section id="winnersView">
+        <div class="toolbar">
+          <div class="field search-field">
+            <label for="searchInput">Search</label>
+            <input id="searchInput" type="search" placeholder="Search name, college, company, skills, education, problem..." />
+          </div>
+          <div class="field">
+            <label for="typeFilter">Challenge</label>
+            <select id="typeFilter">
+              <option value="ALL">All Challenges</option>
+              <option value="Departmental">Departmental (152)</option>
+              <option value="Industry">Industry (30)</option>
+            </select>
+          </div>
+          <div class="field problem-field">
+            <label for="problemFilter">Problem Statement</label>
+            <select id="problemFilter">
+              <option value="ALL">All 63 Problem Statements</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="confidenceFilter">Confidence</label>
+            <select id="confidenceFilter">
+              <option value="ALL">All Levels</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+              <option value="Not Found">Not Found</option>
+            </select>
+          </div>
+          <div class="field page-size-field">
+            <label for="pageSizeSelect">Per Page</label>
+            <select id="pageSizeSelect">
+              <option value="15">15</option>
+              <option value="25" selected>25</option>
+              <option value="50">50</option>
+              <option value="100">100</option>
+            </select>
+          </div>
+          <button id="resetBtn" class="btn btn-ghost" type="button">Reset</button>
         </div>
-      </div>
-      <div class="results-meta">
-        <span id="psResultsCount"></span>
-      </div>
-      <div id="problemsGrid" class="problems-grid"></div>
-      <div id="problemsPagination" class="pagination-bar" aria-label="Problem statements pagination"></div>
-    </section>
 
-    <section id="adminView" hidden>
-      <div class="toolbar">
-        <div class="field">
-          <label for="adminStatusFilter">Filter Users by Status</label>
-          <select id="adminStatusFilter">
-            <option value="pending" selected>Pending Approval</option>
-            <option value="approved">Approved</option>
-            <option value="rejected">Rejected</option>
-            <option value="ALL">All Registered Users</option>
-          </select>
+        <div class="results-meta">
+          <span id="resultsCount">Loading…</span>
         </div>
-        <button id="refreshAdminBtn" class="btn btn-ghost" type="button">Refresh List</button>
-      </div>
-      <div class="results-meta">
-        <span id="adminCount">Loading users…</span>
-      </div>
-      <div class="table-wrap">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>User</th>
-              <th>Organisation &amp; Designation</th>
-              <th>Purpose of Access</th>
-              <th>Status</th>
-              <th>Actions</th>
-            </tr>
-          </thead>
-          <tbody id="adminUsersBody"></tbody>
-        </table>
-      </div>
-    </section>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Problem</th>
+                <th>Winner &amp; App ID</th>
+                <th>Official Organisation</th>
+                <th>Education</th>
+                <th>Expertise &amp; Skills</th>
+                <th>Confidence</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody id="winnersBody"></tbody>
+          </table>
+        </div>
+
+        <div id="winnersPagination" class="pagination-bar" aria-label="Winners pagination"></div>
+      </section>
+
+      <section id="problemsView" hidden>
+        <div class="toolbar">
+          <div class="field search-field">
+            <label for="psSearchInput">Search Problem Statements</label>
+            <input id="psSearchInput" type="search" placeholder="Search problem ID, title, department, tags..." />
+          </div>
+        </div>
+        <div class="results-meta">
+          <span id="psResultsCount"></span>
+        </div>
+        <div id="problemsGrid" class="problems-grid"></div>
+        <div id="problemsPagination" class="pagination-bar" aria-label="Problem statements pagination"></div>
+      </section>
+
+      <section id="adminView" hidden>
+        <div class="toolbar">
+          <div class="field">
+            <label for="adminStatusFilter">Filter Users by Status</label>
+            <select id="adminStatusFilter">
+              <option value="pending" selected>Pending Approval</option>
+              <option value="approved">Approved</option>
+              <option value="rejected">Rejected</option>
+              <option value="ALL">All Registered Users</option>
+            </select>
+          </div>
+          <button id="refreshAdminBtn" class="btn btn-ghost" type="button">Refresh List</button>
+        </div>
+        <div class="results-meta">
+          <span id="adminCount">Loading users…</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Organisation &amp; Designation</th>
+                <th>Purpose of Access</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminUsersBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -189,78 +310,6 @@
       <button id="closeDialogBtn" class="icon-btn" type="button" aria-label="Close modal">✕</button>
     </div>
     <div id="dialogBody" class="dialog-body"></div>
-  </dialog>
-
-  <!-- Authentication & Registration Modal -->
-  <dialog id="authDialog" class="detail-dialog auth-dialog" aria-labelledby="authDialogTitle">
-    <div class="dialog-header">
-      <div>
-        <span class="badge badge-neutral">Account &amp; Access</span>
-        <h2 id="authDialogTitle">Sign In Required</h2>
-        <p id="authDialogSubtitle" class="dialog-subtitle">Authenticated and admin-approved users can view detailed profiles and external links.</p>
-      </div>
-      <button id="closeAuthDialogBtn" class="icon-btn" type="button" aria-label="Close authentication modal">✕</button>
-    </div>
-    <div class="dialog-body">
-      <div id="authStepSignIn" class="auth-panel">
-        <p>Please sign in with your Google account to continue. New users will be asked to complete a brief registration form for admin approval.</p>
-        <button id="modalGoogleSignInBtn" class="btn btn-primary" type="button">Continue with Google</button>
-        <p id="authErrorMsg" class="error-text" hidden></p>
-      </div>
-
-      <form id="registrationForm" class="auth-panel" hidden>
-        <p>Complete your registration below. Your request will be reviewed by the site administrator.</p>
-        <div class="form-grid">
-          <div class="field">
-            <label for="regEmail">Google Email</label>
-            <input id="regEmail" type="email" readonly />
-          </div>
-          <div class="field">
-            <label for="regName">Full Name *</label>
-            <input id="regName" type="text" required maxlength="120" placeholder="Your full name" />
-          </div>
-          <div class="field">
-            <label for="regOrg">Organisation / College / Company *</label>
-            <input id="regOrg" type="text" required maxlength="180" placeholder="e.g. Flugelsoft Labs / AEC" />
-          </div>
-          <div class="field">
-            <label for="regDesignation">Designation / Role</label>
-            <input id="regDesignation" type="text" maxlength="120" placeholder="e.g. Founder, Researcher, Student" />
-          </div>
-          <div class="field">
-            <label for="regPurpose">Purpose of Access *</label>
-            <textarea id="regPurpose" rows="3" required maxlength="500" placeholder="Briefly describe how you plan to use this directory..."></textarea>
-          </div>
-        </div>
-        <div class="form-actions">
-          <button id="submitRegBtn" class="btn btn-primary" type="submit">Submit Registration</button>
-          <button id="regSignOutBtn" class="btn btn-ghost" type="button">Sign Out</button>
-        </div>
-        <p id="regErrorMsg" class="error-text" hidden></p>
-      </form>
-
-      <div id="authStepPending" class="auth-panel" hidden>
-        <div class="status-box status-pending">
-          <strong>Registration Pending Admin Approval</strong>
-          <p id="pendingUserSummary"></p>
-          <p>The site administrator must approve your account before you can open links or view winner profiles.</p>
-        </div>
-        <div class="form-actions">
-          <button id="refreshStatusBtn" class="btn btn-primary" type="button">Check Approval Status</button>
-          <button id="pendingSignOutBtn" class="btn btn-ghost" type="button">Sign Out</button>
-        </div>
-      </div>
-
-      <div id="authStepRejected" class="auth-panel" hidden>
-        <div class="status-box status-rejected">
-          <strong>Access Request Not Approved</strong>
-          <p>Your registration was not approved by the administrator. Please contact the site administrator if you believe this is an error.</p>
-        </div>
-        <div class="form-actions">
-          <button id="rejectedSignOutBtn" class="btn btn-ghost" type="button">Sign Out</button>
-        </div>
-      </div>
-    </div>
   </dialog>
 
   <script type="module" src="app.js"></script>
