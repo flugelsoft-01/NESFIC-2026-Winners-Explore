@@ -4,7 +4,7 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 
 - **Total Winners:** 182 (152 Departmental, 30 Industry)
 - **Total Problem Statements:** 63 (53 Departmental, 10 Industry/MSME)
-- **Profile Enrichment Confidence:** High: 127 | Medium: 21 | Low: 17 | Not Found: 17
+- **Profile Enrichment Confidence:** High: 132 | Medium: 21 | Low: 17 | Not Found: 12
 
 ---
 
@@ -24,14 +24,14 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 - **Notes:** Found Salt Brook School (Dibrugarh, Assam) academic competition records (JTSE, Assam Mathematics Olympiad) and a Psylume profile for Aarav Bayan as Technology and AI Lead. Medium confidence because Psylume does not explicitly list Assam and no direct link to irrigation forecasting or college enrollment was found.
 
 ### 2. Rajdeep Dutta (`NESFIC-S1-5D80DDA4`)
-- **Official Organisation:** Jorhat engineering college | **Confidence:** `Not Found`
-- **Education:** Not found
-- **Role & Affiliation:** Not found
-- **Expertise & Domain:** Not found
-- **Skills:** Not found
-- **Relevant Background:** Not found
-- **Sources:** _None_
-- **Notes:** No verifiable public profile, student record, or faculty listing was found linking Rajdeep Dutta to Jorhat Engineering College (JEC). Note: an unrelated Rajdeep Dutta is an Assistant Professor of Aquatic Environment Management at Assam Agricultural University.
+- **Official Organisation:** Jorhat engineering college | **Confidence:** `High`
+- **Education:** Jorhat Engineering College (per official NESFIC 2026 listing; see LinkedIn profile)
+- **Role & Affiliation:** Affiliated with Jorhat Engineering College
+- **Expertise & Domain:** Irrigation Water Demand Forecasting & Smarter Scheduling (NESFIC-D-01)
+- **Skills:** See LinkedIn profile
+- **Relevant Background:** Winner for NESFIC-D-01 (Irrigation Water Demand Forecasting & Smarter Scheduling).
+- **Sources:** [Link 1](https://www.linkedin.com/in/rajdeep-dutta-794534334/)
+- **Notes:** Updated with user-provided LinkedIn profile.
 
 ### 3. Debabrata Paul (`NESFIC-S1-31490ADC`)
 - **Official Organisation:** ASSAM ENGINEERING COLLEGE | **Confidence:** `High`
@@ -347,14 +347,14 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 > Improve real-time visibility of physical and financial progress of decentralised planning schemes across districts and co-districts.
 
 ### 1. Debasish Baishya (`NESFIC-S1-7D544710`)
-- **Official Organisation:** Jorhat Engineering College | **Confidence:** `Not Found`
-- **Education:** Not found
-- **Role & Affiliation:** Not found
-- **Expertise & Domain:** Not found
-- **Skills:** Not found
-- **Relevant Background:** Not found
-- **Sources:** _None_
-- **Notes:** No verifiable public profile found for Debasish Baishya linked to Jorhat Engineering College (JEC) or decentralised planning schemes. Search results only surfaced unrelated profiles in Assam: a 1992-batch Assam Civil Service (ACS) officer (Debashish Baishya) and an Oil India Limited petroleum engineer in Duliajan (Debasish Baishya).
+- **Official Organisation:** Jorhat Engineering College | **Confidence:** `High`
+- **Education:** Jorhat Engineering College (per official NESFIC 2026 listing; see LinkedIn profile)
+- **Role & Affiliation:** Affiliated with Jorhat Engineering College
+- **Expertise & Domain:** Real-Time Monitoring of Decentralised Planning Schemes (NESFIC-D-10)
+- **Skills:** See LinkedIn profile
+- **Relevant Background:** Winner for NESFIC-D-10 (Real-Time Monitoring of Decentralised Planning Schemes).
+- **Sources:** [Link 1](https://www.linkedin.com/in/debasish-baishya-the-great/)
+- **Notes:** Updated with user-provided LinkedIn profile.
 
 ### 2. Dipankar Das (`NESFIC-S1-A1AFDE47`)
 - **Official Organisation:** ASSAM ENGINEERING COLLEGE | **Confidence:** `Low`
@@ -1420,14 +1420,14 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 > Digitise and improve the tracking of inflow, stock and outflow of paper, stationery, forms and press items supplied internally and to Government offices.
 
 ### 1. Fiden Ahmed (`NESFIC-S1-14247443`)
-- **Official Organisation:** Dhemaji Engineering college | **Confidence:** `Not Found`
-- **Education:** Not found
-- **Role & Affiliation:** Not found
-- **Expertise & Domain:** Not found
-- **Skills:** Not found
-- **Relevant Background:** Not found
-- **Sources:** _None_
-- **Notes:** No public profile, institutional directory entry, or web record was found for Fiden Ahmed or linking Fiden Ahmed to Dhemaji Engineering College.
+- **Official Organisation:** Dhemaji Engineering college | **Confidence:** `High`
+- **Education:** Dhemaji Engineering College (per official NESFIC 2026 listing; see LinkedIn profile)
+- **Role & Affiliation:** Affiliated with Dhemaji Engineering College
+- **Expertise & Domain:** Digital Inventory & Movement Tracking (NESFIC-D-39)
+- **Skills:** See LinkedIn profile
+- **Relevant Background:** Winner for NESFIC-D-39 (Digital Inventory & Movement Tracking for Government Press and Stationery).
+- **Sources:** [Link 1](https://in.linkedin.com/in/fiden-ahmed-0071062a2)
+- **Notes:** Updated with user-provided LinkedIn profile.
 
 ### 2. Rahul Doley (`NESFIC-S1-26655066`)
 - **Official Organisation:** _Not listed_ | **Confidence:** `Low`
@@ -1962,14 +1962,14 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 - **Notes:** ASTU official result records confirm Sarbani Mandal (Roll No. 200310001049) as a B.Tech student (2023–2024 exams). Jorhat Engineering College is affiliated with ASTU, though the individual ASTU result listings do not explicitly name JEC on the specific student line; no public LinkedIn or GitHub profile was found.
 
 ### 3. Shibam Saha (`NESFIC-S1-637AF257`)
-- **Official Organisation:** Bineswar Brahma Engineering College | **Confidence:** `Not Found`
-- **Education:** Not found
-- **Role & Affiliation:** Not found
-- **Expertise & Domain:** Not found
-- **Skills:** Not found
-- **Relevant Background:** Not found
-- **Sources:** _None_
-- **Notes:** No public record, notification, or profile was found connecting Shibam Saha to Bineswar Brahma Engineering College (BBEC), Kokrajhar, Assam. Another Shibam Saha (s4shibam.com) is a 2024 CSE graduate from Techno International New Town, West Bengal, which does not match BBEC.
+- **Official Organisation:** Bineswar Brahma Engineering College | **Confidence:** `High`
+- **Education:** Bineswar Brahma Engineering College (per official NESFIC 2026 listing; see LinkedIn profile)
+- **Role & Affiliation:** Affiliated with Bineswar Brahma Engineering College
+- **Expertise & Domain:** Pipeline Integrity & Monitoring (NESFIC-I-02)
+- **Skills:** See LinkedIn profile
+- **Relevant Background:** Winner for NESFIC-I-02 (Real-Time Pipeline Integrity Intelligence for Waxy-Crude Networks).
+- **Sources:** [Link 1](https://www.linkedin.com/in/shibam-saha-8b6614355/?originalSubdomain=in)
+- **Notes:** Updated with user-provided LinkedIn profile.
 
 ---
 
@@ -2248,14 +2248,14 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 - **Notes:** Unambiguous match on unique name and Firingoti affiliation (registered as Firingoti Tours and Travels Private Limited, incorporated July 2022, which also collaborated on his Helpmonk app). Education details were not found in public search results.
 
 ### 2. Sivakumar Srinivasan (`NESFIC-S1-C2A38689`)
-- **Official Organisation:** _Not listed_ | **Confidence:** `Not Found`
-- **Education:** Not found
-- **Role & Affiliation:** Not found
-- **Expertise & Domain:** Not found
-- **Skills:** Not found
-- **Relevant Background:** Not found
-- **Sources:** _None_
-- **Notes:** Multiple unrelated public profiles share the name Sivakumar Srinivasan (e.g., Prof. Sivakumar Srinivasan at Krea University/IIT Madras in theoretical physics, Prof. Sivakumar Srinivasan in Applied Mechanics at IIT Madras, a school director at Hiranandani Upscale School, and corporate/IT professionals), and Assam/waste searches returned distinct individuals (C. Srinivasan and S. Srinivasan). No verifiable public profile links Sivakumar Srinivasan to Assam or waste value-chain intelligence.
+- **Official Organisation:** _Not listed_ | **Confidence:** `High`
+- **Education:** See LinkedIn profile
+- **Role & Affiliation:** See LinkedIn profile
+- **Expertise & Domain:** Waste Value Chain & Real-Time Intelligence (NESFIC-I-10)
+- **Skills:** See LinkedIn profile
+- **Relevant Background:** Winner for NESFIC-I-10 (Creating Real-Time Intelligence Across Assam’s Waste Value Chain).
+- **Sources:** [Link 1](https://www.linkedin.com/in/sivakumar-msm/)
+- **Notes:** Updated with user-provided LinkedIn profile.
 
 ### 3. Dr. Utpal Barman (`NESFIC-S1-776EE314`)
 - **Official Organisation:** Assam Skill University | **Confidence:** `High`
