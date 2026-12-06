@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NESFIC 2026 Winners &amp; Problem Statements Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Assam Innovation &amp; Startup Foundation · Stream 1 Results</p>
+        <h1>NESFIC 2026 Winners Explorer</h1>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="https://startup.assam.gov.in/nesfic26/result" target="_blank" rel="noopener noreferrer">Official Results ↗</a>
+        <button id="exportCsvBtn" class="btn btn-primary" type="button">Export Filtered CSV</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats-grid" aria-label="Summary statistics">
+      <div class="stat-card">
+        <span class="stat-label">Total Winners</span>
+        <strong id="statTotal" class="stat-value">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Problem Statements</span>
+        <strong id="statProblems" class="stat-value">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Departmental / Industry</span>
+        <strong id="statSplit" class="stat-value">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">High / Med Confidence</span>
+        <strong id="statConfidence" class="stat-value">—</strong>
+      </div>
+    </section>
+
+    <nav class="view-tabs" aria-label="View mode">
+      <button id="tabWinners" class="tab-btn active" type="button" aria-selected="true">Winners Directory</button>
+      <button id="tabProblems" class="tab-btn" type="button" aria-selected="false">Problem Statements (63)</button>
+    </nav>
+
+    <section id="winnersView">
+      <div class="toolbar">
+        <div class="field search-field">
+          <label for="searchInput">Search</label>
+          <input id="searchInput" type="search" placeholder="Search name, college, company, skills, education, problem..." />
+        </div>
+        <div class="field">
+          <label for="typeFilter">Challenge</label>
+          <select id="typeFilter">
+            <option value="ALL">All Challenges</option>
+            <option value="Departmental">Departmental (152)</option>
+            <option value="Industry">Industry (30)</option>
+          </select>
+        </div>
+        <div class="field problem-field">
+          <label for="problemFilter">Problem Statement</label>
+          <select id="problemFilter">
+            <option value="ALL">All 63 Problem Statements</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="confidenceFilter">Confidence</label>
+          <select id="confidenceFilter">
+            <option value="ALL">All Levels</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+            <option value="Not Found">Not Found</option>
+          </select>
+        </div>
+        <button id="resetBtn" class="btn btn-ghost" type="button">Reset</button>
+      </div>
+
+      <div class="results-meta">
+        <span id="resultsCount">Loading…</span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Problem</th>
+              <th>Winner &amp; App ID</th>
+              <th>Official Organisation</th>
+              <th>Education</th>
+              <th>Expertise &amp; Skills</th>
+              <th>Confidence</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody id="winnersBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="problemsView" hidden>
+      <div class="toolbar">
+        <div class="field search-field">
+          <label for="psSearchInput">Search Problem Statements</label>
+          <input id="psSearchInput" type="search" placeholder="Search problem ID, title, department, tags..." />
+        </div>
+      </div>
+      <div id="problemsGrid" class="problems-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="detailDialog" class="detail-dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-header">
+      <div>
+        <span id="dialogProblemBadge" class="badge badge-neutral"></span>
+        <h2 id="dialogTitle"></h2>
+        <p id="dialogSubtitle" class="dialog-subtitle"></p>
+      </div>
+      <button id="closeDialogBtn" class="icon-btn" type="button" aria-label="Close modal">✕</button>
+    </div>
+    <div id="dialogBody" class="dialog-body"></div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
