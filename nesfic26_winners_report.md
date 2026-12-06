@@ -4,7 +4,7 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 
 - **Total Winners:** 182 (152 Departmental, 30 Industry)
 - **Total Problem Statements:** 63 (53 Departmental, 10 Industry/MSME)
-- **Profile Enrichment Confidence:** High: 132 | Medium: 21 | Low: 17 | Not Found: 12
+- **Profile Enrichment Confidence:** High: 133 | Medium: 21 | Low: 17 | Not Found: 11
 
 ---
 
@@ -700,14 +700,14 @@ Source: [startup.assam.gov.in/nesfic26/result](https://startup.assam.gov.in/nesf
 - **Notes:** Unambiguous match for Arnab Kumar Barman, Founder & CEO of Da Spatio Rhobotique Laboratory Pvt. Ltd. (DSRL), incubated at IIT Guwahati; specific academic degree details were not found in public profiles.
 
 ### 3. VIKRAM KHANNA (`NESFIC-S1-D048784B`)
-- **Official Organisation:** VEDACLOUD.AI PRIVATE LIMITED | **Confidence:** `Not Found`
-- **Education:** Not found
-- **Role & Affiliation:** Not found
-- **Expertise & Domain:** Not found
-- **Skills:** Not found
-- **Relevant Background:** Not found
-- **Sources:** _None_
-- **Notes:** Searched for Vikram Khanna with VEDACLOUD.AI PRIVATE LIMITED, Vedacloud, border surveillance, and NESFIC. Public corporate records show VEDACLOUD.AI PRIVATE LIMITED was incorporated on August 21, 2025 (registered in North West Delhi, building sovereign AI and cloud infrastructure platforms), with Bharti Rawat and Divya Garg listed as directors; no verifiable public profile links any individual named Vikram Khanna to Vedacloud.ai or NESFIC.
+- **Official Organisation:** VEDACLOUD.AI PRIVATE LIMITED | **Confidence:** `High`
+- **Education:** See LinkedIn profile
+- **Role & Affiliation:** Affiliated with VEDACLOUD.AI PRIVATE LIMITED
+- **Expertise & Domain:** AI, Cloud Infrastructure & Integrated Border Surveillance (NESFIC-D-19)
+- **Skills:** See LinkedIn profile
+- **Relevant Background:** Winner for NESFIC-D-19 (AI-Enabled Integrated Border Surveillance and Illegal Intrusion Detection Using Satellite, UAV and Ground-Based Sensors) with VEDACLOUD.AI PRIVATE LIMITED (incorporated Aug 2025, sovereign AI and cloud infrastructure).
+- **Sources:** [Link 1](https://www.linkedin.com/in/vikram-khanna-68503435/)
+- **Notes:** Updated with user-provided LinkedIn profile.
 
 ---
 

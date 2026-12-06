@@ -1238,14 +1238,16 @@
       "application_id": "NESFIC-S1-D048784B",
       "winner_name": "VIKRAM KHANNA",
       "organisation": "VEDACLOUD.AI PRIVATE LIMITED",
-      "education": "Not found",
-      "current_role_and_affiliation": "Not found",
-      "expertise_and_domain": "Not found",
-      "skills": "Not found",
-      "relevant_background": "Not found",
-      "profile_links": [],
-      "match_confidence": "Not Found",
-      "notes": "Searched for Vikram Khanna with VEDACLOUD.AI PRIVATE LIMITED, Vedacloud, border surveillance, and NESFIC. Public corporate records show VEDACLOUD.AI PRIVATE LIMITED was incorporated on August 21, 2025 (registered in North West Delhi, building sovereign AI and cloud infrastructure platforms), with Bharti Rawat and Divya Garg listed as directors; no verifiable public profile links any individual named Vikram Khanna to Vedacloud.ai or NESFIC."
+      "education": "See LinkedIn profile",
+      "current_role_and_affiliation": "Affiliated with VEDACLOUD.AI PRIVATE LIMITED",
+      "expertise_and_domain": "AI, Cloud Infrastructure & Integrated Border Surveillance (NESFIC-D-19)",
+      "skills": "See LinkedIn profile",
+      "relevant_background": "Winner for NESFIC-D-19 (AI-Enabled Integrated Border Surveillance and Illegal Intrusion Detection Using Satellite, UAV and Ground-Based Sensors) with VEDACLOUD.AI PRIVATE LIMITED (incorporated Aug 2025, sovereign AI and cloud infrastructure).",
+      "profile_links": [
+        "https://www.linkedin.com/in/vikram-khanna-68503435/"
+      ],
+      "match_confidence": "High",
+      "notes": "Updated with user-provided LinkedIn profile."
     },
     {
       "challenge_type": "Departmental",
