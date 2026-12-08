@@ -39,10 +39,15 @@ const googleProvider = new GoogleAuthProvider();
 const state = {
   winners: [],
   problems: [],
+  stream2: [],
+  stream2Filtered: [],
+  patent: [],
   psMap: new Map(),
   filtered: [],
   winnersPage: 1,
   winnersPageSize: 25,
+  stream2Page: 1,
+  stream2PageSize: 15,
   problemsPage: 1,
   problemsPageSize: 12,
   authUser: null,
@@ -59,11 +64,22 @@ const els = {
   accessBanner: document.getElementById("accessBanner"),
   authHeaderSlot: document.getElementById("authHeaderSlot"),
   tabWinners: document.getElementById("tabWinners"),
+  tabStream2: document.getElementById("tabStream2"),
+  tabPatent: document.getElementById("tabPatent"),
   tabProblems: document.getElementById("tabProblems"),
   tabAdmin: document.getElementById("tabAdmin"),
   winnersView: document.getElementById("winnersView"),
+  stream2View: document.getElementById("stream2View"),
+  patentView: document.getElementById("patentView"),
   problemsView: document.getElementById("problemsView"),
   adminView: document.getElementById("adminView"),
+  s2SearchInput: document.getElementById("s2SearchInput"),
+  s2PageSizeSelect: document.getElementById("s2PageSizeSelect"),
+  s2ResultsCount: document.getElementById("s2ResultsCount"),
+  stream2Body: document.getElementById("stream2Body"),
+  stream2Pagination: document.getElementById("stream2Pagination"),
+  patentResultsCount: document.getElementById("patentResultsCount"),
+  patentBody: document.getElementById("patentBody"),
   searchInput: document.getElementById("searchInput"),
   typeFilter: document.getElementById("typeFilter"),
   problemFilter: document.getElementById("problemFilter"),
@@ -519,15 +535,15 @@ function renderPagination(container, currentPage, totalItems, pageSize, onPageCh
 }
 
 function renderStats() {
-  const total = state.winners.length;
-  const dept = state.winners.filter((w) => w.challenge_type === "Departmental").length;
-  const ind = state.winners.filter((w) => w.challenge_type === "Industry").length;
+  const s1Total = state.winners.length;
+  const s2Total = state.stream2.length;
+  const patTotal = state.patent.length;
   const hm = state.winners.filter((w) => w.match_confidence === "High" || w.match_confidence === "Medium").length;
 
-  els.statTotal.textContent = String(total);
+  els.statTotal.textContent = String(s1Total + s2Total + patTotal);
+  els.statSplit.textContent = `${s1Total} / ${s2Total} / ${patTotal}`;
   els.statProblems.textContent = String(state.problems.length);
-  els.statSplit.textContent = `${dept} / ${ind}`;
-  els.statConfidence.textContent = `${hm} / ${total}`;
+  els.statConfidence.textContent = `${hm} / ${s1Total}`;
 }
 
 function populateProblemDropdown() {
@@ -654,6 +670,17 @@ function openWinnerDialog(w) {
   addDetailBlock(frag, "Expertise & Domain", w.expertise_and_domain);
   addDetailBlock(frag, "Skills", w.skills);
   addDetailBlock(frag, "Relevant Background", w.relevant_background);
+  if (w.company_details) {
+    const c = w.company_details;
+    const compLines = [
+      `CIN/LLPIN: ${c.cin_or_llpin || "Not found"} | Inc: ${c.incorporation_year || "Not found"} | HQ: ${c.headquarters || "Not found"}`,
+      `Sector & Products: ${c.sector_and_products || "Not found"}`,
+      `Turnover / Revenue: ${c.turnover_or_revenue || "Not publicly disclosed"} | Paid-up Capital: ${c.paid_up_capital || "Not found"}`,
+      `Funding / Grants: ${c.funding_or_grants || "Not found"}`,
+      `Website: ${c.company_website || "Not found"}`,
+    ].join("\n");
+    addDetailBlock(frag, "Company Details & Turnover", compLines);
+  }
   if (w.notes) {
     addDetailBlock(frag, "Research Notes", w.notes);
   }
@@ -737,20 +764,202 @@ function renderProblemsGrid() {
   });
 }
 
+function openEntityDialog(item) {
+  els.dialogProblemBadge.textContent = item.category || "Winner";
+  els.dialogTitle.textContent = item.entity_name;
+  els.dialogSubtitle.textContent = `${item.cin_or_llpin !== "Not found" ? item.cin_or_llpin + " · " : ""}${item.headquarters || "India"} · Confidence: ${item.company_confidence}`;
+
+  const frag = document.createDocumentFragment();
+  if (item.category === "Patent" || (item.patent_details && item.patent_details !== "Not publicly listed")) {
+    addDetailBlock(frag, "Patent Details", item.patent_details);
+  }
+  addDetailBlock(frag, "Sector & Products", item.sector_and_products);
+  addDetailBlock(
+    frag,
+    "Company Registration & Financials",
+    `CIN / LLPIN: ${item.cin_or_llpin || "Not found"}\nIncorporated: ${item.incorporation_year || "Not found"}\nHeadquarters: ${item.headquarters || "Not found"}\nTurnover / Revenue: ${item.turnover_or_revenue || "Not publicly disclosed"}\nPaid-up Capital: ${item.paid_up_capital || "Not found"}\nFunding / Grants: ${item.funding_or_grants || "Not found"}\nWebsite: ${item.company_website || "Not found"}`
+  );
+
+  for (const fd of item.founders || []) {
+    const fBlock = el("div", "detail-block");
+    fBlock.appendChild(el("h4", null, `Founder — ${fd.founder_name} (${fd.role || "Founder"}) [${fd.match_confidence}]`));
+    fBlock.appendChild(el("p", null, `Education: ${fd.education || "Not found"}`));
+    fBlock.appendChild(el("p", null, `Expertise: ${fd.expertise_and_domain || "Not found"}`));
+    fBlock.appendChild(el("p", null, `Skills: ${fd.skills || "Not found"}`));
+    fBlock.appendChild(el("p", null, `Prior Experience: ${fd.prior_experience || "Not found"}`));
+    const fLinks = (fd.profile_links || []).filter((u) => /^https?:\/\//i.test(u));
+    if (fLinks.length > 0) {
+      const lRow = el("div", "links-list");
+      for (const u of fLinks) {
+        const a = document.createElement("a");
+        a.href = u;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = u;
+        lRow.appendChild(a);
+      }
+      fBlock.appendChild(lRow);
+    }
+    frag.appendChild(fBlock);
+  }
+
+  const linksBlock = el("div", "detail-block");
+  linksBlock.appendChild(el("h4", null, "Company & Reference Links"));
+  const linksRow = el("div", "links-list");
+  const validLinks = (item.company_links || []).filter((u) => /^https?:\/\//i.test(u));
+  if (validLinks.length === 0) {
+    linksRow.appendChild(el("span", "cell-sub", "No verified public links found."));
+  } else {
+    for (const url of validLinks) {
+      const a = document.createElement("a");
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = url;
+      linksRow.appendChild(a);
+    }
+  }
+  linksBlock.appendChild(linksRow);
+  frag.appendChild(linksBlock);
+
+  if (item.notes) addDetailBlock(frag, "Research Notes", item.notes);
+  els.dialogBody.replaceChildren(frag);
+  els.detailDialog.showModal();
+}
+
+function applyStream2Filters() {
+  const q = els.s2SearchInput.value.trim().toLowerCase();
+  state.stream2Filtered = state.stream2.filter((s) => {
+    if (!q) return true;
+    const founderText = (s.founders || [])
+      .map((f) => `${f.founder_name} ${f.role} ${f.education} ${f.expertise_and_domain} ${f.skills}`)
+      .join(" ");
+    const hay = `${s.entity_name} ${s.cin_or_llpin} ${s.headquarters} ${s.sector_and_products} ${s.turnover_or_revenue} ${founderText}`.toLowerCase();
+    return hay.includes(q);
+  });
+  state.stream2Page = 1;
+  renderStream2Table();
+}
+
+function renderStream2Table() {
+  const total = state.stream2Filtered.length;
+  const totalPages = Math.max(1, Math.ceil(total / state.stream2PageSize));
+  state.stream2Page = Math.min(state.stream2Page, totalPages);
+  const start = (state.stream2Page - 1) * state.stream2PageSize;
+  const slice = state.stream2Filtered.slice(start, start + state.stream2PageSize);
+
+  els.s2ResultsCount.textContent = `Showing ${slice.length} of ${total} Stream 2 winners (${state.stream2.length} total)`;
+  const frag = document.createDocumentFragment();
+  for (const s of slice) {
+    const tr = document.createElement("tr");
+
+    const tdEnt = document.createElement("td");
+    tdEnt.appendChild(el("div", "cell-title", s.entity_name));
+    tdEnt.appendChild(el("div", "cell-sub", s.cin_or_llpin !== "Not found" ? s.cin_or_llpin : "CIN not listed"));
+    tr.appendChild(tdEnt);
+
+    const tdSec = document.createElement("td");
+    tdSec.appendChild(el("div", "cell-title", s.headquarters || "—"));
+    tdSec.appendChild(el("div", "cell-sub clamp-2", s.sector_and_products || ""));
+    tr.appendChild(tdSec);
+
+    const tdTurn = document.createElement("td");
+    tdTurn.appendChild(el("div", "clamp-2", s.turnover_or_revenue || "Not publicly disclosed"));
+    if (s.paid_up_capital && s.paid_up_capital !== "Not found") {
+      tdTurn.appendChild(el("div", "cell-sub", `Paid-up: ${s.paid_up_capital}`));
+    }
+    tr.appendChild(tdTurn);
+
+    const tdFounders = document.createElement("td");
+    const fNames = (s.founders || []).map((f) => f.founder_name).join(", ");
+    tdFounders.appendChild(el("div", "clamp-2", fNames || "—"));
+    tr.appendChild(tdFounders);
+
+    const tdConf = document.createElement("td");
+    tdConf.appendChild(el("span", confidenceBadgeClass(s.company_confidence), s.company_confidence));
+    tr.appendChild(tdConf);
+
+    const tdBtn = document.createElement("td");
+    const btn = el("button", "btn btn-ghost btn-sm", "View");
+    btn.type = "button";
+    btn.addEventListener("click", () => requireApprovedAccess(() => openEntityDialog(s)));
+    tdBtn.appendChild(btn);
+    tr.appendChild(tdBtn);
+
+    frag.appendChild(tr);
+  }
+  els.stream2Body.replaceChildren(frag);
+  renderPagination(els.stream2Pagination, state.stream2Page, total, state.stream2PageSize, (p) => {
+    state.stream2Page = p;
+    renderStream2Table();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
+function renderPatentTable() {
+  els.patentResultsCount.textContent = `Showing ${state.patent.length} Patent Category Winners`;
+  const frag = document.createDocumentFragment();
+  for (const p of state.patent) {
+    const tr = document.createElement("tr");
+
+    const tdEnt = document.createElement("td");
+    tdEnt.appendChild(el("div", "cell-title", p.entity_name));
+    tdEnt.appendChild(el("div", "cell-sub", `${p.cin_or_llpin || ""} · ${p.headquarters || ""}`));
+    tr.appendChild(tdEnt);
+
+    const tdPat = document.createElement("td");
+    tdPat.appendChild(el("div", "clamp-2", p.patent_details || "Not publicly listed"));
+    tr.appendChild(tdPat);
+
+    const tdTurn = document.createElement("td");
+    tdTurn.appendChild(el("div", "clamp-2", p.turnover_or_revenue || "Not publicly disclosed"));
+    if (p.paid_up_capital && p.paid_up_capital !== "Not found") {
+      tdTurn.appendChild(el("div", "cell-sub", `Paid-up: ${p.paid_up_capital}`));
+    }
+    tr.appendChild(tdTurn);
+
+    const tdFounders = document.createElement("td");
+    tdFounders.appendChild(el("div", "clamp-2", (p.founders || []).map((f) => f.founder_name).join(", ")));
+    tr.appendChild(tdFounders);
+
+    const tdConf = document.createElement("td");
+    tdConf.appendChild(el("span", confidenceBadgeClass(p.company_confidence), p.company_confidence));
+    tr.appendChild(tdConf);
+
+    const tdBtn = document.createElement("td");
+    const btn = el("button", "btn btn-ghost btn-sm", "View");
+    btn.type = "button";
+    btn.addEventListener("click", () => requireApprovedAccess(() => openEntityDialog(p)));
+    tdBtn.appendChild(btn);
+    tr.appendChild(tdBtn);
+
+    frag.appendChild(tr);
+  }
+  els.patentBody.replaceChildren(frag);
+}
+
 function switchTab(tab) {
   const isWinners = tab === "winners";
+  const isStream2 = tab === "stream2";
+  const isPatent = tab === "patent";
   const isProblems = tab === "problems";
   const isAdmin = tab === "admin" && isAdminUser();
 
   els.tabWinners.classList.toggle("active", isWinners);
+  els.tabStream2.classList.toggle("active", isStream2);
+  els.tabPatent.classList.toggle("active", isPatent);
   els.tabProblems.classList.toggle("active", isProblems);
   els.tabAdmin.classList.toggle("active", isAdmin);
 
   els.tabWinners.setAttribute("aria-selected", String(isWinners));
+  els.tabStream2.setAttribute("aria-selected", String(isStream2));
+  els.tabPatent.setAttribute("aria-selected", String(isPatent));
   els.tabProblems.setAttribute("aria-selected", String(isProblems));
   els.tabAdmin.setAttribute("aria-selected", String(isAdmin));
 
   els.winnersView.hidden = !isWinners;
+  els.stream2View.hidden = !isStream2;
+  els.patentView.hidden = !isPatent;
   els.problemsView.hidden = !isProblems;
   els.adminView.hidden = !isAdmin;
 
@@ -807,20 +1016,28 @@ onAuthStateChanged(auth, async (user) => {
 });
 
 async function init() {
-  const [winnersResp, problemsResp] = await Promise.all([
+  const [winnersResp, problemsResp, stream2Resp, patentResp] = await Promise.all([
     fetch("nesfic26_winners_enriched.json"),
     fetch("nesfic26_problem_statements.json"),
+    fetch("nesfic26_stream2_enriched.json"),
+    fetch("nesfic26_patent_enriched.json"),
   ]);
   const winnersJson = await winnersResp.json();
   const problemsJson = await problemsResp.json();
+  const stream2Json = await stream2Resp.json();
+  const patentJson = await patentResp.json();
 
   state.winners = winnersJson.winners || [];
   state.problems = problemsJson.problem_statements || [];
+  state.stream2 = stream2Json || [];
+  state.patent = patentJson || [];
   state.psMap = new Map(state.problems.map((p) => [p.problem_id, p]));
 
   renderStats();
   populateProblemDropdown();
   applyFilters();
+  applyStream2Filters();
+  renderPatentTable();
   renderProblemsGrid();
 }
 
@@ -847,7 +1064,15 @@ els.psSearchInput.addEventListener("input", () => {
   renderProblemsGrid();
 });
 els.tabWinners.addEventListener("click", () => switchTab("winners"));
+els.tabStream2.addEventListener("click", () => switchTab("stream2"));
+els.tabPatent.addEventListener("click", () => switchTab("patent"));
 els.tabProblems.addEventListener("click", () => switchTab("problems"));
+els.s2SearchInput.addEventListener("input", applyStream2Filters);
+els.s2PageSizeSelect.addEventListener("change", () => {
+  state.stream2PageSize = Number(els.s2PageSizeSelect.value) || 15;
+  state.stream2Page = 1;
+  renderStream2Table();
+});
 els.tabAdmin.addEventListener("click", () => switchTab("admin"));
 els.adminStatusFilter.addEventListener("change", loadAdminUsers);
 els.refreshAdminBtn.addEventListener("click", loadAdminUsers);

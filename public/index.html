@@ -155,12 +155,12 @@
           <strong id="statTotal" class="stat-value">—</strong>
         </div>
         <div class="stat-card">
-          <span class="stat-label">Problem Statements</span>
-          <strong id="statProblems" class="stat-value">—</strong>
+          <span class="stat-label">Stream 1 / Stream 2 / Patent</span>
+          <strong id="statSplit" class="stat-value">—</strong>
         </div>
         <div class="stat-card">
-          <span class="stat-label">Departmental / Industry</span>
-          <strong id="statSplit" class="stat-value">—</strong>
+          <span class="stat-label">Problem Statements</span>
+          <strong id="statProblems" class="stat-value">—</strong>
         </div>
         <div class="stat-card">
           <span class="stat-label">High / Med Confidence</span>
@@ -169,7 +169,9 @@
       </section>
 
       <nav class="view-tabs" aria-label="View mode">
-        <button id="tabWinners" class="tab-btn active" type="button" aria-selected="true">Winners Directory</button>
+        <button id="tabWinners" class="tab-btn active" type="button" aria-selected="true">Stream 1 Winners (182)</button>
+        <button id="tabStream2" class="tab-btn" type="button" aria-selected="false">Stream 2 · Open Challenge (31)</button>
+        <button id="tabPatent" class="tab-btn" type="button" aria-selected="false">Patent Winners (4)</button>
         <button id="tabProblems" class="tab-btn" type="button" aria-selected="false">Problem Statements (63)</button>
         <button id="tabAdmin" class="tab-btn" type="button" aria-selected="false" hidden>Admin Approvals</button>
       </nav>
@@ -238,6 +240,63 @@
         </div>
 
         <div id="winnersPagination" class="pagination-bar" aria-label="Winners pagination"></div>
+      </section>
+
+      <section id="stream2View" hidden>
+        <div class="toolbar">
+          <div class="field search-field">
+            <label for="s2SearchInput">Search Stream 2 Startups &amp; Founders</label>
+            <input id="s2SearchInput" type="search" placeholder="Search entity name, founders, sector, CIN, skills, education..." />
+          </div>
+          <div class="field page-size-field">
+            <label for="s2PageSizeSelect">Per Page</label>
+            <select id="s2PageSizeSelect">
+              <option value="10">10</option>
+              <option value="15" selected>15</option>
+              <option value="31">All (31)</option>
+            </select>
+          </div>
+        </div>
+        <div class="results-meta">
+          <span id="s2ResultsCount">Loading…</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Startup / Entity &amp; CIN</th>
+                <th>Headquarters &amp; Sector</th>
+                <th>Turnover / Capital</th>
+                <th>Founders</th>
+                <th>Confidence</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody id="stream2Body"></tbody>
+          </table>
+        </div>
+        <div id="stream2Pagination" class="pagination-bar" aria-label="Stream 2 pagination"></div>
+      </section>
+
+      <section id="patentView" hidden>
+        <div class="results-meta">
+          <span id="patentResultsCount">Showing 4 Patent Category Winners</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Entity &amp; CIN</th>
+                <th>Patent Details</th>
+                <th>Turnover / Capital</th>
+                <th>Founders</th>
+                <th>Confidence</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody id="patentBody"></tbody>
+          </table>
+        </div>
       </section>
 
       <section id="problemsView" hidden>

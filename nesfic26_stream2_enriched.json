@@ -1,0 +1,1377 @@
+[
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U33100AS2020PTC019852",
+    "company_confidence": "High",
+    "company_links": [
+      "https://symbica.in",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOgBNaKdJuRUSpETbhQsz14Ek2fYPJzZxpBojUt0rmOMLJLUd3On9iKRbBX_W1HQrXNMvltafCHpsla-Bi3tdwDYF45p3ZMzdfTRJvpy5m2vPPOEg-dcb28SnvKxWmoZ5TVDbcO5AHaaa8Ek37kXVtFutnw7kFLC8gNswt_FCacjKdqwTmpE7CftMf",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzBtV8yw4ZzPJglIgYLF9_04oFfyes1IqytSjw-fCSkSUnEpTDx-ClZNJlDdsFCh1k1gqW8rxrNthRltteY2C1Ii2D0Qw4S5HuVH1kH2sDD7N6uR5Wh78EqMd53bZLcj0Jfizq4t2-D8L0DRpxw3LyDWe3s4Btzhnq7ZpC2Uh56Yk=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk7QBND0cquxHyXBbuW4nhDL1GkKCvOG121e-oTva0m6cs03TkOaZIViPxWzhXC_-6kTtvaaBYVVhtNIHUMXayU655t9clTbDCRZcZypVCviquY1cLQqPHEDkuLLI4yw-IdoO5UX2k"
+    ],
+    "company_website": "https://symbica.in",
+    "entity_name": "Symbica Private Limited",
+    "founders": [
+      {
+        "education": "B.E. in Electronics and Telecommunication Engineering, Assam Engineering College (AEC), Guwahati (2014–2018)",
+        "expertise_and_domain": "Industrial robotics, assistive medical devices, smart myoelectric bionic prosthetics, social-impact medtech",
+        "founder_name": "Nilotpal Baruah",
+        "match_confidence": "High",
+        "prior_experience": "NIDHI-EIR Fellow (IIM Calcutta Innovation Park); BIRAC Biotechnology Ignition Grant (BIG North East) grantee via KIIT-TBI; led Symbica to win the National Startup Award 2022 and incubate at BioNEST IIT Guwahati; speaker/mentor on design thinking, orthotics, and prosthetics.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaAg3P8d7DV8pAyEPZkRStamwtcIj5dwXB1IxibK_P5byRJDv_4QMQU_apgYQCUUPfFjH-hM7PjIzaI6n1VLa4I9mzMbt3wq8y_7j0b2qZik7VfOw8ZVMeYGcZo1UJZnB26ZIuAqtAs3GQyOAKpkUPYgRGYu8kHSD_e2g=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKmkRoI1fzd16Nu9PcCqLFCd6tHJ_sqcRSWT7PWp4DHBrc1E1IUYgPD0yGNEkanOMgLsnS8AKFxi4xlisXXPyr6ox7hGQsDE9zk0syWGcf5GTFn-vc33A3iYEruI2c65qf",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdkizvHpvQnrWn0YiacKWgxoRN08cN8S-1Ojz9lq3zsTDWq_tRhek5g7rO4xectOYkw2Mb0ejfyDBrWVBYN4V0I5solwg6BnoXod11NxN25h_RuJv0syA="
+        ],
+        "role": "Co-Founder, CEO & Director",
+        "skills": "Industrial robotics, embedded systems, bionic prosthetic engineering, hardware prototyping, medtech startup leadership, grant fundraising"
+      },
+      {
+        "education": "M.Tech. in Mechanical Engineering, Indian Institute of Technology Guwahati (IIT Guwahati, ~June 2021)",
+        "expertise_and_domain": "Mechanical and electronics engineering, embedded systems, robotics, nanotechnology fabrication, assistive medical devices",
+        "founder_name": "Sandhan Sarma",
+        "match_confidence": "High",
+        "prior_experience": "Technical and supervisory roles at the Centre for Nanotechnology, IIT Guwahati (associated with INUP-i2i); co-authored aerospace/mechanical research in the AIAA Journal of Spacecraft and Rockets on hybrid rocket nozzles.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFutPxwijvHIrd3qCV8_vmuHlexQp2nFdvLMg-vFvpttXSkI6tI2TdEj4o_ccRosLzbcKLkNeGMwbcqtBPDi-9_Ca8mqe6Exj7vBqMrMGwX4wjDfh0r9s3p-wCg",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_0aa8gKZbrP63bWdjiTAmZztcZLUycB_L2VUhgg_QqtLn6PbEuYoOiQS5IAlQdyy1sAlymYkJQngNu1YW0KvoO3fW3Gm7eaRywuBN1X7jEV6Zms66ldICETsKLcPU-KwPUQwboDZB",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBdjdx_vLiGAmt7j63CYjWul8EAnkwK1GXvV8U59znHWJHaiDW3IrOIhs5p_KmQB1TvMPOOB60Q8II8fF_FAl450YwfxiQhKICOfp62tFFtAnl",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEoP0uWTofPt9cDIXUG1HjhXPPHpyBfYZhh-RAsbJ-s-UlX-oGJ9R27uCDmAe4H85u0s8hPJxTinUllbMtXveKCjhakJKB43z8Sa5VuCHJyxz4hF8uPLU52ZAU4aR4CACmWTmneBBnAgZLROrN6T09xw=="
+        ],
+        "role": "Co-Founder (Ecosystem / Technical Leadership; MCA registry lists Subhajit Dhar as co-director)",
+        "skills": "Mechanical engineering, electronics & telecommunication, embedded systems, robotics, Python programming, nanofabrication"
+      }
+    ],
+    "funding_or_grants": "Incubated at BioNEST IIT Guwahati (IITG-TIDF); supported under BIRAC Biotechnology Ignition Grant (BIG North East via KIIT-TBI), NIDHI-EIR (IIM Calcutta Innovation Park), MeitY TIDE 2.0, Assam Startup, and NRL Ideation; National Startup Award 2022 winner (DPIIT-recognized startup & Udyam Micro Enterprise).",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "2020",
+    "notes": "Incorporated Jan 21, 2020. MCA corporate filings list Nilotpal Baruah and Subhajit Dhar as registered directors; Sandhan Sarma and Zeeshan Nawaz are documented as co-founders in IIT Guwahati / INUP-i2i and ecosystem records. Nilotpal Baruah also uses the full name Nilotpal Dutta Baruah.",
+    "paid_up_capital": "Paid-up Capital: ₹10,000; Authorised Capital: ₹10,00,000 (₹10 Lakh) (per Tofler / TheCompanyCheck)",
+    "patent_details": "Not publicly listed (specific patent application or grant numbers not publicly indexed in open databases)",
+    "sector_and_products": "Healthcare / Medical Devices & Assistive Technology; develops and manufactures smart multi-articulating, adaptive myoelectric bionic prosthetic hands (flagship product: Vardaan / Vardaan 5+ with smart auto-grasp, 5-finger motion, sweat resistance, and custom skin tones) for upper-limb amputees.",
+    "turnover_or_revenue": "₹21.36 Lakh (FY 2025, per TheCompanyCheck / Tracxn; reported EBITDA and net loss of ₹6.12 Lakh)"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U72100AS2025PTC027508",
+    "company_confidence": "High",
+    "company_links": [
+      "https://xelaialgaetech.com",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1baJrBVQrHMGpvHW3wWHTQiPpvRCF3mfQDnNhLyMGda1T_G5X8a3hbTeZBCA0YGd3AJfwcN7RpgY-pgIV3I3SglKScQhXVnuk7kI1-B_HGw==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE5S5xEVvMxSsiyXxykoRBlnloROyCYENZvVEg6VGdzsooPAtP7kDSNpP8wwqd_x-ogaxfig7IJz67WYa3DJJD3OJuKdmsZgyhKj0LoKZw9FMMq7TGctM1CK5h6gkkU5kOTtG0RCnrW670FclRVhaZuGBCVXFlqACG1vE2UbxsaqqPjGoj6LwtZXvHBAo4fI1Kz3Vsyh9UnxvT7DtQFye6bMgZcbpBdYbtiraNqg==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSfx5GpZ8GeWGoJjNCvh8b0K7oJHJRGEnQ3ArbJRWFOVspFv-AZRyhoyWgI0kqpTz_djCg2FOsL3GpnP3tkE_hGlN9z-iVRhRUCucWiKLEFEB5y1O6wRGMOawB2EYd",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE79FjpDPaYYGDpsF-el_3paPhLGCXGzmSRnK30fc60ee1GNLBYGG0Bl6gP6qs2d9BeOEdddawU9rI2uguY1C9MNl5rWTKaoXJX-pFs7Seo1b85PI876MUgTxd053V54U2WcTuqGttn3w0TPrIgW3rB-GMsspzQdOGgkQ=="
+    ],
+    "company_website": "https://xelaialgaetech.com",
+    "entity_name": "Xelai Algaetech Private Limited",
+    "founders": [
+      {
+        "education": "Ph.D. in Energy (Department of Energy, Tezpur University, Assam); Bachelor of Engineering (B.E.)",
+        "expertise_and_domain": "Algal biotechnology, bioenergy and algal biofuels, photobioreactor design, automated microalgae cultivation, carbon capture",
+        "founder_name": "Dr. Doljit Borah",
+        "match_confidence": "High",
+        "prior_experience": "Senior Research Fellow on a DBT-sponsored Indo-Brazil collaborative bioenergy project (including research stay at Federal University of Rio de Janeiro); Project Associate at Tezpur University Technology Enabling Centre (TEC); co-inventor on Indian Patent Application 202231069759 (STAMP photobioreactor).",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHozCU1SwZOtQaHjKD0s4ISFk4S1pyCDGUvyClNag8vguA7gekdVP5vEa68-utXqUvTrXpHk2ulGVLlLgCgGAyDNQm8p2A0s7ha570nmd_PJSaXKAZrSXhBe7wXItyqQmnAqvtKK5Cs2lY=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElTY3PmXpZ7K06yiyIcNwtNHALcuGU79PU-wwE0QSB7QzwPAvvATMpF41kymYz7JDbDJTPFRg11yAI4lbllJYveLhPtcx0cEzPUZPj0FAXAbg=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUPYf6ozlSthBG_LJzcAMJLhGDqdU2DfWp7YsiJatfGmqnpppEOLO1tXRqSu8Y42u8OB92-ToRMV45XLnocZkgJQS8Alu41zt5uXuT2EHfMpU8A9gOLsut_zpKOVvC7a6CjAeY4i1O7wZCmfFIZQ=="
+        ],
+        "role": "Founder & Director",
+        "skills": "Photobioreactor engineering, microalgae cultivation and harvesting, biofouling mitigation, automated bioprocess control, academic R&D commercialization"
+      },
+      {
+        "education": "Background in education, computer applications, office automation, and financial accounting (specific degree/institution not publicly listed)",
+        "expertise_and_domain": "Startup administration, financial accounting, official documentation, corporate communications and outreach",
+        "founder_name": "Mrs. Pompi Haszarika",
+        "match_confidence": "High",
+        "prior_experience": "Director at Xelai Algaetech Private Limited handling administrative matters, official documentation, communications, and promotional activities (distinct from namesake scientist Dr. Pompi Hazarika formerly at University of Manchester / Intelligent Fingerprinting Ltd).",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ17CqiCls7dEMPcb-k2F9Uo95FbNTeezkf5H63JQ3k28rCGZ7GxLe5qEooF5ftA6S0wYWALOL87JocM_0N7sgu8MfVomhtWJgKHxl-QxWMmM=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRtmXZ9feoyzMoGGXhwPiIbm1FuPvn8ibZzwAdXvZmpvnJPdCmkJ6stBMK_pQ363vrnlKHQ1OMUU6WMoYX6l0bpdEeNYgXMjjTzG-E9HimLC6bi94ON-yLuW9NJIsr"
+        ],
+        "role": "Co-Founder & Director",
+        "skills": "Office automation, financial accounting, corporate administration, documentation, promotional communications"
+      }
+    ],
+    "funding_or_grants": "Incubated at Technology Incubation Centre (TIC), IIT Guwahati and down town Venture Labs Foundation (dtVL, Assam down town University); recognized on DST ISTI Portal and aligned with BIRAC biotech promotion schemes.",
+    "headquarters": "Golaghat, Assam (registered office); operates out of TIC, IIT Guwahati, Amingaon, Assam",
+    "incorporation_year": "2025",
+    "notes": "Incorporated Jan 21, 2025. Also referred to as Xelai Algae Tech Private Limited. Input name 'Mrs. Pompi Haszarika' corresponds to MCA/company-listed Director Mrs. Pompi Hazarika. Core technology originates from Dr. Doljit Borah's Ph.D. research at Tezpur University.",
+    "paid_up_capital": "Paid-up Capital: ₹1,00,000; Authorised Capital: ₹1,00,000 (per Tracxn)",
+    "patent_details": "Indian Patent Application No. 202231069759 — 'STAMP (Stacked Tray Modular Photobioreactor)' / Stacked Tray Automated Modular Photobioreactor; Inventors: Dhanapati Deka and Doljit Borah (filed via Tezpur University; commercialized as PRAVAH by Xelai Algaetech).",
+    "sector_and_products": "Biotechnology, CleanTech / Algal Bioeconomy & Hardware R&D; develops PRAVAH, an automated modular microalgae photobioreactor and harvester platform for biofuels, food/animal feed, pharmaceuticals/nutraceuticals, carbon capture, air purification, and defence applications.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U51909AS2021PTC021575",
+    "company_confidence": "High",
+    "company_links": [
+      "https://www.respirithealth.com",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_tR3xj8DMHe6sn6fActLhpscOP_92sKWrYXk9AX2Q7MvP04gDfTlnEQ7oTiqHECiWs19teRJbMfec3-Ye1HsESQRR2F-yNLc2pWSuZ2-3kuCNTnWCiGXWPV9AViW7589C8Zq_3G1IFm_ZALAYwM79uFBSaNdQ4TYmRQ3bHUjUTBLBbICPbqKNSeSM",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzpOSBQgEg-RrQjQHogodL1duASHEX1M75a3H8MlQx_tUQT8R8VLF8M_7G3X_5-msK1DIAVqWU4OwEJoSvj-DGbSSA_MjcdVGwCISMxG1jI0qQCKjn6X_YDXVjJPl1eh8x_UrPEHVT9WRwByUdGg2IbpPg-wUGk14G95XEXnaBNukkyVU_kJawXQ==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2M7353HcrBVqhZIXKGG9wBUdUbfeEnPkllVfS9jAxzSFqY6gMaDG_-U9iM1Y7uZsC8ZUw74gPLBerhwAqOndDpgttTE4bH1nOtsojfYAHCeRAEhFgK2bkou7Wtw2tqDTZqWz4kpm4IU0kMjoa87CcSo4OCFJ-D9HJhilxdns=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbFs3_gv4u9cegzjHoru72t5dRD3YQTD030B9eGGL2FdXxxDMdm_mIY3qG2A8Vd8Y2KScFHx4mKCm9e88lMHac952D5FcPD27yf4tt4HFbrVdT1M5AKSE0Wl4V9PbkMw=="
+    ],
+    "company_website": "https://www.respirithealth.com",
+    "entity_name": "Respirit Healthcare Private Limited",
+    "founders": [
+      {
+        "education": "MBBS, DNB, and Post Graduate Diploma (PGD) in Healthcare Management (specific institutions not publicly listed)",
+        "expertise_and_domain": "Clinical medicine, healthcare management, digital respiratory care, medtech venture leadership",
+        "founder_name": "Dr Nihar Ranjan Deka",
+        "match_confidence": "High",
+        "prior_experience": "Medical practitioner managing respiratory conditions (asthma, COPD, pneumonia) across Breathe clinical networks; serves as Director & CEO of Respirit Healthcare (distinct from unrelated namesake Nihar Ranjan Deka who secured Rank 1 in APSC CCE 2024).",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtdg7ThQRDxWf8iR5EoCLQYg1sQzLkM4-Bhd79ZxQ4gZ-3oT6dt4XHITzqsQEBm1In5KzH2s_bY6ZLbO62nmxwmbEpu1oa0Uz03ihoPNi8s-5H8vfpNFfKLD0dqA==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV1CshNGqW48iIKbjrjAqCxa_HUBQSEJSYmpb4k9chtwysoLWmLje8lZ9silqNjlshKEaWuUyRqOeCmtpuQtL9-nrtqYcgJ5qFepz7CR2nE4s1L3PTlyTuG-qklajQcDfxS8thVWsYTOksvnsmxCn6M7HnkQuzHA8DCrfMPgs=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJjDzvsl5tmt8EDIjeoQyhn9t24KMfr6udyw1SlbWq97kdx1o2fviJrU-KrWJd-IrLHM5zwJQxM31hdy05xYt-NHCXQ2YFGoGnDJTLeY-hSd8XPtVv7zTQ61DulbmDENQ2cC8hhYRqlShrfxLj-771timGAOCYh2jfAg=="
+        ],
+        "role": "Co-Founder, Director & CEO",
+        "skills": "Clinical respiratory care, healthcare management, medtech commercialization, business strategy, operations leadership"
+      },
+      {
+        "education": "MD in Pulmonary / Respiratory Medicine, Gauhati Medical College and Hospital (GMCH), Guwahati (2016); MBBS, Assam Medical College (AMC), Dibrugarh (2011)",
+        "expertise_and_domain": "Pulmonology, interventional pulmonology (bronchoscopy, EBUS), sleep medicine (polysomnography), asthma, COPD, critical respiratory care",
+        "founder_name": "Dr Smitakshi Medhi",
+        "match_confidence": "High",
+        "prior_experience": "14+ years of clinical experience in respiratory medicine and critical care across hospitals in Guwahati (including Health City Hospital); Chief Consultant Pulmonologist at Breathe Superspeciality Clinic and Diagnostics, Guwahati.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS8RGzT_QLYk1e_a53jf_SIteqfaCIgVfddlVJw8CTYCqpLCfdSg39CjSqw84hhE5NrvUDcF6FBCDuBNdofEnU3F316_fRr8OnrxRHZQ0MPPlm6IZNPWg8Yu3Nz42-X8z9NIAWNcDVykcDPvpOVr7wjZwCGac=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA0zKLskMOWOvigu5ls4AdKENdrF2LhWWNd_mEDj3CxnHv9wwK_G08hKLqo-A5uZHZGrmORSqMP8xImIRW9-9UT6BIaL_LT-CMU3xUe55-GONt21aUjUdyc2wDV_tPtftvTDGkJuJ11-JNfR1m_Pa08lFPzC611a6t",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTc7gdiB7b54UEUf3PdB5FUo9ErC3_HmE3R4ufCCDfreofoKJb0RkQWYtt-1d9Dn3sV96WFovxtxL0rYBqUsw-7bF68sDWBYYgBLUYpx_fwGprnKZgkeLr8KRTUDY-zVYCcxFKfQCZ2SkTGWLLsFsrjvkSSMMebIcXt7LIGKxpDnLFPLQaHFQB5zxPLRbZfYQEx8RkCa3RtEpQ8i5W1w=="
+        ],
+        "role": "Co-Founder, Director & Chief Pulmonologist",
+        "skills": "Interventional pulmonology, bronchoscopy, EBUS, pulmonary diagnostics and spirometry, sleep medicine, clinical validation"
+      }
+    ],
+    "funding_or_grants": "Seed-stage support from Software Technology Parks of India (STPI); incubated at IIT Guwahati (IITG-TIDF BioNEST, BIRAC-supported) and associated with IIM Calcutta Innovation Park (IIMCIP); backed/recognized by ICMR and DPIIT.",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "2021",
+    "notes": "Incorporated July 8, 2021 (founded Nov 14, 2020). Note that ZaubaCorp lists ₹27,85,220 paid-up / ₹30,00,000 authorised capital whereas an earlier Tofler summary showed ₹3.28 Lakh paid-up / ₹4.99 Lakh authorised. Dr. Nihar Ranjan Deka is carefully disambiguated from the civil services topper of the same name.",
+    "paid_up_capital": "Paid-up Capital: ₹27,85,220; Authorised Capital: ₹30,00,000 (₹30 Lakh) per ZaubaCorp MCA data (earlier Tofler summary listed ₹3.28 Lakh paid-up / ₹4.99 Lakh authorised)",
+    "patent_details": "Not publicly listed (company reports proprietary hardware-software IP for its smart ultrasonic spirometer and digital respiratory platform, but specific patent numbers are not publicly indexed)",
+    "sector_and_products": "HealthTech / MedTech & Digital Respiratory Care; develops portable Bluetooth-enabled smart ultrasonic spirometers paired with an AI-enabled mobile app (Respirit App) for remote lung-function monitoring and pulmonologist teleconsultations, and operates Breathe Superspeciality Clinic in Guwahati.",
+    "turnover_or_revenue": "Not publicly disclosed (categorized in the ₹0–₹10 Cr early-stage bracket on Tracxn; exact audited turnover not publicly available)"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U62099AS2025PTC028050",
+    "company_confidence": "High",
+    "company_links": [
+      "https://www.innect.tech/",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLLgQESVaofdVoZlyGVtulJCVewRvXvQUnGBkl8ianp5SZtRWUYo3BkQ8lJEbgDBncvfPA4DntdrxFbQpgipSDAsyJArKKwoBGWLSm4ezTECSLIEEUJOumSzZUgki10fuXpZvrNjaO5Lhidjv8arP8qszyMpkCDQv-oGsXrrfqc8u4W6QS8uvX4IisGWuQpPbQRBNDSqssc9l-iN5QlrMOIIdZ4eoiYanrXs2n04SFIg==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz-k99laLBjafZKXqH9eQZXA2Qmg7UbTfiIYB3hFMPZRLcO3ZDxn8QXnOEbmZAHvOvCPCcMulBFwqq08wZCnBAoUHnqzml4Y4EKX4MxsNIcwwSRzf13De5hxAdvxs-TEHeXR5xE3LL0gOZKfTq0HkpTNttIiVzqpwfnFe2V8-wnQFXKq5bXRSsqZNnjg==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK7_nK1znvmM3wOZnfMRWRfyaVRhqlIcAww-R1g3NJVBCGVvhLbHa5watDnD2mNPRf7jRkW4thWzWR1VL_ir9xzUNo4XWx7KO_y38rgqofDaX0O0Bc9SxbC_Tm82C9Iz11Bt-bXr1mjQRV9aG49sCMjonb8d1Px33vN0YtTJSJ",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOx5J0EllsKBNx6c9takSyXm93Pg30y1WTbVX2KmTnmQupzs_Woc56FL48mJ-xzncrITA9eDdagzrNWz4AW6ukgwkhorDDTILEadXPVKfuixl4ev_UBvBxPip1Uv9bKL5G2LZWTlWRXvUw-WM="
+    ],
+    "company_website": "https://www.innect.tech/",
+    "entity_name": "Innect Technologies Private Limited",
+    "founders": [
+      {
+        "education": "B.Tech. in Computer Science & Engineering (CSE), Jorhat Engineering College (JEC), Assam Science and Technology University (ASTU)",
+        "expertise_and_domain": "Computer science, Internet of Things (IoT), robotics and automation, edge video processing, smart agriculture systems",
+        "founder_name": "Kritartha Gautam",
+        "match_confidence": "High",
+        "prior_experience": "Representative and event manager at JEC Roboworld (Jorhat Engineering College robotics club); won Tech Toy Hackathon (Smart Toy category, Startup Cell NIT Silchar) and awards at NIT Silchar Technosis; co-authored IEEE research on edge-based video processing and retrieval alongside IIT Guwahati researchers.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB1xiPNTgcJNAvLJYRXw0n2rl9nKINxxZ1bkmQcw7xJ1nuaMhF55Gwul6Zn9qFKf2ppYOBA8sepc2_ruIa4EK6cU_g6_rL8ETXPEkeShbpAN_qcj0_nKM1nwRiGPUnHg9_7aY7E2x02Wyz_sHnp5AoTQ8JlcqujKJ0yL5_UyiUdQ==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWuJD_25nu5CrkffxWDwwzfdZq4Z-RJdTOZt1kNvKxpANeFjLXHgBIoNeNH61AB7SD-g_InwIBlW_z-ZaM4AL9gsEKwEAPCimlOZJTn1habvBmRgs2aJMD",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUuLRsflCfyA1t7sW1p5u0sfbKT1QSBchxVEZLO80CBtRtjo8W8Ur9ytvAdbE70vOVtpJGDDLCXW61_FAw1lGxATuKfaMiGhdsQ2FrJ5yOVkEc-3kughCV42IwUPzeOQPQvyeM9wFrUif9m68He9DqmA7G5sx3UWq0VDr93xXZDpGaHY5gDnCnsJEAegwoAFI="
+        ],
+        "role": "Co-Founder & Director",
+        "skills": "IoT systems architecture, software and dashboard engineering, robotics, embedded systems, edge computing"
+      },
+      {
+        "education": "Graduation in Industrial Design, National Institute of Design (NID), Ahmedabad (thesis at ISRO's Human Spaceflight Centre, Bengaluru)",
+        "expertise_and_domain": "Industrial design, modular habitat and hardware systems, controlled-environment engineering, space-tech design",
+        "founder_name": "Mritunjay Baruah",
+        "match_confidence": "High",
+        "prior_experience": "Former Researcher / Project Associate in Prof. Aloke Kumar's Lab, Department of Mechanical Engineering, IISc Bengaluru; co-authored conceptual design for BHEEM (Bhartiya Extraterrestrial Expandable Modular Habitat) alongside IISc researchers and astronaut Group Captain Shubhanshu Shukla.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhR8dFUYz7XtGmzHMPoTqJho7ryOzfNAFez8kb7qtOIH3PfbGnY5co-wrGQX1dJGmBHDiIkb6hTHAasLi2tyKNcwQkNAZBTrGLqRY_YV4GBETO",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxCOtVn2ic5-MRVHHtaCQPLWQQ8xHbGwEOk4v_r6bun6vCdeJzHf9OhF6JLaYkp6YItCr_skDGkRGZv7k5o0FKbk9C7iLWcd87ZwOWgqqGcMc-9NL3aXuBggRt15Qt8lmBjyXLFk1m929GcEE=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqSdkr4xpjpo9Mr6wvAYb2etMKRXsuC6z8Hqjo2mr6kWROES7XKbcxu9kSXGH-HItJA6QPGV5kaUkbqdik4RE7tf2kjPL-bMQO_gxHhd8G7m0HgNh6bTiIFVZFlKophZ46TNTVrrg_NmEAaGct8uk2AZsXBzBmPDU="
+        ],
+        "role": "Co-Founder & Director",
+        "skills": "Industrial design, product engineering, CAD and modular hardware prototyping, interdisciplinary R&D"
+      }
+    ],
+    "funding_or_grants": "Incubated at NSRCEL (IIM Bangalore); project on Smart Environment Monitoring & Automation Systems supported under the National Mission on Interdisciplinary Cyber Physical Systems (NM-ICPS), Department of Science and Technology (DST), Government of India.",
+    "headquarters": "Jorhat, Assam",
+    "incorporation_year": "2025",
+    "notes": "Incorporated April 21, 2025. MCA records also list Kangkana Parasar as a director alongside Kritartha Gautam and Mritunjay Baruah.",
+    "paid_up_capital": "Paid-up Capital: ₹50,000; Authorised Capital: ₹1,00,000 (₹1 Lakh) (per Tofler)",
+    "patent_details": "Not publicly listed (operating at TRL 4 under DST NM-ICPS R&D; no specific patent numbers publicly indexed)",
+    "sector_and_products": "DeepTech / IoT, Controlled Environment Agriculture (CEA) & Industrial Automation; builds Smart Environment Monitoring & Automation Systems and the Innect Link IoT dashboard (Google Play) with sensor networks and AI-driven analytics for precision farming, tea processing, food storage, and industrial automation.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U26519AS2025PTC029403",
+    "company_confidence": "High",
+    "company_links": [
+      "https://fluxi.in",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcPDD4CGvDHW5OGKx0-5Iz2O9mRU1MXUsCG4gjkDRgI5C-_msZQ7JSo8Z-_pXwUYljaeZrMtqMqJ4u_uWmTL1O2QleO4JcUZmkF1F1QEJCfRmKdFPcUkJDPDTm_t2fYPun6vQLcKUx",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlWr0IJh4YMTcYsiBCC0sYNl8GQo-PvqucGSW1fqqeiAnu6Yi6lSnPPcZCkGDM0UCPsEr5Ze8DYcy2RITRs1m2FGovRkAIfO-x-vAGkvFeeumVMqsyxdrMC7QI20DwI9ewzhc4vB37CHp9oQ8_vcebBFs3pVH1FjTWdyPd18ei4SRDWT0bYtwR4Y-w7wgzmSWXj0_RU8I7hzgUZthkrjCxkIFUqc49Qr6e2hCOqu5X",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt1YnJY44DhFIFCwI3-Tpo8GxYEMld70B74XShUJDdcLiyc2Rly_dpODF-HK9UTjEaC9pj_ravj_mDFYGrIIt4cX85p2ib9KRRPTekQjH9OTv5NER80HNskzRxUVOM3ialdtfHHtUZvta9pTw7P1se1FZK83TNxIrL"
+    ],
+    "company_website": "https://fluxi.in",
+    "entity_name": "Fluxi Technologies Private Limited",
+    "founders": [
+      {
+        "education": "Not publicly listed",
+        "expertise_and_domain": "Industrial safety technology, edge-AI wearable sensing, deep-tech hardware entrepreneurship",
+        "founder_name": "Anand Kumar Prasad",
+        "match_confidence": "Medium",
+        "prior_experience": "Co-Founder & Director of Fluxi Technologies Private Limited (incorporated Dec 2025); linked with STPI OctaNE CoE applications, IIT Guwahati incubation, and Maruti Suzuki validation. Personal LinkedIn and prior career history are not publicly indexed.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0GokJyQlh3lg9yOsBZex9hRDEKWVR0Bg23EBoXJTnCL3ev8qX1cBqaAVYtnzCojzBixmqVpw5RMBpe_YcvmV5RE12xT0sAZBE-A79mSVRQv5UxskbyevcjDrQ4Ad8dQEUwUsc4aFUnXQEokQ32Uc18WbjhNkzU1YKc-jlv7G_ZWJ3hhO0NdcGw_sWFkac82f_ykXOHnzZ6oAKBEXNwC_Jp5eOjrkjuRd-GNCEVPrP_g==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt1YnJY44DhFIFCwI3-Tpo8GxYEMld70B74XShUJDdcLiyc2Rly_dpODF-HK9UTjEaC9pj_ravj_mDFYGrIIt4cX85p2ib9KRRPTekQjH9OTv5NER80HNskzRxUVOM3ialdtfHHtUZvta9pTw7P1se1FZK83TNxIrL"
+        ],
+        "role": "Co-Founder & Director",
+        "skills": "Wearable safety device development, industrial pilot coordination, startup management"
+      },
+      {
+        "education": "Not publicly listed",
+        "expertise_and_domain": "Industrial safety hardware, wearable devices, AI safety platforms",
+        "founder_name": "Krishna Kumar Prasad",
+        "match_confidence": "Medium",
+        "prior_experience": "Co-Founder & Director of Fluxi Technologies Private Limited (incorporated Dec 2025, Lokhra, Kamrup Metropolitan, Guwahati). Personal LinkedIn and prior career history are not publicly indexed.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyZCmdIcl1p0ycq9g2-gqdTQJ0M_Aql5xzr2wQ3ACNuPVaNqCElMhqY-DTlRRa9fbFS1A6fmdO9w9PE7QZQv8k-EJ8Q1g1wb0100FnJKSh7MxoOSn09EpoLocq9QQa5ftpO-kGilXYjQl8a7BgszatwRL7qwjL9rwX6LIrHugkDrL_GQe-Mn1gPD-55XptiVoxc6zj7YWK6MYOicwcc7C8jZ_5noIZTyXrRzbqY0ie7g=="
+        ],
+        "role": "Co-Founder & Director",
+        "skills": "Hardware product development, industrial safety technology, operations"
+      }
+    ],
+    "funding_or_grants": "Incubated at IIT Guwahati; associated with STPI OctaNE Centers of Excellence (CoE) and mentorship through IIM Calcutta; industry validation partnership with Maruti Suzuki; listed as unfunded (no institutional VC round disclosed) on Tracxn.",
+    "headquarters": "Guwahati, Assam (Lokhra, Kamrup Metropolitan)",
+    "incorporation_year": "2025",
+    "notes": "Incorporated Dec 15, 2025 under ROC Guwahati. Official domain is https://fluxi.in (distinct from unrelated Australian entity fluxi.au). Personal educational backgrounds and LinkedIn profiles for Anand Kumar Prasad and Krishna Kumar Prasad are not publicly indexed.",
+    "paid_up_capital": "Paid-up Capital: ₹10,000; Authorised Capital: ₹15,00,000 (₹15 Lakh) (per Tracxn)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "DeepTech / Industrial Safety, Edge-AI & Wearable Devices; builds non-contact edge-AI wearable sensing solutions to prevent electrical hazards in high-voltage environments. Flagship product: 'The Band' (360-degree field sensing, pre-contact hazard detection, haptic alerts, IP67 waterproof); pipeline product: 'Fluxi Surveillance' (centralized factory-floor AI safety intelligence).",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U47820AS2025PTC028019",
+    "company_confidence": "High",
+    "company_links": [
+      "https://anushkaannasuya.co.in",
+      "https://www.zaubacorp.com/company/STUDIO-ANURUPA-PRIVATE-LIMITED/U47820AS2025PTC028019",
+      "https://www.falconebiz.com/company/studio-anurupa-private-limited/u47820as2025ptc028019",
+      "https://www.tofler.in/studio-anurupa-private-limited/company/U47820AS2025PTC028019",
+      "https://www.thehindu.com/society/how-assams-cotton-is-getting-a-contemporary-spin/article70146036.ece"
+    ],
+    "company_website": "https://anushkaannasuya.co.in",
+    "entity_name": "Studio Anurupa Private Limited",
+    "founders": [
+      {
+        "education": "Textile Design graduate, National Institute of Fashion Technology (NIFT), New Delhi",
+        "expertise_and_domain": "Sustainable luxury fashion, indigenous handloom textile design, Assam cotton and Eri silk revival, artisan cluster development",
+        "founder_name": "Anushka Das",
+        "match_confidence": "High",
+        "prior_experience": "Over 18 years in the fashion and textile industry; worked as Head Designer with Neeru Kumar and Ritu Kumar; founded label Anushka-Annasuya (2010) retailing through Fabindia, Jaypore, Ajio, and the Neemrana Store; collaborated on craft interventions with The ANT (Action North-East), Aagor Jury Weaving Society, and Tezpur Mahila Samity, and associated with Kalpavriksh Design",
+        "profile_links": [
+          "https://anushkaannasuya.co.in",
+          "https://www.thehindu.com/society/how-assams-cotton-is-getting-a-contemporary-spin/article70146036.ece"
+        ],
+        "role": "Founder & Director (DIN: 11060417)",
+        "skills": "Textile design, apparel and home decor product development, handloom supply chain management, brand curation, craft preservation"
+      },
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Handcrafted apparel and sustainable textile enterprise management",
+        "founder_name": "Anusuya Das",
+        "match_confidence": "High",
+        "prior_experience": "Co-director of Studio Anurupa Private Limited (DIN 11060418, appointed April 17, 2025). Note: Some media profiles reference 'Anusuya' alongside Anushka Das's label Anushka-Annasuya, while MCA filings list Anushka Das (DIN 11060417) and Anusuya Das (DIN 11060418) as two distinct directors.",
+        "profile_links": [
+          "https://www.falconebiz.com/company/studio-anurupa-private-limited/u47820as2025ptc028019",
+          "https://www.zaubacorp.com/company/STUDIO-ANURUPA-PRIVATE-LIMITED/U47820AS2025PTC028019"
+        ],
+        "role": "Director (DIN: 11060418)",
+        "skills": "Business operations, craft enterprise administration"
+      }
+    ],
+    "funding_or_grants": "NESFIC 2026 Stream 2 winner (no external funding rounds, incubators, or grants publicly disclosed)",
+    "headquarters": "Tezpur, Sonitpur, Assam",
+    "incorporation_year": "2025 (incorporated April 17, 2025; parent label Anushka-Annasuya launched in 2010)",
+    "notes": "MCA records confirm incorporation on April 17, 2025 under RoC-Guwahati (CIN U47820AS2025PTC028019; registered office at Cotton Road, Lalmati, Hazarika Chuck, Tezpur, Assam 784001; studio at Hotel Adityas Center Point, GD Road, Tezpur). Operates the sustainable luxury brand Anushka-Annasuya.",
+    "paid_up_capital": "Paid-up capital: ₹1,00,000; Authorized capital: ₹10,00,000 (MCA / FalconEbiz)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Sustainable luxury fashion, handcrafted apparel (sarees, blouses, kurtas, tunics, shirts, lehengas, sadors), and home textile products (cushion covers, table runners, table mats, bed covers), working with Assam cotton, Eri silk, and regional handloom weaving clusters",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "Not found",
+    "company_confidence": "High",
+    "company_links": [
+      "https://sarovan.com"
+    ],
+    "company_website": "https://sarovan.com",
+    "entity_name": "Sarovan",
+    "founders": [
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Elder-care management, non-medical care coordination, family health tracking and reporting",
+        "founder_name": "Kuldeep Gogoi",
+        "match_confidence": "High",
+        "prior_experience": "Previously lived and worked in Bengaluru before relocating permanently to Assam following his mother's stroke to co-found Sarovan as an on-ground elder-care manager",
+        "profile_links": [
+          "https://sarovan.com"
+        ],
+        "role": "Co-founder & Care Manager",
+        "skills": "Home health monitoring, vitals and medication tracking, care logistics, client and family communication"
+      },
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Elder-care management, personalized senior support, health record management",
+        "founder_name": "Priyanka Gogoi",
+        "match_confidence": "High",
+        "prior_experience": "Previously lived and worked in Bengaluru before relocating permanently to Assam (following family caregiving needs after her mother's 2022 accident) to co-found Sarovan",
+        "profile_links": [
+          "https://sarovan.com"
+        ],
+        "role": "Co-founder & Care Manager",
+        "skills": "Home visit coordination, medication and appointment management, digital health reporting, elder-care operations"
+      }
+    ],
+    "funding_or_grants": "NESFIC 2026 Stream 2 winner (no external funding rounds, incubators, or grants publicly disclosed)",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "Not found",
+    "notes": "Operates as a founder-led, hands-on elder-care management service in Guwahati with data privacy structured around India's Digital Personal Data Protection Act (DPDPA). No MCA corporate registration (CIN/LLPIN), incorporation year, or formal university credentials for the founders are publicly indexed.",
+    "paid_up_capital": "Not found",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Elder-care management and personalized family-support service for elderly parents living independently in Guwahati whose children live away; provides daily check-ins, scheduled weekly home visits, vitals tracking (blood pressure, blood sugar, oxygen), medicine management, doctor appointment coordination, paperwork support, and monthly updates via a private app",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U47912AS2024PTC026346",
+    "company_confidence": "High",
+    "company_links": [
+      "https://growhub.shop",
+      "https://www.zaubacorp.com/company/GROWHUB-CONNECTING-B2B-PRIVATE-LIMITED/U47912AS2024PTC026346",
+      "https://www.falconebiz.com/company/growhub-connecting-b2b-private-limited/u47912as2024ptc026346",
+      "https://www.tofler.in/growhub-connecting-b2b-private-limited/company/U47912AS2024PTC026346",
+      "https://www.assamstartup.com/startups/growhub",
+      "https://bionestiitg.in/growhub-connecting-b2b/",
+      "https://inc42.com/datalabs/company/growhub-connecting-b2b-private-limited"
+    ],
+    "company_website": "https://growhub.shop",
+    "entity_name": "Growhub-Connecting B2B Pvt Ltd",
+    "founders": [
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Bio-resource innovation, sustainable natural-fiber crafts (cane, bamboo, water hyacinth, banana fiber), rural artisan supply chains",
+        "founder_name": "Nilotpala Sahariah",
+        "match_confidence": "High",
+        "prior_experience": "Co-founded Growhub-Connecting B2B Private Limited in April 2024; led the venture under IITG-BioNEST incubation and Assam Startup ecosystem, winning the Startup MahaRathi Challenge (B2B sector, 2025)",
+        "profile_links": [
+          "https://growhub.shop",
+          "https://www.assamstartup.com/startups/growhub",
+          "https://bionestiitg.in/growhub-connecting-b2b/"
+        ],
+        "role": "Co-founder & Director",
+        "skills": "Community-first artisan training, collaborative design refinement, B2B marketplace operations, sustainable material sourcing"
+      },
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "B2B e-commerce, AgriCraft supply chains, rural livelihood development, sustainable home decor and bio-resource commercialization",
+        "founder_name": "Sakil Ahmed",
+        "match_confidence": "High",
+        "prior_experience": "Co-founded Growhub-Connecting B2B Private Limited in April 2024; led company growth through IITG-BioNEST incubation, Assam Startup, and Startup MahaRathi Challenge (2025)",
+        "profile_links": [
+          "https://growhub.shop",
+          "https://www.assamstartup.com/startups/growhub",
+          "https://inc42.com/datalabs/company/growhub-connecting-b2b-private-limited"
+        ],
+        "role": "Co-founder, CEO & Director",
+        "skills": "Business strategy, B2B sales and partnerships, regional logistics and catalog tooling, startup operations"
+      }
+    ],
+    "funding_or_grants": "Bootstrapped; incubated at IITG-BioNEST Bio-Incubation Centre (BIRAC-supported, IIT Guwahati) and associated with Assam Startup; won ₹3 lakh cash prize at Startup MahaRathi Challenge (B2B sector, Startup Mahakumbh, April 2025); NESFIC 2026 Stream 2 winner",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "2024 (incorporated April 26, 2024)",
+    "notes": "DPIIT-recognized startup legally registered as 'Growhub- Connecting B2B Private Limited' (CIN U47912AS2024PTC026346; registered office at House No. 101, 3rd Floor, SBI Building, Maniram Dewan Road, Silpukhuri, Guwahati, Assam 781003). Won ₹3 lakh prize in the B2B sector at Startup MahaRathi Challenge (April 2025, reported by The Assam Tribune).",
+    "paid_up_capital": "Paid-up capital: ₹1,00,000; Authorized capital: ₹1,00,000 (MCA / Tracxn)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "B2B e-commerce platform and sustainable AgriCraft marketplace connecting Northeast India's rural artisan clusters and natural-fiber producers with buyers across India; offers eco-friendly furniture, lighting, home decor, and corporate gifting made from wild cane, bamboo, water hyacinth, banana fiber, and handloom fabrics",
+    "turnover_or_revenue": "₹4.63 Lakhs (FY25, ended March 31, 2025; source: Tracxn)"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U74909AS2025PTC029247",
+    "company_confidence": "High",
+    "company_links": [
+      "https://basumatarypowertech.com",
+      "https://www.zaubacorp.com/company/BASUMATARY-POWER-TECH-PRIVATE-LIMITED/U74909AS2025PTC029247",
+      "https://www.falconebiz.com/company/basumatary-power-tech-private-limited/u74909as2025ptc029247",
+      "https://doi.org/10.1088/2631-8695/ae7ddd"
+    ],
+    "company_website": "https://basumatarypowertech.com",
+    "entity_name": "BASUMATARY POWER TECH",
+    "founders": [
+      {
+        "education": "B.Tech / B.E. in Electrical Engineering, Bineswar Brahma Engineering College (BBEC), Kokrajhar, Assam (2021–2025)",
+        "expertise_and_domain": "Electrical engineering, EV power electronics, high-gain DC-DC converters, hardware prototyping and validation",
+        "founder_name": "Alongbar Basumatary",
+        "match_confidence": "High",
+        "prior_experience": "Co-inventor on Indian Patent Application No. 202531078583 and PCT filings; co-authored 'High-gain hybrid voltage adder cell (HG-HVAC)' in Engineering Research Express (IOP Publishing, 2026, DOI: 10.1088/2631-8695/ae7ddd)",
+        "profile_links": [
+          "https://orcid.org/0009-0001-0042-1476",
+          "https://basumatarypowertech.com",
+          "https://doi.org/10.1088/2631-8695/ae7ddd"
+        ],
+        "role": "Co-founder & CTO",
+        "skills": "Power-electronics circuit design, hardware development, system engineering, prototype testing and validation"
+      },
+      {
+        "education": "Engineering researcher affiliated with Bineswar Brahma Engineering College (BBEC) and Central Institute of Technology (CIT) Kokrajhar research networks (exact degree title not publicly listed)",
+        "expertise_and_domain": "Power electronics, high-gain DC-DC converter topologies, EV powertrain architectures",
+        "founder_name": "Khampa Basumatary",
+        "match_confidence": "High",
+        "prior_experience": "Lead inventor on Indian Patent Application No. 202531078583 and PCT filings; co-authored 'High-gain hybrid voltage adder cell (HG-HVAC)' in Engineering Research Express (IOP Publishing, 2026, DOI: 10.1088/2631-8695/ae7ddd)",
+        "profile_links": [
+          "https://basumatarypowertech.com",
+          "https://doi.org/10.1088/2631-8695/ae7ddd"
+        ],
+        "role": "Founder, CEO & Lead Inventor",
+        "skills": "Voltage Adder Cell (VAC) architecture design, deep-tech venture leadership, prototype validation, IP strategy, investor relations"
+      }
+    ],
+    "funding_or_grants": "Incubated at IIT Guwahati Technology Incubation Centre (IITG TIC), with co-incubation signals from IIT Madras Research Park; DPIIT-recognized startup (ID: DIPP229944); NESFIC 2026 Stream 2 winner",
+    "headquarters": "Kokrajhar, Assam",
+    "incorporation_year": "2025 (incorporated November 14, 2025)",
+    "notes": "Legally registered as 'Basumatary Power Tech Private Limited' (CIN U74909AS2025PTC029247; registered office at Ward No. 3, Rupati Nagar, Kokrajhar, Assam 783370). Dr. Biswanath Hajoary serves as co-inventor and technical advisor.",
+    "paid_up_capital": "Paid-up capital: ₹10,000; Authorized capital: ₹1,00,000 (MCA / FalconEbiz)",
+    "patent_details": "Indian Patent Application No. 202531078583 and international PCT filings for Voltage Adder Cell (VAC) / High-Gain Hybrid Voltage Adder Cell (HG-HVAC) power-electronics architecture",
+    "sector_and_products": "Deep-tech EV power-electronics hardware; develops proprietary Voltage Adder Cell (VAC) DC-DC converter architectures to extend voltage headroom, mitigate back-EMF constraints, and prevent high-RPM torque collapse in EV powertrains (3.2 kW prototype built and tested; 5 kW platform under development)",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "ACP-1113",
+    "company_confidence": "High",
+    "company_links": [
+      "https://soulstitchcollective.in",
+      "https://www.zaubacorp.com/company/STITCH-HOPE-COLLECTIVE-LLP/ACP-1113"
+    ],
+    "company_website": "https://soulstitchcollective.in",
+    "entity_name": "SoulStitch Collective",
+    "founders": [
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Circular economy, textile upcycling, sustainable lifestyle product design, women's livelihood and artisan empowerment",
+        "founder_name": "Jubee Baruwa",
+        "match_confidence": "High",
+        "prior_experience": "Grew up in Umrangso (Dima Hasao, Assam); worked in a corporate role in Bengaluru before returning to Guwahati; spent ~1 year exploring a tech and resource-outsourcing business before launching SoulStitch Collective in April 2025; featured on Episode 5 of the '2 Bros Too Broke' podcast",
+        "profile_links": [
+          "https://soulstitchcollective.in",
+          "https://www.zaubacorp.com/company/STITCH-HOPE-COLLECTIVE-LLP/ACP-1113"
+        ],
+        "role": "Founder & Designated Partner",
+        "skills": "Textile upcycling product design, retail quality benchmarking, women's sewing skill training, local supply chain management, social entrepreneurship"
+      }
+    ],
+    "funding_or_grants": "NESFIC 2026 Stream 2 winner (no external institutional funding or grants publicly disclosed; founder noted navigating early-stage funding gaps in podcast interviews)",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "2025 (operational work began April 2025; Stitch Hope Collective LLP incorporated June 13, 2025)",
+    "notes": "Operates commercially as SoulStitch Collective under legal entity Stitch Hope Collective LLP (LLPIN: ACP-1113, incorporated June 13, 2025 under RoC-Guwahati; registered LLP address at H/No. 86, Dr. B. Barooah Road, Ulubari, Guwahati 781007; operational office at Mother Teresa Road, Geetanagar, Guwahati 781021). Designated partners listed on MCA are Jubee Baruwa and Vikas Jain. Founder's surname appears as both 'Baruwa' and 'Baruah'.",
+    "paid_up_capital": "Paid-up capital / Contribution: ₹2,50,000 (MCA / FalconEbiz, for Stitch Hope Collective LLP)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Women-led circular-economy social enterprise focused on textile upcycling; transforms discarded denim, cotton scraps, industrial remnants, and old sarees into backpacks, hobo bags, tote bags, cushion covers, table runners, and reusable lifestyle products while training and employing women artisans",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U27104AS2025PTC029298",
+    "company_confidence": "High",
+    "company_links": [
+      "https://spinnergy.in",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRQ9DCpITFZPSbb0mukujbBVqKTz2-PZ2baVHgeTlMSDEZxsHUy65Bz83-9sceIwvApw8oSq6KHvx5WA3ERD65ok4mYYKeSl73vdM=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2uQI-llHLyybn41YFvo_674pEmRjQav5hGChHJvKXIGWoUQMjJkskyz_CpYNIBP6awS3pNPQaWu9RlxIT6OqcV8sGSIOTKvtYnyeL7W6HY6vYIQd4CzCqs1fZCDKbbC26o9lM7m8U1pa81K8lBS6V6RUcEjbPYe39OTsjLnO5GraTRmF1HfA=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_ztzjpiOQEXFvf2EqpJY_YecYTB4KMRv8Lt5O_wEpwS6lBymMXekWS36an4g8KHws5lSjMreOxwl23uHbUJRf1kNJd2RkK72KFK6qgWKKmvMRlLWYke7M4d79AxtZ63wBWP5A30tgwh6lR9ghtAcrMMPm2fzxIfxdBng_h9npQX0jKnt-cHFEQ-U=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTaXqP--q8Q5Ckrk14D0AJw4h42SXP-xQ0ELePdVRk9yFiAzGGqtZCM5EFFdvd-x84O8z_ebphQRV0arynxJLl2FUZ1zfT_ZKiFO5mMufwhQJF4dA2d8k8e4eGXk40xQjUT1v5KTL5yxxFGd4DloJzUvfIA4fl1vr1wZPw80aQXk96JcVN0VTpiR2c"
+    ],
+    "company_website": "https://spinnergy.in",
+    "entity_name": "Spinnergy Private Limited",
+    "founders": [
+      {
+        "education": "B.E. in Mechanical Engineering, Ravishankar University, Raipur (1988); M.Tech. in Mechanical Engineering, IIT Kanpur (1991); Ph.D. in Mechanical Engineering, IIT Kanpur (1997).",
+        "expertise_and_domain": "Rotor dynamics, vibration analysis, Active Magnetic Bearings (AMBs), condition monitoring and fault diagnosis of rotating machinery, and rolling element bearing design/optimization.",
+        "founder_name": "Dr. Rajiv Tiwari",
+        "match_confidence": "High",
+        "prior_experience": "Professor in the Department of Mechanical Engineering at IIT Guwahati (joined Feb 1997; Associate Professor 2002; Full Professor 2007); earlier Lecturer at REC Hamirpur (now NIT Hamirpur, 1996); Research Officer at University of Wales, Swansea, UK (2001). Authored 140–150+ peer-reviewed journal papers (~300 total publications) and books including 'Rotor Systems: Analysis and Identification' (CRC Press / Routledge); Associate Editor for Journal of Vibration and Control and Journal of Vibration Engineering and Technology.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqR4IwuuFnEKTEDMVCwq3UVcX80JvAoJC53swdUeknvjnxx30iiy7iTcTSxK_75E0ewAK4ENh4g4g1uMUrkvPqvweW-p1sOyetPAnrSWIwt7gZEEv5WBMBl8i85ePY",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwkhCoaZUT5y1U1uTu5Z9Kz33jrl1gt5MipTQxjXTcAdga_bOeYRQnmVOUshzy93AEN7bj1qh5KM7d_aNMjCaqPJaEMj66anpNB8BLOGfBR7fW2pv0TPHiECb3UiXrodwx8gWs3eg=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaC9du_VvQDzOGGvHwXyQPEJuqKISODMwoGV0vg-O2zUvEdEfWevsqEsq2naeRY48AqOgWM2hZUgZ7-XDKxEvX_3PTEvMV0pKgHtefHv_8NXnGIulAQHKlKV8inHIFGNk6DYnWbnLVdhXPvHFVbH6Bzw==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwrOegC6oMZG32TniEhykRcLqwt_U-kHB1zoEbWHaQ5i0-_rJloiRxruYaBiOl7DUEsHgiT5JBM6Eyqt9gPiNriFj2bKGd_5KWWpRFhPaSLS89MCZLcEvG7BkBOvME2Hzr6rF5BrJkaNj8fq9A25LFa1IeGbMikVBk8CXZYlf6my6hySZqZKyuH0JXEUsr"
+        ],
+        "role": "Co-Founder & Director (Rotor Dynamics, Bearings & Mechanical Systems)",
+        "skills": "Rotordynamics modeling, Active Magnetic Bearing (AMB) systems, vibration-based fault diagnosis with ML/AI, mechanical system identification, R&D leadership."
+      },
+      {
+        "education": "Ph.D. scholar/researcher in Mechanical Engineering, IIT Indore (Prime Minister's Research Fellow - PMRF; earlier undergraduate/master's degrees not publicly detailed in indexed sources).",
+        "expertise_and_domain": "Thermal energy systems, Phase Change Materials (PCMs), porous media heat transfer, Li-ion battery thermal management, and energy storage systems.",
+        "founder_name": "Dr. Vivek Saxena",
+        "match_confidence": "High",
+        "prior_experience": "Ph.D. researcher / Technology Translation Research Fellow and PMRF fellow in the Department of Mechanical Engineering at IIT Indore (under Prof. Santosh K. Sahu and Prof. Shailesh I. Kundalwal); Visiting Researcher at the University of Alberta, Canada. Co-recipient of IIT Indore's Best Technology Award (2025) for shape-stabilized, flame-retardant phase-change composites for battery module thermal management; published research on PCM thermal analysis and heat sinks.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0BM5psh1VZfUS9yfhFFgtzPPAwfixlJe-kR5SEjdJ-JYtrAUjbhnFcmYF22X9tx7X8OOYDvLNSBYHXrpHBEojfhIeI3su6RR4Z5I=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsAqt7shrsMhtzAQvQfUgWVN3rzpJnjlPHtQifvXrl8Te6UQ9zkK_qTmpvXDwA8esXlvJXVHD0J4o3o0RmGUzPhmx83mf075wga0KyGIr9MECIlfUnc_iP4hI4OEQboaOXskWFK6hu-tOp",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNtQAGCHt3oLj-hHlJEl1JbPG9cHzO8HyjNvmO2pEIKQn3jIAwbhfntZ0dBONZZ0ovpM6BihO1aCh3Cgi50YtVGyVN-IA7sM6_4eehgebPnXRCl98GgPnoHGllFBxjwYtZ-Gj2Ejjr006T31OcN4G8MrQ=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFobT9BL-4j5JWjjLmw4r5dIG8uUTJpYvNoN-0je_FXKZ8VXIwdw4HKEJmBbP8PGf1IixbMnFbRR-F2mSYXl-ZsZyEI23QxgbVmX5XNMlK7pBDK8A=="
+        ],
+        "role": "Co-Founder & Director (Thermal Energy Systems, Innovation & R&D)",
+        "skills": "Thermal management design, phase-change composite engineering, numerical heat transfer modeling, energy storage R&D, technology translation."
+      }
+    ],
+    "funding_or_grants": "DPIIT-recognized startup incubated at the Technology Incubation Centre (TIC), IIT Guwahati; Phase 1 prototype development supported through sponsored projects and IIT Guwahati institutional incubation support.",
+    "headquarters": "Guwahati, Assam (Technology Complex, IIT Guwahati North, Kamrup, Assam - 781039)",
+    "incorporation_year": "2025 (November 28, 2025)",
+    "notes": "MCA records also list Varadraj Singh as a third Director (handling Strategy & Business Development per spinnergy.in), alongside core team members Dr. Ramyarajan Das (IIT Madras) and Surya Prakash Bharti.",
+    "paid_up_capital": "Paid-up Capital: ₹1,00,000; Authorized Share Capital: ₹15,00,000 (MCA / Falconebiz)",
+    "patent_details": "Not publicly listed (company roadmap highlights filing IP/patents for indigenous rotor designs, thermal management systems, and converter architectures; no granted/published patent numbers are publicly indexed yet)",
+    "sector_and_products": "Deep-tech Energy Storage & Electrical Equipment Manufacturing (NIC 27104). Develops indigenous Flywheel Energy Storage Systems (FESS) combining carbon-fiber composite rotors (up to 20,000 RPM), zero-contact Active Magnetic Bearings (AMBs), Permanent Magnet Synchronous Machines (PMSM), and SiC-based bidirectional power electronics for millisecond-response, near-infinite cycle-life power delivery in defense, EV infrastructure, transit, and renewable energy microgrids.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "Not found",
+    "company_confidence": "Low",
+    "company_links": [
+      "https://auraweb.tech",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0tX7ZzgvLJcNvrYy9gOHEBhNgmHeSpL1X2xo95RYNKzc2zCtFmY5q4LuDa2e0zU8OhCq7Jkfx2msjNonkwd-5gB9PCgwZ_cioa08UItXYRgAtcN5odPN5FIcClrc=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEyf_JkNNeGexzZNUpurL4ZQxkkvdMNah7v8dkXCBGdV5ztORV3RaxUM6PXlMWDWq5Em4QlHvtxt4CtQJYLEKcevHoawuIPK9wKyZXioY="
+    ],
+    "company_website": "Not found",
+    "entity_name": "VidyutNigam AI",
+    "founders": [
+      {
+        "education": "Not publicly listed in indexed sources",
+        "expertise_and_domain": "Scalable digital systems architecture, web platforms, business automation, and AI-powered solutions.",
+        "founder_name": "Prince Dutta",
+        "match_confidence": "Medium",
+        "prior_experience": "Managing Director & Co-Founder of AuraWeb (auraweb.tech / auraweb.digital), a Guwahati, Assam-based digital solutions and AI education company building custom web/software platforms, UI/UX systems, automation tools, and AI literacy initiatives.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsVaU32YU32TeDPIso2lAhaAU9P78c49hP7k7Us4QoZ3uRL1y5F6fkwdHpVfrThDT9MnmcRFTvc3t6L3v7EkybEbkLgL4ioZPGK2l-1kPt8VospZHbVNfIvSbVub0=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE6btb3TRDlP-yy-rxx-mxFlM2ZjekYgyUp9IY5tahuiKyT9kh1miJE7wkBNScG7w9kyqtFQusUfENnH17KF4SPLULCxQGikS692Q_EXw7ixM_DB7eW_WkulGG12o="
+        ],
+        "role": "Co-Founder (VidyutNigam AI); Managing Director & Co-Founder at AuraWeb",
+        "skills": "Digital systems architecture, web development, custom software engineering, AI-enabled product delivery."
+      },
+      {
+        "education": "Not publicly listed in indexed sources",
+        "expertise_and_domain": "Artificial Intelligence, machine learning education/curriculum design, and custom digital platforms.",
+        "founder_name": "Anurag Dutta",
+        "match_confidence": "Medium",
+        "prior_experience": "Chief Executive Officer (CEO) at AuraWeb (auraweb.tech) in Guwahati, Assam, where he leads AuraWeb AI School (project-based AI/ML foundation curricula covering neural networks, generative AI, agri-tech, and language tech) and custom digital solutions alongside Prince Dutta.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyHw1VDNNauONubCw94kG8vt_YfMaNoh6mKKJAK3fEtwBkaqpvfctpaio064q6lqokEgWmt4ceoqn6z6nZcW7p-tIb6cH6xg2biSr_nkhpoDJwUSoTJcPDNC6C118=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy0sTkX2dpaxJ1O_kybdJII72sK8Frt6kRe1E5iZVkh33IX4XzXOA5wzguYLyzotRe2WvK7UYBwU0tI47W0G1Q2STI0Ei4GW3YLipEDwJOnkUcUhpIm3RUn2YMd2I="
+        ],
+        "role": "Co-Founder (VidyutNigam AI); Chief Executive Officer (CEO) at AuraWeb",
+        "skills": "AI/ML education, curriculum design, product strategy, executive leadership."
+      }
+    ],
+    "funding_or_grants": "Not publicly disclosed (NESFIC 2026 Stream 2 shortlisted entity)",
+    "headquarters": "Guwahati, Assam (based on founders' AuraWeb leadership base in Guwahati; VidyutNigam AI has no separate public HQ listing)",
+    "incorporation_year": "Not found",
+    "notes": "No standalone public corporate filing, MCA registration, or website was found for 'VidyutNigam AI'. However, searches for the exact founder pair Prince Dutta and Anurag Dutta match the MD & Co-Founder and CEO of AuraWeb (auraweb.tech), a Guwahati, Assam-based AI solutions and education company. Links provided reflect AuraWeb profiles.",
+    "paid_up_capital": "Not found",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Artificial Intelligence / Power & Energy AI (exact product details for VidyutNigam AI are not publicly indexed; the founders run AuraWeb, a Guwahati-based AI solutions, custom digital platforms, and AI education venture).",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U85300AS2022PTC022699",
+    "company_confidence": "High",
+    "company_links": [
+      "https://gentledental.ai",
+      "https://neordent.com",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyWnLa3lW2YnuVBi5HEp49QKmAuG_33Bk8_6qhC7SRiXNqr-SaVjDUrNljdalCG1NJVcwQgJX8i1BGzx5CElRcBZvaBRY6H00LVL2eEIcLAxmiVrroOvLskLag_Y0s-G6gd1W8EEKLEaOGex1ACIIG4dSF6z3bcD66h5vOrmQmTUbdb1XQUA8GaLpHgDqdADBngMk=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeQdqJhuzaqLARvt_229rjL4WkfbrHYjniX8gAOKerHv675l5WPTvOwpYpHggLlO_i6wDybJ7EANcGdzPX4hPyPZr28T0TIE7ARUErrZKblt6S7yeqW0OBzWKny9EOC9M8nfk2sfYGfw5-OKi0oR3xRKvRF37XKth88cB2GOa2QlUIVXiEqPZj26IxABzJPDFxSuXBKrS_6bHiqWariS1LfOUJ4LaBANi2hP6Q3q9OrAbvpfvmB8IvJfNf-G3y6w==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnuaX7kMCe6DdE2YiOWcjunL5A4Q3-NzC6YOqf7EXfVKTv_bWwGKwr8gnZUl1Teb8brBd1au3ACtIHLdEK7ZpWCjbxac-3rFpH2-p9YwG4h-r2HhOhX6MjEdCo-tnBlzf3fExuFQ==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfSrb0BIfJihLmY0W5uZhnKZUEijFCk_NZ-ScS0SnRc8jDqBOio4_OFbWFmyTjDDjovvdgQwmLyGzWLxpfp-sJUxRsKekbH_MG_nAoFrqTSTtffBjsvgrqbR6MNf8Q-n8mY6HO_tlwRPnVdgInGVjFK7B0xnsjVPN3a_dHgTbZww=="
+    ],
+    "company_website": "https://gentledental.ai",
+    "entity_name": "Gentle Dental AI (Neordent Healthcare Solutions Pvt Ltd)",
+    "founders": [
+      {
+        "education": "Bachelor of Dental Surgery (BDS), Maaruti College of Dental Sciences & Research Center, Bangalore (Rajiv Gandhi University of Health Sciences, 2011).",
+        "expertise_and_domain": "Restorative and aesthetic dentistry, dental implants, clear aligners, digital smile design, preventive oral-systemic healthcare, and smart dental medical devices.",
+        "founder_name": "Dr. Chinmoy Hazarika",
+        "match_confidence": "High",
+        "prior_experience": "Founder of Gentle Dental Care clinic chain in Guwahati (established ~2017; branches at GS Road/Christian Basti, Lamb Road/Ambari, and Central Mall); former Resident Dental Surgeon at Regional Dental College and Hospital, Guwahati; primary inventor and co-patentee on Indian Patent IN202431043617A.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW6in0WtJ_UWTGXdDU0XdxLEEEwRiSGvTjbBEkU0B0JWTM1E4g7G9Ek5VooRTSIIWhfDLU2yU5aN25nt0No97WeXANBIiUTQS9mKQh1xx6aAUOQxdBA30CKGZJO-rS4GEW5og7KE0FpyRGVuJYMsNAzmHjK-OD5L_X07A0uPqqMQ==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVAXTb04Z7bWlfphmEy1wkd9i02A542RCS24IIx-LpCVxrYdVt61HwQoXygDfWWQiMeZJbiKogK7R8ahF-5UBC-9d53_PkGc9SEAROxsXbOhJ4HNTG-Eacw4zmNhd37a3SzmIFx-GJzbnftUCy",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE59hqkuj7Rn8LsxCpIyQa5DhiwIdAwxFU85kjIj-BXZx-B7yOj2lolKC4538vTCKyjO0v5-1BSnqwACAcsuKholIhVBXFVHHE_DPcZLjYsCyOkF6tSR8DZrG6xXQ=="
+        ],
+        "role": "Founder & CEO (Neordent Healthcare Solutions Pvt. Ltd. / GentleDental.ai)",
+        "skills": "Clinical dentistry, implantology, medical device innovation & IP filing, healthcare entrepreneurship, multi-branch clinical operations."
+      },
+      {
+        "education": "Not publicly listed in indexed sources",
+        "expertise_and_domain": "Artificial Intelligence (AI), cloud architecture, cybersecurity, IoT/healthtech software platforms.",
+        "founder_name": "Dhruba Sarma",
+        "match_confidence": "High",
+        "prior_experience": "Listed as Dhruba Jyoti Sarma (CTO) at Neordent Healthcare Solutions / GentleDental.ai with over 16 years of technology sector experience across AI, cloud architecture, and cybersecurity; leads AI analytics, cloud infrastructure, and patient-clinician software development for the Gentle AI Smart Toothbrush ecosystem.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF40Vi6KxenpYJgtGk_t1zDuZw2D4iKDwZobLxAqZfhYO44i_keYnT9WS24L1FaFMjR7bEU8xqsLirFqN-awcYe9DSNKt5sWAwEHuaE8zNoQwvlTg=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNxowYUR5S5QcVBqUbFLUiV9l2emfw__E-6S0MBKBTqEBgOscD9uwioLT2vK1dw9-7x5bD1aVzakAqLlASoM_Lbh6TKI6oAt9j6MzhuzFRra5KWY4kfZ9g_9ldvedR5U1k7h6BAK5W2U-cDFc6RgiN1FdsYGua4zd5De54-dRxfA8n3gJi8ULFbozMM9Rrcoa94XnGTV8G7H0m2C_QLoxJ"
+        ],
+        "role": "Co-Founder & Chief Technology Officer (CTO) (listed as Dhruba Jyoti Sarma)",
+        "skills": "AI/ML engineering, cloud architecture, cybersecurity, IoT-cloud integration, technical leadership."
+      }
+    ],
+    "funding_or_grants": "DPIIT-recognized startup (Certificate No. DIPP102940). Backed via Compulsorily Convertible Debentures (CCDs) with ABGD Holdings LLC (USA) noted as lead investor on neordent.com; selected for the AIC T-Hub Healthcare Programme cohort (T-Hub, Hyderabad).",
+    "headquarters": "Guwahati, Kamrup, Assam",
+    "incorporation_year": "2022 (March 23, 2022)",
+    "notes": "MCA/Tofler records also list Dr. Sudeshna Phukan as a Director alongside Dr. Chinmoy Hazarika and Dhruba Jyoti Sarma. Tracxn tags the firm as institutionally unfunded/bootstrapped while neordent.com discloses CCD investment from ABGD Holdings LLC (USA). Exact statutory revenue figures are not publicly disclosed beyond Tracxn's ₹0–₹10 Cr bracket.",
+    "paid_up_capital": "Paid-up Capital: ₹1,00,000; Authorized Share Capital: ₹1,00,000 (MCA / ZaubaCorp)",
+    "patent_details": "Indian Patent No. IN202431043617A (IN-202431043617-A): 'Advanced Electrical Toothbrush with Real-Time Diagnostic Capabilities and Enhanced Brushing' (Assignee: Neordent Healthcare Solutions Private Limited; Inventor/Co-Patentee: Dr. Chinmoy Hazarika; reported as granted by Dental Tribune / Dental Practice).",
+    "sector_and_products": "HealthTech / Preventive Oral & Cardiometabolic Healthcare AI. Develops GentleDental.ai, an AI-powered smart oral-care hardware and SaaS ecosystem featuring the Gentle AI Smart Toothbrush (miniature imaging camera, fiber-optic LED bristles, IoT sensors, and cloud AI analytics to detect plaque, decay, and gingival inflammation and link oral health to systemic/cardiometabolic wellness) along with dental care communication software.",
+    "turnover_or_revenue": "Not publicly disclosed (Tracxn maps annual revenue in the broad ₹0–₹10 Crore bracket as of FY ending March 31, 2025; exact audited turnover is not publicly disclosed)"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U20232AS2025PTC028473",
+    "company_confidence": "High",
+    "company_links": [
+      "https://easeyourallergy.in",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFogB1blvC6p1hQ6D_15dw3qFLjPWnH-thQ82CHdZ86nS6tRRFONqkKV1RyVY55NKMZlg1lHsrpq0HmybmKmFumRA603uvSZ60lOkNmsGynDnGUbm4vpWwl1z7667W2KfzFhDom1rp3_lQiEYh38gpnEmTHgbQ3kOirhMyb4xcX2OHlGNDTzLoULTR7yZ9JriRYROTlrMp0iPg-3mqoeT0fGIlHktY=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhiNwJobMgcDm2wweCsjE8kZ0cm-YFRavz_IkkwEOJaPYG0myQq1BI-DzU7_qQFirFkPJgalRGeBITP8Ht3GseE-IHMbOmpLvcRMtEPfDYwUkb8hur9mbYGAskNnkLnQkA00rs0lic9U_0zfYzHRSI76pxAzP2UvwQm5Nsi7q-XNQ=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7PO73i75YzF77iQCKdZsFzSgC_-rqCtWIphUlKxz4rI7kXfhGxjssx_0Ym0OSJ8Q7fq8RioNxSmI4jLFscjs880rwJDnuiW3mvgE7Pt_rcsqKJb-EY3ZwGqZ0SJYUEMnH5xio5fgE7dC26IVWn-Lf7x4ZLXUnGlL95W6meKRHkpKLKriu7g==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV5jZypH-9i87PufN2y4SdhPz76tz9trSvnoObASkPGyH2U586tS8SwxDTkv4KNnNSuj7BSf-2ok9uU_wdX_cuHn9IWFObQiPcMkqk7Q=="
+    ],
+    "company_website": "https://easeyourallergy.in",
+    "entity_name": "Neoraha Private Limited",
+    "founders": [
+      {
+        "education": "Not publicly listed in indexed sources",
+        "expertise_and_domain": "Biotechnology / consumer health, personal care formulations, and allergy-related solutions (incubated at BioNEST, IIT Guwahati).",
+        "founder_name": "Riya Agarwal",
+        "match_confidence": "High",
+        "prior_experience": "Co-founder and Director of Neoraha Private Limited (incorporated July 1, 2025) at BioNEST, IIT Guwahati, linked to the Ease Your Allergy initiative (easeyourallergy.in); prior roles not publicly indexed.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELO6dfB5H09YkOy3-hsJILH2KutNM5FsoWrmGKTU33sPw1b92FphKfMOlUHLc-zl60PoKl1pNI0Tlosdh1mj3pllFnXMUeRfrdTH72OAGZukGTEhj8Y5fvkmGYBP6LP7l0OB1G5KPrGYIP0iKaf4Ok5GaGFVg8ypohycfZobOMlFsp9x38Keurd4c-BtHAgXDreckvRvD9b1tRBSyequrFKP0iSQ==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9dFnS4F3apwSpHOAIxuK0d4WN9fmK0EKQemTMg9x6geTKVhPdfipHyJWrRlS8csFpoZZIChSdD9qve8fLRsyPYLGZUytA8bNOKhrGDXuGC-zx7IYB4UqFma0QcoKXFD1msCvzTdvX51QPS9gcr1FGx8QW9-W8SCUmJZxRGsNBwHU="
+        ],
+        "role": "Co-Founder & Director",
+        "skills": "Startup leadership, consumer health/formulation ventures, biotech incubation (specific technical skills not publicly indexed)."
+      },
+      {
+        "education": "Not publicly listed in indexed sources",
+        "expertise_and_domain": "Biotechnology / consumer health, personal care formulations, and allergy-related venture operations (incubated at BioNEST, IIT Guwahati).",
+        "founder_name": "Pranjal Dua",
+        "match_confidence": "High",
+        "prior_experience": "Co-founder and Director of Neoraha Private Limited (incorporated July 1, 2025) at BioNEST, IIT Guwahati, linked to the Ease Your Allergy initiative (easeyourallergy.in); prior roles not publicly indexed.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHETdNz9KMe0UJuogKIq9V4MxnmJzaxBt5HzzO_Vi2FCjACXIcaOQmUL-aC76s_H5v7dq1_KawwYg46iJpJjpImDyrOC5vwl7B3rmj4NvivRDocEMkS4NrZwd5JdSuqdz0MqszCOPuezfp6rHqfMLJUV0xmCz4Wa7KrvEqBo__LrVqqDD083WFteZv29dMvVrBiSkOzfeRRyvNaSJYE0lPuvYCkEDs=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-wm6h6OlOee62BiukXIPQ5zwEfrsl3CwpzymU0achgYp2MK6mUWt6JiJy8JRS0wNwEkgs9p1NkE4x-iuW-BQb1XIwV2JGps0rtgHthRZjDxBGCQnkTCATDj02j9tt1cGzYPWZ6ZZcAIqFZdYqjFdMFFv4AqyWTL3EG4q46I034A=="
+        ],
+        "role": "Co-Founder & Director",
+        "skills": "Corporate governance, startup operations, venture management (specific technical skills not publicly indexed)."
+      }
+    ],
+    "funding_or_grants": "Incubated at BioNEST, IIT Guwahati (a BIRAC-supported bio-incubation center).",
+    "headquarters": "Guwahati, Assam (BIONEST, IIT Guwahati, Research Building, IIT, Kamrup, GMC, Assam - 781039)",
+    "incorporation_year": "2025 (July 1, 2025)",
+    "notes": "Verified via MCA corporate aggregators (Tracxn, Tofler, Falconebiz) using CIN U20232AS2025PTC028473. Corporate contact records reference 'founders@easeyourallergy.in' (easeyourallergy.in currently shows 'Launching Soon'). Individual degrees and LinkedIn profiles of Riya Agarwal and Pranjal Dua are not publicly indexed.",
+    "paid_up_capital": "Paid-up Capital: ₹7,00,000; Authorized Share Capital: ₹15,00,000 (Tofler / Falconebiz / Tracxn)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Biotechnology / Consumer Health & Personal Care (MCA NIC 20232: manufacture of soap and detergents, cleaning/polishing preparations, perfumes and toilet preparations). Incubated at BIRAC-supported BioNEST, IIT Guwahati; corporate filings link the venture to 'Ease Your Allergy' (easeyourallergy.in).",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "AAV-4650",
+    "company_confidence": "High",
+    "company_links": [
+      "https://bihangamindia.com",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVlw-iyGg-nE3BjSPCuQcdvhBXu52Dci4JRYxDw4sKrfs1dn4PFrj66Tw7E79vGWfLZjUJlG6QDAq0qQgBjkxSw3_pDTxcdhDAfZFhu3bO-A==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgwzmViAJVjJc3S8XPUi55ScMUMyUvHP1TNeH3u9_pmILfWpkKyGooC1SG7B0NhNRXejlTxaLG8TgEu_lIL4KZhws2tLhWm0MOEbDTuviJHGllqCkXrnPB2SFCr33Z0unlqDr-sEHw9Dz1",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxRlBWow_UsXhTXX6Ds--Pjg-wlNNh3bP8hArdpqshlF1aeX5PaDCmRNUetxUOHNV6RXBWvIsb2AhHT8YUyQG4f7pADQ06qN2qa1-CdiOIupe_f36gb3QgwB27h0F0F8M12r4vpI2mooNZPTQ4TA==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm366v5blJibTg8aw-G-adlxn5RqfdZmdt-_He0panZhQZFYiPCwMz4eoq87X1OzkOg3rqd8XU39WFX6tXoe_NrbRd8fNgv-SehqYbRpkUSQ=="
+    ],
+    "company_website": "https://bihangamindia.com",
+    "entity_name": "Bihangam India",
+    "founders": [
+      {
+        "education": "M.Sc. in Industrial Biotechnology & Enterprise, University of Bath, UK.",
+        "expertise_and_domain": "Industrial biotechnology, circular bioeconomy, enzyme extraction/commercialization, bioinformatics & genomics CRO services, and nutraceutical product development.",
+        "founder_name": "Amrit Pritam Bhuyan",
+        "match_confidence": "High",
+        "prior_experience": "10+ years of experience in industrial biotechnology and product commercialization. Founder, CEO & Managing Director of Mr Biologist LLP (founded 2021, Guwahati—Northeast India's pioneering biotech and bioinformatics CRO expanding to Pune and Bengaluru); co-authored research in the Asian Pacific Journal of Cancer Biology; recognized under MSME Idea Hackathon and ICAR-NAARM NIDHI PRAYAS for pineapple-waste-to-bromelain valorization.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm366v5blJibTg8aw-G-adlxn5RqfdZmdt-_He0panZhQZFYiPCwMz4eoq87X1OzkOg3rqd8XU39WFX6tXoe_NrbRd8fNgv-SehqYbRpkUSQ==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPwOUsN7NV4nRj1yHwTe5qemBJj5JFDxRefEC_R9lp0jahRgSNTg4xKeASLHZ-tfEt37ssUzR61itYVg29HbESRzpNTt9bkd5UgrueQYRZs9Y=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfg1qp4tEfBxtyNEV17cVggk_9SLFVAp7mH2-EZ9ZOoli4i5fPe_rQDlWpQWx8GsSEJGqVXkhZ4Q2U_T_2ENkzO7Q528vsaVQj0VFwc0NvFer11gOoSwgxlt-JUJMJXyq4hyrlqSxJDLlvU0c8If2p317qeKg="
+        ],
+        "role": "Founder & CEO (Designated Partner, Bihangam India LLP)",
+        "skills": "Industrial biotechnology, bioprocessing & scale-up, bioinformatics, molecular biology, biotech commercialization, startup leadership."
+      },
+      {
+        "education": "Ph.D. in Microbial Biotechnology, Monash University Malaysia.",
+        "expertise_and_domain": "Applied microbiology, microbial biotechnology, environmental biotechnology, food technology, probiotics, prebiotics, synbiotics, gut microbiome, and functional foods.",
+        "founder_name": "Dr Priyanka Parhi",
+        "match_confidence": "High",
+        "prior_experience": "Co-founder & CTO of Bihangam India LLP; Chief Technology Officer (CTO) and Senior Research Executive at Mr Biologist LLP; WomenLift Health profiled leader; invited as a special guest at India's Republic Day celebrations for contributions to green science and indigenous biomanufacturing under India's BioE3 policy.",
+        "profile_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm366v5blJibTg8aw-G-adlxn5RqfdZmdt-_He0panZhQZFYiPCwMz4eoq87X1OzkOg3rqd8XU39WFX6tXoe_NrbRd8fNgv-SehqYbRpkUSQ==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFasPvRZfNi0WVkEFR2FqkhltGhQDQnT-Z6HVZtVRAvNDFHzyZRpL8pBFizH3xIor_ZEgRqUMRkaWoxq6SHOFMWbo5FwjCVUuXviF9hfTuffjFs1sYHmti7uF_tXxU8C8Ph6AC0r86LYSUzyBNv",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2ae6eX4R25U659Iz1wPHmjy_ldov9N-oVNswddbABaaI02OnuYLVhZmaMpkez7NLdO334zjvQ2TYmVP3O7gp4WKk_RqKtL1x4ESTixlLagytB3LVrJDeveDXu93IfKHwl8iDPFPaYIyM=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUsmSZulcp60QLp6Uniuv9biyfz3ALuAG4uADYbWAdlOqTNHXIBAXOLTQhWaB-jWZwoTmrpaVvOOCmDKhAThSRpP1MduCaD3-FEdZw6gXYsDguD530fpDz6G087E2mexDUxUM8y7f36T3uCoJB4S9hLGc="
+        ],
+        "role": "Co-Founder & CTO",
+        "skills": "Microbial biotechnology, probiotic & functional food formulation, gut microbiome research, green biomanufacturing, data analysis, R&D project management."
+      }
+    ],
+    "funding_or_grants": "DPIIT-recognized startup incubated at IITG-BioNEST Bio-Incubation Centre (IIT Guwahati, BIRAC-supported) and associated with BioNEST-IASST; supported/recognized with grants from NIDHI PRAYAS (via ICAR-NAARM a-IDEA, Hyderabad), North Eastern Council (NEC-Ignite Startup Grant), Ministry of MSME (MSME Idea Hackathon), BIRAC (Women's Leadership in STEM Entrepreneurship), and IIM Ahmedabad / DST venture support initiatives.",
+    "headquarters": "Sonari, Charaidew / Guwahati, Assam (Registered office: Parbatipur, Sonari, Charaidew, Assam - 785690; incubated at IITG-BioNEST, IIT Guwahati Research Park)",
+    "incorporation_year": "2021 (January 14, 2021)",
+    "notes": "Registered as Bihangam India LLP (LLPIN: AAV-4650). MCA/ZaubaCorp records list Designated Partners Amrit Pritam Bhuyan, Rupa Dutta, and Biswadeep Das, while bihangamindia.com lists Amrit Pritam Bhuyan (Founder & CEO) and Dr. Priyanka Parhi (Co-founder & CTO).",
+    "paid_up_capital": "Total Obligation of Contribution: ₹30,000 (MCA / ZaubaCorp)",
+    "patent_details": "Not publicly listed (proprietary HPLC-validated bromelain extraction protocols developed in-house; no published/granted patent numbers are publicly indexed)",
+    "sector_and_products": "Biotechnology / Circular Bioeconomy & Nutraceuticals. Converts pineapple agricultural waste (crowns, peels, cores) from Northeast India into pharmaceutical-grade bromelain enzymes, clean-label nutraceuticals, and functional lifestyle beverages (botanical tea blends for gut health and metabolism), alongside microbiology lab testing, sequencing, bioinformatics, and technical training services.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "Not found",
+    "company_confidence": "High",
+    "company_links": [
+      "https://impact-risk.com"
+    ],
+    "company_website": "https://impact-risk.com",
+    "entity_name": "ImpactRisk",
+    "founders": [
+      {
+        "education": "B.E. in Civil Engineering, Assam Engineering College, Guwahati (2011-2015); Erasmus Mundus Master's (MEEES) in Earthquake Engineering and Engineering Seismology, IUSS Pavia (Italy) and University of Patras (Greece)",
+        "expertise_and_domain": "Probabilistic seismic risk assessment, natural catastrophe modeling, earthquake engineering, and catastrophe insurance analytics",
+        "founder_name": "Pratim Kalita",
+        "match_confidence": "High",
+        "prior_experience": "Product Manager at Global Earthquake Model (GEM) Foundation (Pavia, Italy); Analyst / Senior Analyst at Gallagher Re (Mumbai); Senior Analyst at Willis Towers Watson (Mumbai); Research Assistant at Assam Engineering College (2015-2017); co-author of 'Probabilistic seismic risk assessment of India' (Earthquake Spectra) and WCEE research on earthquake catastrophe insurance penetration in India",
+        "profile_links": [
+          "https://www.researchgate.net/profile/Pratim-Kalita"
+        ],
+        "role": "Co-Founder / Catastrophe Risk & Earthquake Engineering Specialist (exact website title not publicly listed)",
+        "skills": "OpenQuake Engine, probabilistic seismic hazard and risk modeling, catastrophe loss analytics, structural risk assessment, civil engineering"
+      },
+      {
+        "education": "Ph.D. in Structural and Earthquake Engineering, University of British Columbia (UBC), Vancouver, Canada (2024); M.S.E. in Systems Engineering, Johns Hopkins University (2018); M.S. in Structural / Civil and Environmental Engineering, University of California, Irvine (2017); B.E. in Civil Engineering, Assam Engineering College, Guwahati (2015)",
+        "expertise_and_domain": "Structural and earthquake engineering, natural hazard simulation, multi-hazard recovery analysis, urban infrastructure resilience, and catastrophe risk quantification",
+        "founder_name": "Preetish Kakoty",
+        "match_confidence": "High",
+        "prior_experience": "Marie Sklodowska-Curie Postdoctoral Research Fellow at University College London (UCL, DE|RISC Lab); former Research Fellow at University of Auckland; visiting researcher roles at GNS Science (Earth Sciences New Zealand) and Stanford University; 2020-2021 UBC Public Scholar Initiative Fellow; co-author of research on earthquake catastrophe insurance in India and Cascadia Subduction Zone seismic risk",
+        "profile_links": [
+          "https://profiles.ucl.ac.uk/108132-preetish-kakoty",
+          "https://orcid.org/0000-0002-6692-915X"
+        ],
+        "role": "Co-Founder / Structural & Multi-Hazard Risk Researcher (exact website title not publicly listed)",
+        "skills": "Seismic risk simulation, multi-hazard resilience modeling, structural dynamics, systems engineering, OpenQuake"
+      }
+    ],
+    "funding_or_grants": "No external equity funding, incubator affiliations, or grants publicly disclosed outside of NESFIC 2026 context.",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "Not found",
+    "notes": "ImpactRisk (impact-risk.com) operates as a Guwahati-based natural hazard risk assessment and engineering consulting initiative; no MCA CIN or LLPIN was found in public corporate registries. Pratim Kalita publishes professionally as Pratim Parash Kalita.",
+    "paid_up_capital": "Not found",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Natural hazard risk assessment, catastrophe risk modeling, resilience planning, and engineering consulting. Focus areas include community-informed exposure and risk modeling for farming communities (Assam, Nagaland, Manipur), earthquake catastrophe insurance modeling in India using OpenQuake (e.g., 1897 Assam and 2001 Bhuj scenarios), and steel structure design consultancy for the oil and gas sector.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U21001HR2026OPC144745",
+    "company_confidence": "High",
+    "company_links": [],
+    "company_website": "Not found",
+    "entity_name": "Citragen Lifesciences (OPC) Private Limited",
+    "founders": [
+      {
+        "education": "Ph.D. in Biotechnology / Biological Sciences (affiliated with Panjab University, Chandigarh, and collaborative research with CSIR-Institute of Microbial Technology / CSIR-IMTECH)",
+        "expertise_and_domain": "Biotechnology, protein engineering, enzymology, microbial thrombolytics, and biopharmaceutical therapeutics",
+        "founder_name": "Dr Prakash Kumar Sinha",
+        "match_confidence": "High",
+        "prior_experience": "Senior Research Associate / Research Associate in the Department of Biotechnology at Panjab University, Chandigarh; research collaborator with CSIR-IMTECH (including Dr. Girish Sahni's group); co-author of PLOS ONE article 'Site-specific PEGylation of micro-plasmin for improved thrombolytic therapy through engineering enhanced resistance against serpin mediated inhibition' (2019) and book chapters on microbial thrombolytics and cardiac biomarkers; co-inventor on CSIR patent WO2020152713",
+        "profile_links": [
+          "https://doi.org/10.1371/journal.pone.0217234"
+        ],
+        "role": "Founder & Sole Director",
+        "skills": "Protein engineering, site-specific PEGylation, mutagenesis, biochemical characterization of fibrinolytic enzymes, thrombolytic assay development, scientific IP authoring"
+      }
+    ],
+    "funding_or_grants": "No external equity funding, incubator affiliations, or grants publicly disclosed for the company.",
+    "headquarters": "Gurgaon (Gurugram), Haryana",
+    "incorporation_year": "2026",
+    "notes": "Incorporated April 27, 2026 under ROC Delhi/Haryana (Registered Office: Flat No. 603, Tower No. 14, CHD Avenue 71, Badshahpur, Gurgaon, Haryana 122101). Note that patent WO2020152713 is an earlier CSIR-assigned invention listing Dr. Prakash Kumar Sinha as co-inventor, prior to incorporation of this OPC.",
+    "paid_up_capital": "₹50,000 (Authorized Capital: ₹50,000)",
+    "patent_details": "No patents publicly listed under Citragen Lifesciences (OPC) Private Limited. Founder Dr. Prakash Kumar Sinha is co-inventor on international patent application WO2020152713 (Application No. PCT/IN2020/050074, published July 30, 2020, assigned to Council of Scientific & Industrial Research - CSIR, India), titled 'Fibrinolytic composition and method of its preparation'.",
+    "sector_and_products": "Life sciences and pharmaceuticals; registered for manufacturing of medicinal substances and pharmaceutical preparations.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "Not found",
+    "company_confidence": "High",
+    "company_links": [
+      "https://navalogy.com"
+    ],
+    "company_website": "https://navalogy.com",
+    "entity_name": "Navalogy",
+    "founders": [
+      {
+        "education": "Ph.D. Candidate in Computer Science and Engineering, Tezpur University (AICTE National Doctoral Fellow, 2019-present); M.Tech, National Institute of Technology (NIT) Arunachal Pradesh (Yupia); B.E., Annamalai University",
+        "expertise_and_domain": "Software-Defined Networking (SDN), Fog Computing, 5G Core, Network Intelligence and Programmability, Quality-of-Service (QoS) management, and AI/ML for smart healthcare (Healthcare 4.0)",
+        "founder_name": "Priyanka Bardalai",
+        "match_confidence": "High",
+        "prior_experience": "Principal Engineer at StarHub (5G Core, Network Intelligence & Programmability); AICTE National Doctoral Fellow at Tezpur University; author of IEEE ICC 2021 ('OpenHealthQ'), IEEE ANTS 2019 ('DoubleTrApp'), and IEEE India Conference 2022 publications on SDN, fog computing, and smart healthcare QoS",
+        "profile_links": [
+          "https://priyankabardalai.github.io/",
+          "https://www.researchgate.net/profile/Priyanka-Bardalai"
+        ],
+        "role": "Co-Founder / Researcher & Ph.D. Scholar (listed as Research Collective Member on navalogy.com)",
+        "skills": "SDN / OpenFlow, 5G core networks, fog/edge computing architectures, DDoS detection and mitigation, machine learning, network simulation"
+      },
+      {
+        "education": "Dual Degree B.Tech in Computer Science and Engineering & M.B.A. (ongoing), School of Engineering, Tezpur University",
+        "expertise_and_domain": "Distributed systems, offline-first emergency communication networks, IoT, and computer science engineering",
+        "founder_name": "Dibyojyoti Baro",
+        "match_confidence": "High",
+        "prior_experience": "Member/alumnus of the Navalogy research collective at Tezpur University; co-creator of DisasterLink under Team Saarthi (an offline-first emergency SOS communication concept using store-carry-forward Bluetooth/peer-to-peer transmission, showcased at Youth Ideathon / student innovation challenges)",
+        "profile_links": [],
+        "role": "Co-Founder / Student Researcher & Member",
+        "skills": "Software development, delay-tolerant store-carry-forward networking, IoT prototyping, product ideation"
+      }
+    ],
+    "funding_or_grants": "Operates within the Department of Computer Science and Engineering research ecosystem at Tezpur University (mentored by Dr. Nabajyoti Medhi); no external commercial venture funding or grants publicly disclosed.",
+    "headquarters": "Tezpur, Assam",
+    "incorporation_year": "2021",
+    "notes": "Navalogy (navalogy.com) is structured as an autonomous research collective and technical lab established in 2021 and associated with the Department of CSE at Tezpur University (coordinated by Dr. Nabajyoti Medhi), rather than an MCA-registered corporate entity. Priyanka Bardalai's surname is also spelled 'Bardoloi' on navalogy.com.",
+    "paid_up_capital": "Not found",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Distributed systems, intelligent edge orchestration, Software-Defined Networking (SDN), network security, IoT/Internet of Medical Things (IoMT), blockchain trust systems, and emergency/smart communication prototypes (including dynamic network orchestrators, smart cloud hubs, wearable health tech, and DisasterLink).",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U85499AS2025PTC027754",
+    "company_confidence": "High",
+    "company_links": [
+      "https://stemcorpdynamics.com"
+    ],
+    "company_website": "https://stemcorpdynamics.com",
+    "entity_name": "Stemcorp Dynamics Technologies Private Limited",
+    "founders": [
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Indigenous deep-tech hardware, embedded systems, robotics, IoT, drone avionics, and STEM education",
+        "founder_name": "Lakhyajit Hazarika",
+        "match_confidence": "High",
+        "prior_experience": "Co-founded Stemcorp Dynamics LLP (August 2023) and Stemcorp Dynamics Technologies Pvt. Ltd. (March 2025); led deployment of 500+ MK-IV boards validated at IIT Guwahati and exclusive STPI Guwahati training partnerships; participant in Digi SAPNE, Udyamotsav, and down town Venture Labs Foundation incubation",
+        "profile_links": [],
+        "role": "Co-Founder & Director (also Designated Partner, Stemcorp Dynamics LLP)",
+        "skills": "Embedded hardware architecture, PCB and development board commercialization, robotics and STEM lab deployment, deep-tech venture building"
+      },
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Deep-tech hardware operations, STEM education solutions, and technology entrepreneurship",
+        "founder_name": "Mousumi Borah",
+        "match_confidence": "High",
+        "prior_experience": "Co-founder and Designated Partner of Stemcorp Dynamics LLP (since August 2023) and Director / Key Management Personnel of Stemcorp Dynamics Technologies Pvt. Ltd. (since March 2025) in Guwahati, Assam",
+        "profile_links": [],
+        "role": "Co-Founder & Director (also Designated Partner, Stemcorp Dynamics LLP)",
+        "skills": "Business operations, educational hardware programs, startup management, institutional partnerships"
+      }
+    ],
+    "funding_or_grants": "Early-stage funding (~$19.6K noted on PitchBook); supported/incubated across Assam Startup, down town Venture Labs Foundation, STPI Guwahati (exclusive training partner), BioNEST IITG TIDF / IIT Guwahati ecosystem (MK-IV technical validation by Dr. Poonam Kumari, IITG), MeitY Startup Hub, IIM Calcutta Innovation Park (IIMCIP), and NRL Ideation (Numaligarh Refinery Limited); Top 3 shortlist in MeitY TIDE 2.0 Northeast Techathon; participant in Digi SAPNE and Udyamotsav.",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "2025",
+    "notes": "Private Limited entity incorporated March 6, 2025 under ROC Guwahati (Registered Office: C/o Dilip Talukdar, House No. 33, Naboday Path, Beliram L.P School, Dwarka Nagar, Kamrup Metropolitan, Assam 781022). Founders originally incorporated Stemcorp Dynamics LLP (LLPIN: ACC-5311) on August 19, 2023; Gaurav Sharma was also previously listed as a director/partner before stepping down from the LLP in December 2025.",
+    "paid_up_capital": "₹5,000 (Authorized Capital: ₹15,00,000 for Private Limited; related entity Stemcorp Dynamics LLP has ₹1,00,000 capital contribution)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Indigenous deep-tech hardware, sovereign robotics, edge AI compute boards, IoT devices, tactical robotics, swarm drone avionics, and STEM/robotics educational labs. Flagship products include the MK-IV development board (Arduino UNO-extended board with integrated motor driver and WiFi/Bluetooth, 500+ units deployed) and StemAI (in-development edge neural acceleration board).",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U74999AS2021PTC021439",
+    "company_confidence": "High",
+    "company_links": [
+      "https://traditionalnortheast.com",
+      "https://erisilkfestival.com",
+      "https://play.google.com/store/apps/details?id=com.traditionalnortheast.app"
+    ],
+    "company_website": "https://traditionalnortheast.com",
+    "entity_name": "Traditional NorthEast",
+    "founders": [
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Social entrepreneurship, sericulture and handloom value chains (Eri/Ahimsa silk), rural artisan livelihoods, sustainable forest produce, and eco-tourism",
+        "founder_name": "Manash Pratim Kalita",
+        "match_confidence": "High",
+        "prior_experience": "Founder & Director of Traditional Northeast Private Limited (since June 2021) and Traditional Northeast Impact Foundation (since December 2026); selected as Buddha Fellow (Cohort IV, 2023-25) at The Buddha Institute representing Assam",
+        "profile_links": [
+          "https://thebuddhainstitute.org/"
+        ],
+        "role": "Founder & Director",
+        "skills": "Artisan supply-chain mobilization, D2C brand building, cultural event curation (Eri Silk Festival), community-based enterprise development"
+      },
+      {
+        "education": "Department of Zoology, Gauhati University, Guwahati, Assam (exact degree title not publicly specified)",
+        "expertise_and_domain": "Ecology, soil fertility and shifting cultivation (jhum) ecosystems, sustainable rural livelihoods, and cultural enterprise management",
+        "founder_name": "Pallabi Hojai",
+        "match_confidence": "High",
+        "prior_experience": "Director of Traditional Northeast Private Limited (since June 2021) and Traditional Northeast Impact Foundation (since December 2026); academic researcher in the Department of Zoology, Gauhati University, co-authoring ecological research on fallow cycles and soil fertility under shifting cultivation (jhum) in Dima Hasao district, Assam",
+        "profile_links": [
+          "https://www.researchgate.net/profile/Pallabi-Hojai"
+        ],
+        "role": "Co-Founder & Director",
+        "skills": "Ecological field research, soil and environmental analysis, community engagement, enterprise administration"
+      }
+    ],
+    "funding_or_grants": "DPIIT-recognized startup; Manash Pratim Kalita selected as a Buddha Fellow (Cohort IV, 2023-25) under The Buddha Institute; collaborated with Bodoland Territorial Council (BTC) and regional handloom/tourism bodies on initiatives including the Eri Silk Festival.",
+    "headquarters": "Lanka (Nagaon/Hojai) & Guwahati, Assam",
+    "incorporation_year": "2021",
+    "notes": "Registered as Traditional Northeast Private Limited (CIN: U74999AS2021PTC021439, incorporated June 7, 2021; Registered Office: C/o Prafulla Kalita, Panchali Lanka, Lanka, Nagaon, Assam 782446) with retail/operations in Guwahati, Assam. Founders also incorporated an allied Section 8 non-profit, Traditional Northeast Impact Foundation (CIN: U88900AS2026NPL031826), on December 1, 2026.",
+    "paid_up_capital": "₹1,00,000 (Authorized Capital: ₹10,00,000)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Social enterprise, ethnic D2C e-commerce marketplace, handlooms and handicrafts, sustainable forest produce, and community-first eco-tourism across Northeast India. Offers handwoven Assam silks (Eri/Ahimsa silk, Muga, Mekhela Chador, Gamosa), bamboo/cane crafts, spices and herbal products, curated rural tourism ('Explore NorthEast'), a mobile app on Google Play, and organizes the Eri Silk Festival.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U72100AS2025PTC029033",
+    "company_confidence": "High",
+    "company_links": [],
+    "company_website": "Not found",
+    "entity_name": "Auralytix Medtech",
+    "founders": [
+      {
+        "education": "Ph.D. researcher in Mechanical Engineering (Biomedical Devices and Biomaterials Laboratory), IIT Guwahati (enrolled ~2019)",
+        "expertise_and_domain": "Biomedical devices, biomaterials, auditory sciences, cochlear implants, and hearing restoration",
+        "founder_name": "Raagdeep Raj",
+        "match_confidence": "High",
+        "prior_experience": "Senior Research Fellow (SRF) in a DBT-sponsored project at IIT Guwahati (March 2016 – July 2019) on indigenous development of a suture-mediated vascular closure device; recognized at FICCI Bharat R&D Summit; co-inventor on US Patent Application US 20260315798 A1",
+        "profile_links": [
+          "https://www.researchgate.net/profile/Raagdeep-Raj"
+        ],
+        "role": "Co-founder, Director & CEO",
+        "skills": "Medical device design, piezoelectric biomedical systems, biomaterials research (nanoceria for oxidative stress-induced hearing loss), translational R&D"
+      },
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Biotechnology, regenerative medicine, translational medtech, and venture building",
+        "founder_name": "Vikram Visvanathan",
+        "match_confidence": "High",
+        "prior_experience": "Co-founder and CEO of Invitreo Biosciences / Invitreo Healthtech Ventures (founded ~2018, focused on nano and regenerative medicine, consulting, and bioartificial pancreas/cell therapy for Type 1 Diabetes)",
+        "profile_links": [],
+        "role": "Co-founder & Director",
+        "skills": "Deep-tech venture building, biotech/medtech commercialization, corporate strategy and leadership"
+      }
+    ],
+    "funding_or_grants": "Incubated at BioNEST, IIT Guwahati; associated Singapore entity Auralytix Medtech Pte. Ltd. Specific funding rounds or grant amounts not publicly disclosed.",
+    "headquarters": "Guwahati / Kamrup, Assam",
+    "incorporation_year": "2025",
+    "notes": "Registered in India as Auralytix Medtech Private Limited (CIN: U72100AS2025PTC029033, incorporated September 29, 2025, RoC Guwahati; office at BioNEST, IIT Guwahati, Room 404, 4th Floor, Kamrup, Assam - 781039), with an associated Singapore entity Auralytix Medtech Pte. Ltd. Patent application US 20260315798 A1 is filed jointly by IIT Guwahati and Invitreo Biosciences Pte. Ltd. (Vikram Visvanathan's venture) with Raagdeep Raj as co-inventor.",
+    "paid_up_capital": "Paid-up Capital: ₹5,00,000 (₹5 Lakhs); Authorized Capital: ₹30,00,000 (₹30 Lakhs) (Source: FalconeBiz / MCA)",
+    "patent_details": "US Patent Application Publication US 20260315798 A1 — 'System and Method for a Self-Powered Totally Implantable Cochlear Implant' (Filed Aug 14, 2025; Published Oct 15, 2026). Inventors: Kishore Kumar Padi, Raagdeep Raj, Kanagaraj Subramani. Applicants: Indian Institute of Technology Guwahati, Invitreo Biosciences Pte. Ltd.",
+    "sector_and_products": "Deep-tech medical devices (MedTech) and biomedical engineering; developing a self-powered, totally implantable cochlear implant (TICI) system using piezoelectric cantilever beam arrays to eliminate external processors and make hearing restoration discreet and accessible.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U33208AS2022PTC022556",
+    "company_confidence": "High",
+    "company_links": [
+      "https://labdig.com",
+      "https://www.linkedin.com/company/labdig-innovations/"
+    ],
+    "company_website": "https://labdig.com",
+    "entity_name": "Labdig Innovations and Systems",
+    "founders": [
+      {
+        "education": "Ph.D. in Computer Science and Engineering, Tezpur University (completed ~2019–2020; thesis: 'Human Activity Recognition in Video Using Diagrammatic Reasoning and QSTR' under Prof. Shyamanta M. Hazarika and Dr. A. Karmakar)",
+        "expertise_and_domain": "Computer science, computer vision, software engineering, and translational deep-tech productization",
+        "founder_name": "Dr. Chayanika Deka Nath",
+        "match_confidence": "High",
+        "prior_experience": "Academic researcher in Computer Science and Engineering at Tezpur University; led engineering, software integration, and commercial translation of smartphone-based microscopy research from Tezpur University's APN Lab into Moboscope™ products",
+        "profile_links": [],
+        "role": "Co-founder & Director",
+        "skills": "Software integration, engineering product design, AI-assisted diagnostic/screening applications, startup operations"
+      },
+      {
+        "education": "M.Sc. in Physics, Tezpur University; Ph.D. in Physics, Gauhati University",
+        "expertise_and_domain": "Applied photonics, nanophotonics, fiber optic sensors, Surface-Enhanced Raman Spectroscopy (SERS), smartphone-based optical sensing, and biomedical imaging",
+        "founder_name": "Dr. Pabitra Nath",
+        "match_confidence": "High",
+        "prior_experience": "Professor in the Department of Physics and Head of the Sophisticated Analytical Instrumentation Centre (SAIC) at Tezpur University; Lead of the Applied Photonics and Nanophotonics Laboratory (APN Lab); co-inventor on Indian patent applications 202231030989 and 202431035472; published in Biosensors and Bioelectronics",
+        "profile_links": [
+          "https://www.researchgate.net/profile/Pabitra-Nath"
+        ],
+        "role": "Co-founder & Director",
+        "skills": "Optical instrumentation, photonic sensor design, low-cost point-of-care diagnostics, academic R&D and IP commercialization"
+      }
+    ],
+    "funding_or_grants": "₹1+ Crore in cumulative competitive non-dilutive innovation grants; backed by 8+ national innovation programs, incubators, and government schemes; incubated at Tezpur University (first deep-tech startup from Tezpur University, supported via Tezpur University's Technology Enabling Centre - TEC).",
+    "headquarters": "Tezpur (Napaam), Assam",
+    "incorporation_year": "2022",
+    "notes": "Registered as Labdig Innovations and Systems Private Limited (CIN: U33208AS2022PTC022556, incorporated February 12, 2022, RoC Guwahati; office at Room No. 105, SAIC Building, Tezpur University, Napaam, Assam - 784028). Commercializes smartphone-based microscopy originating from Prof. Pabitra Nath's Applied Photonics and Nanophotonics Lab (including doctoral research by Dr. Diganta Rabha).",
+    "paid_up_capital": "Paid-up Capital: ₹1,00,000 (₹1 Lakh); Authorized Capital: ₹15,00,000 (₹15 Lakhs) (Source: ZaubaCorp / MCA)",
+    "patent_details": "1) Indian Patent Application No. 202231030989 — 'Methods and apparatus of multi-modal microscopic imaging on a smartphone and OLED display illumination' (Inventors: Diganta Rabha and Pabitra Nath; Assignee: Tezpur University; commercialized as Moboscope™; Labdig reports granted Indian patent protection for its core smartphone microscopy innovation). 2) Indian Patent Application No. 202431035472 — 'Method and System to Obtain Enhanced Autofluorescence Signal From Microbial Species On a Portable Sensing Platform' (Inventors: Pabitra Nath, Biprav Chetry, Chunuranjan Dutta; developed with Tezpur University and Labdig Innovations for smartphone-based TB detection).",
+    "sector_and_products": "Deep-tech optical instrumentation and portable microscopy; flagship product Moboscope™ (patented smartphone-based multimodal portable microscope for STEM education, decentralized healthcare diagnostics, veterinary science, and agriculture) and portable smartphone-based autofluorescence TB detection platform.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U72100TN2025PTC182113",
+    "company_confidence": "High",
+    "company_links": [
+      "https://sentrixrobotics.com"
+    ],
+    "company_website": "https://sentrixrobotics.com",
+    "entity_name": "Sentrix Robotics Pvt. Ltd.",
+    "founders": [
+      {
+        "education": "B.Tech in Mechatronics and Automation, Vellore Institute of Technology (VIT), Chennai",
+        "expertise_and_domain": "Robotics, mechatronics, embodied/physical AI, tactile sensing hardware, and embedded systems",
+        "founder_name": "Jyotishman Das (Co-founder and CEO)",
+        "match_confidence": "High",
+        "prior_experience": "Founding Captain of Team Genesis (VIT Chennai's 55-member humanoid robotics team); inventor of UniHub (Indian Patent Application No. 202641023677); originally from Assam/Northeast India and showcased regional deep-tech innovation to Assam leadership",
+        "profile_links": [
+          "https://jyotishmandas.in"
+        ],
+        "role": "Co-founder & Chief Executive Officer (CEO)",
+        "skills": "Hardware-software co-design, humanoid robotics, embedded microcontrollers, tactile sensor architectures, venture leadership"
+      },
+      {
+        "education": "Not publicly disclosed (affiliated with VIT Chennai / V-NEST ecosystem)",
+        "expertise_and_domain": "Physical AI, robotics product architecture, tactile data infrastructure, and deep-tech community building",
+        "founder_name": "Saideep Keshri (Co-founder and COO)",
+        "match_confidence": "High",
+        "prior_experience": "Board Director and Chief Product Officer at Sentrix Robotics; organizer of Physical AI Paper Club and The Great South Indian Robotics Tour at VIT Chennai",
+        "profile_links": [],
+        "role": "Co-founder, Board Director & Chief Product Officer (CPO) (listed as COO in input)",
+        "skills": "Product management, hardware-software systems integration, ecosystem and developer community organization"
+      }
+    ],
+    "funding_or_grants": "Backed by IIMA Ventures (IIM Ahmedabad AI Summer Residency portfolio; ~₹10 Lakhs initial capital/grant reported), ₹2 Lakhs product grant for GloveXR, incubated at V-NEST (VIT Chennai), part of NVIDIA Inception program, and DPIIT / Startup India recognized.",
+    "headquarters": "Chennai, Tamil Nadu",
+    "incorporation_year": "2025",
+    "notes": "Registered as Sentrix Robotics Private Limited (CIN: U72100TN2025PTC182113, incorporated July 5, 2025, RoC Chennai; office at Old No. 3, New No. 8, 1st Floor, Dooming Lane, Mylapore, Chennai, Tamil Nadu - 600004). Co-founder & CEO Jyotishman Das has roots in Assam. Note: Sentrix Robotics' official website and Tracxn list Saideep Keshri as Co-founder & Chief Product Officer (CPO), while the input lists COO.",
+    "paid_up_capital": "Paid-up Capital: ₹10,000; Authorized Capital: ₹10,00,000 (₹10 Lakhs) (Source: ZaubaCorp / Tracxn / MCA)",
+    "patent_details": "Founder Jyotishman Das holds Indian Patent Application No. 202641023677 (for UniHub, a modular universal interface board for microcontroller communication). Sentrix Robotics also reports 1 patent published and ~6 patent filings across its tactile sensing and robotics hardware.",
+    "sector_and_products": "Physical & Embodied AI / Robotics deep-tech; building high-fidelity tactile data infrastructure and sensory layers (tactile skins, tactile gloves / GloveXR, and vision-tactile middleware capturing shear, slip, and micro-vibrations) to enable robotic dexterity.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "Not found",
+    "company_confidence": "Not Found",
+    "company_links": [],
+    "company_website": "Not found",
+    "entity_name": "HOOLONG",
+    "founders": [
+      {
+        "education": "Not found",
+        "expertise_and_domain": "Not found",
+        "founder_name": "Manjit Kashyap",
+        "match_confidence": "Not Found",
+        "prior_experience": "Not found (Note: An individual named Manjit Kashyap with DIN 09753935 appears in MCA records as Additional Director of Nagaon Farmer Producer Company Limited and Nominee Director of Federation of Organic Farmers Axom in Assam, and another namesake is an Assam-based visual/speed-painting artist, but neither is publicly linked to an entity named HOOLONG)",
+        "profile_links": [],
+        "role": "Founder (per input; unverified in public databases)",
+        "skills": "Not found"
+      }
+    ],
+    "funding_or_grants": "Not found",
+    "headquarters": "Not found",
+    "incorporation_year": "Not found",
+    "notes": "No public MCA registration, website, patent, or startup profile was found linking 'HOOLONG' and 'Manjit Kashyap'. Unrelated Assam entities using the 'Hollong' name (Assam's state tree)—such as Hollong Innovation Services Private Limited (operates Gromaal) and Hollong 9 (tea wine by Tastaroma Food & Beverages, founded by Alpana Saikia)—have different founders/directors. Separately, MCA lists a Manjit Kashyap (DIN 09753935) as director of Nagaon Farmer Producer Company Limited (CIN: U01409AS2020PTC019896) and Federation of Organic Farmers Axom (CIN: U94990AS2024NPL027150). HOOLONG may be an unregistered, pre-incorporation, or stealth-stage venture.",
+    "paid_up_capital": "Not found",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Not found in public registries or startup databases",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U74999AS2022PTC022700",
+    "company_confidence": "High",
+    "company_links": [
+      "https://knowledgepie.in"
+    ],
+    "company_website": "https://knowledgepie.in",
+    "entity_name": "Knowledgepie Private Limited",
+    "founders": [
+      {
+        "education": "B.Sc., M.Sc. (Gold Medalist), and Ph.D. in Nanoscience and Technology, Tezpur University",
+        "expertise_and_domain": "Nanotechnology, materials science, magnetic nanoparticles, quantum dots, perovskite materials, and oncology/MRI diagnostic imaging",
+        "founder_name": "Dr. Madhulekha Gogoi",
+        "match_confidence": "High",
+        "prior_experience": "Postdoctoral researcher at IIT Guwahati and CSIR-NEIST (Jorhat); recipient of DST Women Scientist (WISE PDF), National Post-Doctoral, NanoMission Post-Doctoral, and DST INSPIRE fellowships; BIRAC BIG grantee; WomenLift Health leader; co-inventor on granted Indian Patents IN 351940 and IN 533818 and US Patent Application 18/429,525",
+        "profile_links": [],
+        "role": "Co-founder & Director",
+        "skills": "Nanomaterial synthesis, medical imaging contrast agent development, translational R&D, IP filing, scientific leadership"
+      },
+      {
+        "education": "B.Tech in Computer Science and Engineering (CSE), NIT Silchar (Batch of 2008); MBA, DoMS NIT Trichy (Batch of 2013)",
+        "expertise_and_domain": "IT systems, product lifecycle management, business analytics, and startup operations/strategy",
+        "founder_name": "Aditya Man Borborah",
+        "match_confidence": "High",
+        "prior_experience": "Over a decade of experience across IT and management, including Systems Engineer at Tata Consultancy Services (TCS, working on McKinsey projects) and software/programming roles involving World Bank and Dassault Systèmes projects; co-authored materials science research publications with Dr. Madhulekha Gogoi",
+        "profile_links": [],
+        "role": "Co-founder & Director",
+        "skills": "Software engineering, enterprise IT consulting, business strategy, operations management"
+      }
+    ],
+    "funding_or_grants": "Supported by BIRAC Biotechnology Ignition Grant (BIG) under DBT, Government of India; incubated at Bio-NEST, CSIR-NEIST (Jorhat) and connected with KIIT-TBI / regional Northeast innovation networks.",
+    "headquarters": "Jorhat, Assam",
+    "incorporation_year": "2022",
+    "notes": "Registered as Knowledgepie Private Limited (CIN: U74999AS2022PTC022700, incorporated March 23, 2022, RoC Guwahati; registered address: 21 Nehru Park New Colony, Samannaypur Path Byelane, Jorhat, Assam - 785001; incubated at Bio-NEST CSIR-NEIST, Jorhat). Flagship product Xeuj® is positioned as India's first indigenous NSF-free iron-based nanoparticle MRI contrast agent. Operating revenue of ₹16.2 Lakhs for FY2025 is per Tracxn.",
+    "paid_up_capital": "Paid-up Capital: ₹10,000; Authorized Capital: ₹10,00,000 (₹10 Lakhs) (Source: ZaubaCorp / MCA)",
+    "patent_details": "1) Granted Indian Patent No. 351940 (Certificate Issue Date: Nov 23, 2020) — 'Multifunctional nanoparticles and methods for synthesis thereof' (Inventors: Pritam Deb and Madhulekha Gogoi; Assignee: Tezpur University). 2) Indian Patent IN 533818 and US Patent Application No. 18/429,525 — 'A system and a method for synthesis of iron-based nanoparticles' (supporting flagship product Xeuj®).",
+    "sector_and_products": "Biotechnology and medical nanotechnology diagnostics; developing Xeuj® (an iron-based nanoparticle MRI contrast agent engineered as an NSF-free, safer alternative to gadolinium-based contrast agents for early-stage cancer detection and renal-impaired patients).",
+    "turnover_or_revenue": "₹16.2 Lakhs (reported operating revenue for FY ending March 31, 2025; Source: Tracxn)"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U72100AS2026PTC030972",
+    "company_confidence": "High",
+    "company_links": [
+      "https://skysentinel.co.in"
+    ],
+    "company_website": "https://skysentinel.co.in",
+    "entity_name": "Skysentinel Technologies",
+    "founders": [
+      {
+        "education": "B.E. in Computer Engineering, Savitribai Phule Pune University; Higher Secondary from Assam Higher Secondary Education Council (AHSEC), Guwahati, Assam",
+        "expertise_and_domain": "Autonomous drone systems, computer science engineering, AI/ML integration, mobile and web software architecture, product management",
+        "founder_name": "Archishman Paul",
+        "match_confidence": "High",
+        "prior_experience": "Product Lead at Swalook Global Private Limited (since July 2024, leading mobile app development and AI integration); former Technical Intern at North Eastern Electric Power Corporation Ltd. (NEEPCO) designing ML prediction tools; extracurricular/academic engagements including Techniche at IIT Guwahati.",
+        "profile_links": [],
+        "role": "Co-Founder, Chief Executive Officer (CEO), Security Lead & Director",
+        "skills": "Machine Learning, Neural Networks, TensorFlow, React, Flutter, FlutterFlow, Flask, MATLAB, Figma, Jira"
+      },
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Marketing strategy, go-to-market execution, drone autonomy and robotics commercialization",
+        "founder_name": "Prahamesh Hiwarkar",
+        "match_confidence": "High",
+        "prior_experience": "Co-founder, Chief Marketing Officer (CMO), and Director of SkySentinel Technologies Private Limited (listed as Prathamesh Deepak Hiwarkar in MCA records, DIN: 11861950) alongside Archishman Paul, Aniket More (CTO), and Tanay Bangale (CFO).",
+        "profile_links": [],
+        "role": "Co-Founder, Chief Marketing Officer (CMO) & Director",
+        "skills": "Marketing strategy, business development, executive leadership"
+      }
+    ],
+    "funding_or_grants": "Shortlisted/winning participant under NESFIC 2026 (North East Seva First Innovation Challenge, Assam Startup / AISF); no external VC funding or other grants publicly disclosed.",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "2026",
+    "notes": "MCA registered name is SkySentinel Technologies Private Limited (CIN: U72100AS2026PTC030972, incorporated July 30, 2026 under RoC Guwahati; registered address: C/O Amit Paul, Borbora NWS, 3rd Floor, Bye Lane 2, Indrapur, Kamrup, GMC, Assam - 781032). Input founder name 'Prahamesh Hiwarkar' corresponds to 'Prathamesh Deepak Hiwarkar' (DIN: 11861950) in MCA and company records. Additional co-founders listed on skysentinel.co.in and MCA include Aniket More (CTO) and Tanay Bangale (CFO).",
+    "paid_up_capital": "Paid-up Capital: INR 1,00,000; Authorized Capital: INR 10,00,000 (per FalconEbiz / MCA filings)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Deep-tech robotics, autonomous drone swarm software, and logistics/supply-chain ERP. Develops Project Sanjay (decentralized drone swarm flight software using onboard perception, local mesh networking, ROS 2, PX4, and computer vision), SkySentinel Sudarshan (FMCG distribution and order-tracking/billing OS), and modular UAV platforms (Drishti-1, Sarathi-1).",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "AAQ-6829",
+    "company_confidence": "High",
+    "company_links": [
+      "https://www.agrithinks.com",
+      "https://agrithink.in"
+    ],
+    "company_website": "https://www.agrithinks.com",
+    "entity_name": "Agrithink Services LLP",
+    "founders": [
+      {
+        "education": "Ph.D. in Biotechnology, Gauhati University; M.Sc. (Agri) in Soil Science, Assam Agricultural University (AAU); Post Graduate Diploma in Environmental Science, National Environmental Science Academy, New Delhi",
+        "expertise_and_domain": "AgriTech R&D, soil science and fertility management, organic farming, vermiculture, IoT-driven greenhouse micro-climate automation, precision farming",
+        "founder_name": "Dr. Bijaylakhmi Goswami",
+        "match_confidence": "High",
+        "prior_experience": "Agricultural researcher and entrepreneur; authored research publications including 'Prospects of Yield Enhancement in Greenhouse Cultivation through IoT based Micro-climate Management' (ResearchGate); leads R&D for Smart Micro-climate Monitoring and Control System (SMMCS) and soil health systems at Agrithink Services LLP (also spelled Bijaylakshmi Goswami in some records).",
+        "profile_links": [],
+        "role": "Co-Founder, Designated Partner & Head of Research & Development",
+        "skills": "Biotechnology research, soil fertility management, IoT agricultural system design, R&D leadership, scientific publishing"
+      },
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "AgriTech entrepreneurship, ICT integration in agriculture, product development, business operations",
+        "founder_name": "Mr. Taufik Ahmed",
+        "match_confidence": "High",
+        "prior_experience": "Co-founded Agrithink Services LLP in September 2019 alongside Dr. Bijaylakhmi Goswami (also spelled Toufic Ahmed in some startup profiles).",
+        "profile_links": [],
+        "role": "Co-Founder & Designated Partner",
+        "skills": "Startup leadership, agri-tech product commercialization, operational management"
+      }
+    ],
+    "funding_or_grants": "Incubated at Assam Startup – The Nest and NEATEHUB (North East Agriculture Technology Entrepreneurs Hub, Assam Agricultural University); received early government/state startup grant-in-aid support (INR 5 lakh in mid-2020) and shortlisted/winner under NESFIC 2026.",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "2019",
+    "notes": "LLPIN AAQ-6829 incorporated September 27, 2019 under RoC Guwahati (registered address: House No. 34, Arunodoi Path, Hatigaon, Guwahati, Kamrup Metro, Assam - 781006). Operates both agrithinks.com and agrithink.in (FarmWise). Founder names appear with minor spelling variants across public records ('Bijaylakhmi' / 'Bijaylakshmi' Goswami and 'Taufik' / 'Toufic' Ahmed).",
+    "paid_up_capital": "Not found",
+    "patent_details": "Holds intellectual property / published patent(s) relating to its IoT-based Smart Micro-climate Monitoring and Control System (SMMCS) for protected cultivation (noted on YNOS and founder research publications), though specific patent or application numbers are not publicly listed in open search indices.",
+    "sector_and_products": "AgriTech / Information and Communication Technology (ICT) and IoT solutions for smart agriculture, protected cultivation, mushroom farming, soil health, and biofloc management. Product lines include Smart Micro-climate Monitoring and Control System (SMMCS), SOILCARE, and FarmWise for real-time tracking and regulation of temperature, moisture, and humidity.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U80100AS2025PTC028666",
+    "company_confidence": "High",
+    "company_links": [
+      "https://deephorizon.io"
+    ],
+    "company_website": "https://deephorizon.io",
+    "entity_name": "Deep Horizon Security Technologies Private Limited",
+    "founders": [
+      {
+        "education": "Not publicly disclosed",
+        "expertise_and_domain": "Personal safety technology, private security operations, mobile monitoring platforms",
+        "founder_name": "Abhishek Chowdhury",
+        "match_confidence": "High",
+        "prior_experience": "Co-Founder and Director of Deep Horizon Security Technologies Private Limited (incorporated August 5, 2025, alongside co-director Nabanita Nath; corporate contact abhishek@deephorizon.io).",
+        "profile_links": [],
+        "role": "Co-Founder & Director",
+        "skills": "Entrepreneurship, security technology product management, corporate operations"
+      },
+      {
+        "education": "Unconfirmed linkage: IIT Guwahati academic records list an Ansh Pal in B.Tech. Chemical Science and Technology (Roll No. 220122010), though direct connection to Deep Horizon is not explicitly confirmed in public filings.",
+        "expertise_and_domain": "Technology and product development (specific role at Deep Horizon not publicly detailed)",
+        "founder_name": "Ansh Pal",
+        "match_confidence": "Medium",
+        "prior_experience": "Named as co-founder in NESFIC 2026 records for Deep Horizon Security Technologies Private Limited; not listed as a statutory director on initial MCA incorporation filings (which list Abhishek Chowdhury and Nabanita Nath). Separate Guwahati records show an Ansh Pal at IIT Guwahati (Chemical Science and Technology, Roll No. 220122010).",
+        "profile_links": [],
+        "role": "Co-Founder (per NESFIC 2026 listing)",
+        "skills": "Not publicly confirmed for this co-founder profile"
+      }
+    ],
+    "funding_or_grants": "Shortlisted/winning participant under NESFIC 2026; no external VC funding or other grants publicly disclosed.",
+    "headquarters": "Guwahati, Assam",
+    "incorporation_year": "2025",
+    "notes": "MCA registered under RoC Guwahati on August 5, 2025 (CIN: U80100AS2025PTC028666; address: 1st Floor, Ashirwad Bhavan, Near Maligaon Overbridge, Pandu, Kamrup, GMC, Assam - 781012). Statutory directors on MCA filings are Abhishek Chowdhury and Nabanita Nath; Ansh Pal is listed in NESFIC 2026 founder input.",
+    "paid_up_capital": "Paid-up Capital: INR 1,00,000; Authorized Capital: INR 15,00,000 (per Tofler / FalconEbiz / MCA filings)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Personal safety, monitoring, and private security technology. Operates the 'Deep Horizon Security' mobile safety app (real-time GPS tracking, SOS emergency alerts, safety check-ins, live video monitoring, on-demand executive protection) and 'Deep Horizon Bodyguard' companion app for security professionals on Google Play and Apple App Store.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "Not found",
+    "company_confidence": "High",
+    "company_links": [],
+    "company_website": "Not found",
+    "entity_name": "Silk Spinning Cum Reeling Machine",
+    "founders": [
+      {
+        "education": "Pursued general humanities (philosophy) studies; self-taught electronics and mechanical engineer through hands-on workshop repair experience",
+        "expertise_and_domain": "Grassroots mechanical engineering, sericulture automation, assistive mobility devices, rural agricultural and water-harvesting technologies",
+        "founder_name": "Nabajit Bharali",
+        "match_confidence": "High",
+        "prior_experience": "Acclaimed grassroots innovator from Dhemaji, Assam (also spelled Navajit Bharali); started by repairing radios, TVs, and inverters in local workshops. Other notable inventions include a patented/supported body-controlled electronic chair-bike/wheelchair, an automatic sensor-based feeding device for the differently-abled, and a solar-powered atmospheric water generator for terrace farming. Honored by the President of India, NIF, and ITBP Awards (Paris, France).",
+        "profile_links": [],
+        "role": "Inventor & Grassroots Innovator",
+        "skills": "Mechanical prototyping, electronics repair and circuitry, low-cost machine design, assistive sensor systems, frugal engineering"
+      }
+    ],
+    "funding_or_grants": "Supported, incubated, and documented by the National Innovation Foundation (NIF - India, DST Govt. of India) with technical value-addition support from IIT Guwahati and IIIT Manipur; recognized with national awards (President of India / NIF, Gujarat Energy Innovation Award, HBNCRIIA Award) and international honors (ITBP Awards in Paris), and shortlisted/winner under NESFIC 2026.",
+    "headquarters": "Dhemaji, Assam",
+    "incorporation_year": "Not found",
+    "notes": "This NESFIC 2026 entry represents an individual grassroots innovator's patented invention rather than an MCA-registered company. Founder name is also spelled 'Navajit Bharali' in several NIF and news reports.",
+    "paid_up_capital": "Not found",
+    "patent_details": "Indian Patent No. 487662 (Granted December 22, 2023; Application No. 201731006396, filed February 23, 2017), Title: 'Silk Spinning Cum Reeling Machine And Method Thereof' (facilitated by National Innovation Foundation - India). Also holds patent/IP for a Body-Controlled Wheelchair / Electronic Chair-Bike.",
+    "sector_and_products": "Sericulture Machinery & Grassroots Textile Engineering. Low-cost, electricity/battery-operated automated Multi-Silk Spinning-cum-Reeling Machine capable of processing four indigenous and commercial silk varieties (Muga, Eri, Mulberry, and Tasar) with auto-stop bobbin functionality, drastically cutting manual reeling/spinning time and cost for rural weavers.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U72100AS2026PTC031412",
+    "company_confidence": "High",
+    "company_links": [
+      "https://theaonegroup.in"
+    ],
+    "company_website": "https://theaonegroup.in",
+    "entity_name": "The Aone Bioeconomy Ventures.pvt.Ltd",
+    "founders": [
+      {
+        "education": "Ph.D. in Bioenergy / Biofuel Synthesis, Centre for Energy, IIT Guwahati (~2018); M.Sc. in Applied Microbiology; M.Sc. Tech in Geoinformatics; Post Graduate Diploma in Intellectual Property Rights (IPR)",
+        "expertise_and_domain": "Bioenergy, lignocellulosic biorefineries, biomass valorization, ultrasound-assisted bioprocess engineering, microbial biopolymers, GIS/geoinformatics, IPR",
+        "founder_name": "Dr Arup Jyoti Borah",
+        "match_confidence": "High",
+        "prior_experience": "Former faculty member / Assistant Professor at NIT Arunachal Pradesh; researcher associated with IIT Guwahati and Assam academic networks. Authored peer-reviewed articles in Ultrasonics Sonochemistry (2018), Bioresource Technology (2016), and International Journal of Botany Studies (2026). (Distinct from an industrial service engineer of the same name at NOV.)",
+        "profile_links": [],
+        "role": "Managing Director & Co-Founder",
+        "skills": "Bioprocess engineering, biofuel and platform chemical synthesis, enzymatic hydrolysis, GIS spatial planning, patent/IPR strategy, scientific research"
+      },
+      {
+        "education": "Ph.D. in Chemical Engineering, IIT Guwahati (2019, thesis on CO2-selective mixed-matrix membranes under Prof. Bishnupada Mandal); B.E. in Chemical Engineering, Assam Engineering College (AEC), Guwahati (2012)",
+        "expertise_and_domain": "Chemical engineering, membrane separation science, CO2 capture and gas separation, mixed-matrix metal-organic framework (MOF) composites, sustainable environmental engineering",
+        "founder_name": "Mridusmita Barooah",
+        "match_confidence": "High",
+        "prior_experience": "Faculty and Head of Department (in-campus programs) at Assam Science and Technology University (ASTU), Guwahati; former Assistant Professor of Chemical Engineering at NIT Arunachal Pradesh; former Project Scientist on DST-sponsored projects at CSIR-NEIST (Jorhat) and IIT Guwahati.",
+        "profile_links": [],
+        "role": "Chief Marketing and Scientific Officer (CMSO) & Co-Founder",
+        "skills": "Membrane fabrication and characterization, chemical process design, CO2 capture technologies, scientific R&D, academic teaching, technical marketing"
+      }
+    ],
+    "funding_or_grants": "Shortlisted/winning participant under NESFIC 2026; external VC funding or BIRAC/DST grant awards under the company name are not publicly disclosed.",
+    "headquarters": "Tezpur, Sonitpur, Assam",
+    "incorporation_year": "2026",
+    "notes": "MCA registered name is The Aone Bioeconomy Ventures Private Limited (CIN: U72100AS2026PTC031412, incorporated September 30, 2026 under RoC Guwahati; registered address: Polofield, Tezpur, Sonitpur, Assam). Statutory directors on MCA filings are listed as Krishna Prasad Borah and Nilima Borah, while the company website (theaonegroup.in) lists Dr. Arup Jyoti Borah as Managing Director and Dr. Mridusmita Barooah as Chief Marketing and Scientific Officer.",
+    "paid_up_capital": "Paid-up Capital: INR 10,000; Authorized Capital: INR 15,00,000 (per FalconEbiz / MCA filings)",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Bioeconomy, Circular Economy & Waste-to-Wealth Biotechnology. Converts agricultural, municipal, and industrial biomass and waste streams into platform chemicals, activated carbon, advanced biofuels, biogas, biopolymers, and bio-battery energy storage solutions, combining scientific R&D with GIS-based spatial supply-chain planning.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  },
+  {
+    "category": "Stream 2",
+    "cin_or_llpin": "U74909AS2026PTC030539",
+    "company_confidence": "High",
+    "company_links": [
+      "https://www.luitaerotech.com",
+      "https://www.zaubacorp.com/company/LUIT-AEROTECH-PRIVATE-LIMITED/U74909AS2026PTC030539"
+    ],
+    "company_website": "https://www.luitaerotech.com",
+    "entity_name": "LUIT AEROTECH",
+    "founders": [
+      {
+        "education": "M.Sc.; Ph.D. research scholar in Chemistry (affiliated with Gauhati University and Nagaon University / Nowgong College, Assam)",
+        "expertise_and_domain": "Materials science, nanotechnology, biomass conversion, lignin-based triboelectric nanogenerators (TENG), green energy harvesting, remote sensing, and UAV/drone applications",
+        "founder_name": "DEEPAK JYOTI DEURI",
+        "match_confidence": "High",
+        "prior_experience": "Ph.D. researcher in Chemistry (Gauhati University / Nagaon University); co-developed eco-friendly lignin-PVDF triboelectric nanogenerator (TENG) from teak wood waste for wearable/self-powered sensors; published research in energy harvesting, biomass, and regional bio-cultural studies",
+        "profile_links": [
+          "https://www.researchgate.net/profile/Deepak-Deuri"
+        ],
+        "role": "Director",
+        "skills": "Scientific R&D, nanomaterials synthesis & electrospinning (PVDF/lignin composites), nanoelectronics (INUP-i2i), remote sensing & satellite image analysis, technical leadership"
+      },
+      {
+        "education": "Not confirmed (Public records in Assam mention a Rajnandini Barma with an M.A. in English from Mahapurusha Srimanta Sankaradeva Viswavidyalaya and B.Ed. entrance listings, though linkage to this director profile is unconfirmed)",
+        "expertise_and_domain": "Corporate management and administration",
+        "founder_name": "RAJNANDINI BARMA",
+        "match_confidence": "Medium",
+        "prior_experience": "Listed as Director of Luit Aerotech Private Limited (DIN: 11742935); other prior roles not publicly confirmed",
+        "profile_links": [
+          "https://www.zaubacorp.com/director/RAJNANDINI-BARMA/11742935"
+        ],
+        "role": "Director",
+        "skills": "Business administration and corporate directorship"
+      }
+    ],
+    "funding_or_grants": "Not publicly disclosed",
+    "headquarters": "Bihupuria, Lakhimpur, Assam",
+    "incorporation_year": "2026",
+    "notes": "Registered as Luit Aerotech Private Limited on May 26, 2026 at RoC-Guwahati (also lists Bijit Deuri as a co-director in MCA filings).",
+    "paid_up_capital": "INR 20,000 (Paid-up Capital); INR 15,00,000 (Authorized Capital) per MCA/ZaubaCorp",
+    "patent_details": "Not publicly listed",
+    "sector_and_products": "Drone technology and UAV services (Drone-as-a-Service). Provides DGCA-certified drone operations tailored for Assam and Northeast India terrain and climate, including precision agricultural spraying, multispectral crop monitoring (NDVI), LiDAR & topographic surveying, infrastructure thermal/RGB inspection, construction monitoring, flood/disaster assessment, and forest/wildlife monitoring.",
+    "turnover_or_revenue": "Not publicly disclosed"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "count": 4,
+  "winners": [
+    {"category": "Patent", "entity_name": "BARNAA TEAS PRIVATE LIMITED", "founders": ["BIMAL POUDEL", "CHITRA POUDEL"]},
+    {"category": "Patent", "entity_name": "Drones Tech Lab(Brand owned by RC Hobbytech Solutions Private Limited)", "founders": ["Ritesh Kanu", "Biswajit Dey"]},
+    {"category": "Patent", "entity_name": "Gentle Dental AI (Neordent Healthcare Solutions Pvt Ltd)", "founders": ["Dr. Chinmoy Hazarika", "Dhruba Sarma"]},
+    {"category": "Patent", "entity_name": "Knowledgepie Private Limited", "founders": ["Dr. Madhulekha Gogoi", "Aditya Man Borborah"]}
+  ]
+}
